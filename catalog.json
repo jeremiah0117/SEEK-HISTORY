@@ -198,7 +198,10 @@
             "reader_record": "projects/script-mystery/works/shittim/visual-v1/reader-expansion.md",
             "host_entry": "projects/script-mystery/works/shittim/visual-v1/host/index.html",
             "clues_entry": "projects/script-mystery/works/shittim/visual-v1/clues/index.html",
-            "verification": "projects/script-mystery/works/shittim/visual-v1/reader-verification.json"
+            "verification": "projects/script-mystery/works/shittim/visual-v1/reader-verification.json",
+            "collaboration_entry": "projects/script-mystery/works/shittim/design/collaboration/index.html",
+            "collaboration_queue": "projects/script-mystery/works/shittim/design/collaboration/task-queue.json",
+            "collaboration_protocol": "projects/script-mystery/works/shittim/design/collaboration/handoff.md"
           }
         }
       ]
