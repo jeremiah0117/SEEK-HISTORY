@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "work_id": "shittim",
+  "visual_edition": "v8-visual-v1",
+  "registry": "../../../../../shared-assets/asset-catalog.json",
+  "note": "状态、提示和文件路径均读取品牌台账；此文件仅索引当前作品的资产ID。目录暂没有实际图像。",
+  "asset_ids": [
+    "SH-CHAR-BALAAM-V01",
+    "SH-CHAR-BALAK-V01",
+    "SH-CHAR-JOHA-V01",
+    "SH-CHAR-ORPAH-V01",
+    "SH-CHAR-ABIDAN-V01",
+    "SH-CHAR-MOSES-V01",
+    "SH-CHAR-ZIMRI-V01",
+    "SH-CHAR-COZBI-V01",
+    "SH-CHAR-PHINEHAS-V01",
+    "SH-CHAR-OSHNA-V01",
+    "SH-COVER-001-V01",
+    "SH-SCENE-001-V01",
+    "SH-SCENE-002-V01",
+    "SH-SCENE-003-V01",
+    "SH-SCENE-004-V01",
+    "SH-SCENE-005-V01",
+    "SH-SCENE-006-V01"
+  ]
+}

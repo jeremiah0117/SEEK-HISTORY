@@ -51,3 +51,7 @@ HTML 不使用 fetch 读取本地 JSON、不依赖服务端或框架，目录由
 
 ## 维护与同步
 GitHub main 是资料权威源；每次同步记录提交号；无 Git 使用 ZIP 独立快照。现有文件不可擅自覆盖，新增源内容和生成的 HTML 同次提交，更新 catalog.json。GitHub 只存资料而非实时同步各 Agent 的记忆。避免将个人数据、凭据、私人信仰反馈或未授权素材纳入共享库。
+
+## 品牌共享美术资产中心（V0.1）
+
+shared-assets/index.html 为离线中心入口，asset-catalog.json 为唯一资产台账，production-standard.md 定义生产、版权和验收。各作品 design/ 维护艺术方向及执行计划、assets/manifest.json 只索引全局资产ID；后续 visual-v1/ 独立呈现视觉增强版，不改原始文本。当前什亭迷局17张首批素材均为计划，先制作4张视觉样板。静态看板更新时应与台账同步。

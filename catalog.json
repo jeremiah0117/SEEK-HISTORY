@@ -172,9 +172,26 @@
           ],
           "asset_root": "projects/script-mystery/works/shittim/assets/",
           "visibility": "internal-intended",
-          "spoilers": true
+          "spoilers": true,
+          "visual_edition": {
+            "id": "v8-visual-v1",
+            "status": "planned",
+            "plan": "projects/script-mystery/works/shittim/design/visual-production-plan.md",
+            "character_design": "projects/script-mystery/works/shittim/design/character-design.md",
+            "prompts": "projects/script-mystery/works/shittim/design/image-prompts.md",
+            "asset_manifest": "projects/script-mystery/works/shittim/assets/manifest.json"
+          }
         }
       ]
     }
-  ]
+  ],
+  "shared_assets": {
+    "name": "数字美术资产中心",
+    "entry": "shared-assets/index.html",
+    "registry": "shared-assets/asset-catalog.json",
+    "standard": "shared-assets/production-standard.md",
+    "status": "planning",
+    "planned_count": 17,
+    "approved_count": 0
+  }
 }
