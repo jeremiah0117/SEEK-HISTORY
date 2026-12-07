@@ -23,3 +23,7 @@ main 仅收审核后的正式资产或明确标注的规划。生产用独立分
 
 ## 6. 通用 AI 工作指令
 读取 AGENTS.md、catalog.json、shared-assets/asset-catalog.json 及对应作品设计方案，按 pilot 队列生成或获取合法素材，校验文件、记录来源，提交至独立研发分支。未经授权不写远程；不改动原文、不将 planned 当作成品。不能生成或保存真实图片时，输出待执行的精确清单，不虚报。
+
+## 7. 强制历史审核
+
+遵守 [品牌历史考据总则](../docs/standards/historical-integrity.md) 及作品 historical_policy。每项素材生成前完成时代、地域、身份、来源与禁用元素核对；在资产台账填 historical_review 实际字段，审核未通过不得 approved/integrated。不得把素材生成结果当作史料；历史审核与版权/视觉审核独立。

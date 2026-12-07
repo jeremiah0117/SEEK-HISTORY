@@ -12,7 +12,8 @@
     "agent_instructions": "AGENTS.md",
     "architecture": "docs/repository-architecture.md",
     "plans_index": "docs/plans/README.md",
-    "collaboration": "docs/plans/ai-collaboration.md"
+    "collaboration": "docs/plans/ai-collaboration.md",
+    "historical_standard": "docs/standards/historical-integrity.md"
   },
   "projects": [
     {
@@ -182,7 +183,15 @@
             "character_design": "projects/script-mystery/works/shittim/design/character-design.md",
             "prompts": "projects/script-mystery/works/shittim/design/image-prompts.md",
             "asset_manifest": "projects/script-mystery/works/shittim/assets/manifest.json",
-            "html_ux_proposal": "projects/script-mystery/works/shittim/design/html-ux-proposal.md"
+            "html_ux_proposal": "projects/script-mystery/works/shittim/design/html-ux-proposal.md",
+            "historical_policy": "projects/script-mystery/works/shittim/design/history/policy.json",
+            "historical_required_read": [
+              "projects/script-mystery/works/shittim/design/history/world-bible.md",
+              "projects/script-mystery/works/shittim/design/history/visual-constraints.md",
+              "projects/script-mystery/works/shittim/design/history/source-register.md",
+              "projects/script-mystery/works/shittim/design/history/review-gate.md",
+              "docs/standards/historical-integrity.md"
+            ]
           }
         }
       ]

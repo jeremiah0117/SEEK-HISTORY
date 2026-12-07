@@ -20,5 +20,9 @@
 - [生产、授权及审核标准](../../shared-assets/production-standard.md)。
 - [资产登记台账](../../shared-assets/asset-catalog.json) · [离线管理看板](../../shared-assets/index.html) · [作品素材索引](../../projects/script-mystery/works/shittim/assets/manifest.json)。
 
+## 历史真实性与美术考据（必读）
+- [品牌历史考据总则](../standards/historical-integrity.md)
+- [什亭历史世界观](../../projects/script-mystery/works/shittim/design/history/world-bible.md) · [历史美术约束](../../projects/script-mystery/works/shittim/design/history/visual-constraints.md) · [来源登记册](../../projects/script-mystery/works/shittim/design/history/source-register.md) · [审核关卡](../../projects/script-mystery/works/shittim/design/history/review-gate.md) · [机器可读政策](../../projects/script-mystery/works/shittim/design/history/policy.json)
+
 ## 当前实施边界
 已建共享库及规划文档、品牌/项目/作品导航、资产中心看板；首批17张全部待制作，先4张样板；没有正式图片，也没有完成视觉增强版角色阅读器或V9改稿。此前建议的33张总候选中另16张尚未立项。工作分支和审核后合并是后续生产规则；本次只提交方案归档，未改原文。原始图片参考未核实出处及许可。仓库公开，仍需团队自行决定保密权限。

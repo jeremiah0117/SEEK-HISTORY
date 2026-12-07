@@ -35,3 +35,7 @@ V8 完整剧本、10份角色 HTML/Word、V5 线索卡为只读母本。保留�
 
 ## 任务边界
 本轮仅冻结内容、制作与整合视觉，未批准任何剧情或神学改写；当前没有图片、HTML 成品或实测结果。生产负责人及实际审核人由团队指定。
+
+## 生产前历史约束（必读）
+
+[历史世界观](history/world-bible.md) · [视觉约束](history/visual-constraints.md) · [来源登记册](history/source-register.md) · [审核规程](history/review-gate.md) · [机器可读政策](history/policy.json)。SH-HIST-V1.0 优先于美术偏好；每次生成均附完整历史提示与来源记录，未通过不批准。此规则不改变V8内容。

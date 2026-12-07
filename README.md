@@ -20,6 +20,10 @@ git clone https://github.com/jeremiah0117/SEEK-HISTORY.git
 
 - [全部方案总索引](docs/plans/README.md) · [AI 协作工作流](docs/plans/ai-collaboration.md)
 
+## 历史真实性规范（素材制作必读）
+
+- [品牌历史考据总则](docs/standards/historical-integrity.md) · [什亭历史世界观](projects/script-mystery/works/shittim/design/history/world-bible.md) · [历史美术约束](projects/script-mystery/works/shittim/design/history/visual-constraints.md) · [历史来源](projects/script-mystery/works/shittim/design/history/source-register.md) · [审核关卡](projects/script-mystery/works/shittim/design/history/review-gate.md)
+
 ## 品牌共享美术资产
 
 - [数字美术资产中心](shared-assets/index.html) · [资产生产标准](shared-assets/production-standard.md) · [统一资产台账](shared-assets/asset-catalog.json)

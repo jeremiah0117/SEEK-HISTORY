@@ -32,3 +32,7 @@ SEEK-HISTORY 是品牌名（寻见），不是某一部剧本杀的名称。剧�
 ## 6. 方案索引
 
 读取 docs/plans/README.md 获取已归档的品牌、协作、产品、美术和HTML方案。当前优先 V8 视觉增强，不执行 V9 剧情改写；实际制作状态以资产台账为准。
+
+## 7. 强制历史真实性关卡
+
+所有历史题材素材生成前须读取 docs/standards/historical-integrity.md，以及 catalog.json 中对应作品的 historical_policy 和 historical_required_read。什亭迷局使用 SH-HIST-V1.0，先读 design/history/，再读取原角色、素材提示和台账。历史规范优先于纯美术偏好；明确记录实际来源和不确定性，使用统一前缀与禁用后缀，审核前不得 approved/integrated。与原文冲突只登记，不擅自修改母本。历史审核与版权及美术审核分别完成。

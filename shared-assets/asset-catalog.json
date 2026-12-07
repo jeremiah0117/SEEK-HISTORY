@@ -37,7 +37,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "巴兰，比珥之子，外邦先知。成熟成年至年长，风霜感、灰褐短至中长胡须、深棕织物披肩、沉静直视；不可用反派暗示。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。"
+      "prompt": "巴兰，比珥之子，外邦先知。成熟成年至年长，风霜感、灰褐短至中长胡须、深棕织物披肩、沉静直视；不可用反派暗示。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-CHAR-BALAK-V01",
@@ -63,7 +78,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "巴勒，西拨之子，摩押王。成熟成年，端正深色胡须，砂岩色织物外衣、克制的青铜饰物，威严但不显邪恶。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。"
+      "prompt": "巴勒，西拨之子，摩押王。成熟成年，端正深色胡须，砂岩色织物外衣、克制的青铜饰物，威严但不显邪恶。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-CHAR-JOHA-V01",
@@ -89,7 +119,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "约哈，以色列普通男丁（剧本化名）。年轻成年，朴素麻布与羊毛质感，亲切而略显紧张；不表现瘟疫伤痕。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。"
+      "prompt": "约哈，以色列普通男丁（剧本化名）。年轻成年，朴素麻布与羊毛质感，亲切而略显紧张；不表现瘟疫伤痕。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-CHAR-ORPAH-V01",
@@ -115,7 +160,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "俄珥巴，摩押女子（剧本化名）。成年女性，深色发辫、层叠朴素织物与少量饰物，自然从容；不性化，不与路得记人物合并。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。"
+      "prompt": "俄珥巴，摩押女子（剧本化名）。成年女性，深色发辫、层叠朴素织物与少量饰物，自然从容；不性化，不与路得记人物合并。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-CHAR-ABIDAN-V01",
@@ -141,7 +201,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "亚比但，便雅悯族长（本作剧情设定）。成熟成年，较端正的胡须，素色披肩与织带，沉稳有责任感；不呈现死亡状态。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。"
+      "prompt": "亚比但，便雅悯族长（本作剧情设定）。成熟成年，较端正的胡须，素色披肩与织带，沉稳有责任感；不呈现死亡状态。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-CHAR-MOSES-V01",
@@ -167,7 +242,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "摩西，以色列领袖，旷野晚期。年长男性，灰白胡须、自然皱纹、朴素织物披风；可有木杖但不突出；谦逊坚定。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。"
+      "prompt": "摩西，以色列领袖，旷野晚期。年长男性，灰白胡须、自然皱纹、朴素织物披风；可有木杖但不突出；谦逊坚定。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-CHAR-ZIMRI-V01",
@@ -193,7 +283,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "心利，撒路之子，西缅宗族首领。年轻成年男性，剪整的深色胡须、较精致的织物披肩；尊重人物，不暗示罪责。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。"
+      "prompt": "心利，撒路之子，西缅宗族首领。年轻成年男性，剪整的深色胡须、较精致的织物披肩；尊重人物，不暗示罪责。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-CHAR-COZBI-V01",
@@ -219,7 +324,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "哥斯比，米甸首领苏珥之女。成年女性，深发、质朴而较精致的层叠衣饰、小型青铜饰物；端庄、有主体性，不性化。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。"
+      "prompt": "哥斯比，米甸首领苏珥之女。成年女性，深发、质朴而较精致的层叠衣饰、小型青铜饰物；端庄、有主体性，不性化。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-CHAR-PHINEHAS-V01",
@@ -245,7 +365,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "非尼哈，祭司，以利亚撒之子，亚伦之孙。成年男性，浅色织物、朴素庄重的仪态；不展示伤害、血迹或胜利姿态。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。"
+      "prompt": "非尼哈，祭司，以利亚撒之子，亚伦之孙。成年男性，浅色织物、朴素庄重的仪态；不展示伤害、血迹或胜利姿态。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-CHAR-OSHNA-V01",
@@ -271,7 +406,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "押拿，以色列审判官（剧本化名）。成熟成年男性，简洁粗织衣饰与朴素腰带，审慎而平静；不持武器。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。"
+      "prompt": "押拿，以色列审判官（剧本化名）。成熟成年男性，简洁粗织衣饰与朴素腰带，审慎而平静；不持武器。电影感历史人物档案；古代近东旷野背景的艺术演绎，不宣称精确考古复原；自然侧光、低饱和砂岩和深橄榄色、真实织物质感、克制细节。所有人物同一光线、背景距离、半身构图和镜头尺度，平视，不暗示阵营、罪责或结局；无文字、无水印、无现代物件、无中世纪盔甲、无奇幻特效。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-COVER-001-V01",
@@ -297,7 +447,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "古代近东旷野营地远景，一棵树冠舒展的金合欢类树作为前景，远处帐棚、山地与薄暮；自然光影、沉静悬疑氛围，预留标题空间，不生成文字，不绘制任何剧情证据。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。"
+      "prompt": "古代近东旷野营地远景，一棵树冠舒展的金合欢类树作为前景，远处帐棚、山地与薄暮；自然光影、沉静悬疑氛围，预留标题空间，不生成文字，不绘制任何剧情证据。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-SCENE-001-V01",
@@ -323,7 +488,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "旷野营地的宽景，稀疏树木、织物帐棚、遥远山地，自然晨昏光，历史背景艺术演绎，不声称具体布局或确切位置。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。"
+      "prompt": "旷野营地的宽景，稀疏树木、织物帐棚、遥远山地，自然晨昏光，历史背景艺术演绎，不声称具体布局或确切位置。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-SCENE-002-V01",
@@ -349,7 +529,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "古代近东王室室内的想象，朴素石质结构、织物与油灯，克制而有王权感，不引入虚构铭文或秘密会议。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。"
+      "prompt": "古代近东王室室内的想象，朴素石质结构、织物与油灯，克制而有王权感，不引入虚构铭文或秘密会议。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-SCENE-003-V01",
@@ -375,7 +570,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "崎岖旷野小径，岩地和稀疏植被，远处普通旅人及驴可选，作为行旅背景，不描绘神的形象或额外线索。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。"
+      "prompt": "崎岖旷野小径，岩地和稀疏植被，远处普通旅人及驴可选，作为行旅背景，不描绘神的形象或额外线索。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-SCENE-004-V01",
@@ -401,7 +611,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "旷野帐棚群与较庄重的帐幕远景，克制自然光，结构仅为示意，不宣称复原准确，不描绘神的形象。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。"
+      "prompt": "旷野帐棚群与较庄重的帐幕远景，克制自然光，结构仅为示意，不宣称复原准确，不描绘神的形象。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-SCENE-005-V01",
@@ -427,7 +652,22 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "山地石质祭坛与旷野远景，静态背景，不暗示不存在的献祭细节，不表现血腥。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。"
+      "prompt": "山地石质祭坛与旷野远景，静态背景，不暗示不存在的献祭细节，不表现血腥。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     },
     {
       "id": "SH-SCENE-006-V01",
@@ -453,7 +693,24 @@
       "license_status": "pending",
       "sha256": null,
       "review": null,
-      "prompt": "古代近东宴席氛围，普通陶器、织物、食物与柔和灯光，不突出特定物件，不生成暗号或秘密证据。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。"
+      "prompt": "古代近东宴席氛围，普通陶器、织物、食物与柔和灯光，不突出特定物件，不生成暗号或秘密证据。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "status": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      }
     }
-  ]
+  ],
+  "historical_policy": "projects/script-mystery/works/shittim/design/history/policy.json",
+  "historical_policy_version": "SH-HIST-V1.0"
 }
