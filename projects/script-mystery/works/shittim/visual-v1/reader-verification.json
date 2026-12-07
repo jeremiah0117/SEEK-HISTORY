@@ -1,0 +1,48 @@
+{
+  "base_commit": "8bf089105b1b62b14ba7d3d373d4892eadbd3d01",
+  "documents": [
+    {
+      "file": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局（修订版8）.docx",
+      "source_sha": "19d5e4f5f35e88bcfa8b80b67f0bae9b159d581e",
+      "paragraphs": 745,
+      "tables": 26,
+      "rows": 75,
+      "cells": 123,
+      "numbered": 67,
+      "number_formats": [
+        "decimal",
+        "bullet"
+      ],
+      "clue_cards": 0,
+      "body_text_exact": true,
+      "word_footer_text": [
+        "1"
+      ],
+      "word_footer_fields": [
+        " PAGE "
+      ],
+      "word_body_field_count": 17
+    },
+    {
+      "file": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局·线索卡打印稿（修订版5）.docx",
+      "source_sha": "582012dd834a96b964ed083a4ee98820563587a5",
+      "paragraphs": 70,
+      "tables": 14,
+      "rows": 45,
+      "cells": 45,
+      "numbered": 0,
+      "number_formats": [],
+      "clue_cards": 12,
+      "body_text_exact": true,
+      "word_footer_text": [],
+      "word_footer_fields": [],
+      "word_body_field_count": 0
+    }
+  ],
+  "notes": [
+    "Paragraph text compares actual HTML decoded text against ordered Word w:t content, including empty paragraphs.",
+    "Tables, rows and cell counts match; original Word automatic numbering rendered separately, cached field display text retained.",
+    "Exact pagination and fonts intentionally differ from Word; browser/print visual review pending.",
+    "No approved asset in authoritative registry at first-phase check."
+  ]
+}
