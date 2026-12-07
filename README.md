@@ -16,6 +16,10 @@ git clone https://github.com/jeremiah0117/SEEK-HISTORY.git
 
 下载并解压整个目录，再双击 index.html。已有本地 Git 副本先确认工作区干净再快进更新。GitHub 网页通常显示 HTML 源文件，离线页面应在本地浏览器打开。
 
+## 方案、建议与规划
+
+- [全部方案总索引](docs/plans/README.md) · [AI 协作工作流](docs/plans/ai-collaboration.md)
+
 ## 品牌共享美术资产
 
 - [数字美术资产中心](shared-assets/index.html) · [资产生产标准](shared-assets/production-standard.md) · [统一资产台账](shared-assets/asset-catalog.json)

@@ -28,3 +28,7 @@ SEEK-HISTORY 是品牌名（寻见），不是某一部剧本杀的名称。剧�
 ## 5. 数字美术资产协作
 
 读取 shared-assets/asset-catalog.json、shared-assets/production-standard.md 及作品 design/visual-production-plan.md。素材状态必须真实，planned_path 不代表实际文件；先做 pilot 再批量制作，未经审核不标 approved 或 integrated。网络参考图未核权不得用作正式资产。原始剧本不改写；视觉版与 V9 内容版独立管理。品牌共享资产以 ID 和历史时期复用，化名及特定剧情角色不得混入其他作品。用户未授权远程写入时仅本地工作。
+
+## 6. 方案索引
+
+读取 docs/plans/README.md 获取已归档的品牌、协作、产品、美术和HTML方案。当前优先 V8 视觉增强，不执行 V9 剧情改写；实际制作状态以资产台账为准。

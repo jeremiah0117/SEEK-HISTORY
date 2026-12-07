@@ -10,7 +10,9 @@
     "default_branch": "main",
     "entry": "index.html",
     "agent_instructions": "AGENTS.md",
-    "architecture": "docs/repository-architecture.md"
+    "architecture": "docs/repository-architecture.md",
+    "plans_index": "docs/plans/README.md",
+    "collaboration": "docs/plans/ai-collaboration.md"
   },
   "projects": [
     {
@@ -179,7 +181,8 @@
             "plan": "projects/script-mystery/works/shittim/design/visual-production-plan.md",
             "character_design": "projects/script-mystery/works/shittim/design/character-design.md",
             "prompts": "projects/script-mystery/works/shittim/design/image-prompts.md",
-            "asset_manifest": "projects/script-mystery/works/shittim/assets/manifest.json"
+            "asset_manifest": "projects/script-mystery/works/shittim/assets/manifest.json",
+            "html_ux_proposal": "projects/script-mystery/works/shittim/design/html-ux-proposal.md"
           }
         }
       ]
@@ -192,6 +195,7 @@
     "standard": "shared-assets/production-standard.md",
     "status": "planning",
     "planned_count": 17,
-    "approved_count": 0
+    "approved_count": 0,
+    "roadmap": "shared-assets/asset-roadmap.md"
   }
 }
