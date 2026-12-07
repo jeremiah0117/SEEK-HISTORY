@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "seek-history",
+    "name": "SEEK-HISTORY",
+    "display_name": "寻见"
+  },
+  "repository": {
+    "url": "https://github.com/jeremiah0117/SEEK-HISTORY",
+    "default_branch": "main",
+    "entry": "index.html",
+    "agent_instructions": "AGENTS.md",
+    "architecture": "docs/repository-architecture.md"
+  },
+  "projects": [
+    {
+      "id": "script-mystery",
+      "name": "剧本杀",
+      "status": "research",
+      "entry": "projects/script-mystery/index.html",
+      "works": [
+        {
+          "id": "shittim",
+          "sequence": 1,
+          "title": "槐树下的毒饵：什亭迷局",
+          "status": "research",
+          "entry": "projects/script-mystery/works/shittim/index.html",
+          "versions": [
+            {
+              "id": "v8",
+              "type": "source",
+              "status": "baseline"
+            },
+            {
+              "id": "clues-v5",
+              "type": "source",
+              "status": "baseline"
+            },
+            {
+              "id": "v9",
+              "type": "proposal",
+              "status": "draft"
+            }
+          ],
+          "documents": [
+            {
+              "id": "review-v8",
+              "source": "docs/shittim/V8-product-review.md",
+              "html": "projects/script-mystery/works/shittim/review-v8.html"
+            },
+            {
+              "id": "plan-v9",
+              "source": "docs/shittim/V9-development-plan.md",
+              "html": "projects/script-mystery/works/shittim/plan-v9.html"
+            },
+            {
+              "id": "source-inventory",
+              "source": "docs/shittim/source-inventory.md"
+            }
+          ],
+          "originals": [
+            {
+              "path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局·线索卡打印稿（修订版5）.docx",
+              "bytes": 11690,
+              "git_blob_sha": "582012dd834a96b964ed083a4ee98820563587a5"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局（修订版8）.docx",
+              "bytes": 50399,
+              "git_blob_sha": "19d5e4f5f35e88bcfa8b80b67f0bae9b159d581e"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-01-巴兰.docx",
+              "bytes": 11451,
+              "git_blob_sha": "dc2680cd127592d1d845824f8c2ee9ccd6360d73"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-01-巴兰.html",
+              "bytes": 11912,
+              "git_blob_sha": "26f11db2e4d1d42bda9793935fde497e8d5cfcb6"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-02-巴勒.docx",
+              "bytes": 10926,
+              "git_blob_sha": "1796210a84d2e120689c02656c954b51054a36ed"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-02-巴勒.html",
+              "bytes": 10909,
+              "git_blob_sha": "6d232dab5e14afdd8304eee37073fb33a3663bec"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-03-约哈.docx",
+              "bytes": 11438,
+              "git_blob_sha": "1dfcad7393c4f2eba9db72c95721d3a8aec07817"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-03-约哈.html",
+              "bytes": 11804,
+              "git_blob_sha": "45cf85a24619a287992a5ce32d9836e804945e39"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-04-俄珥巴.docx",
+              "bytes": 11261,
+              "git_blob_sha": "90cd12c457ea0849b891361ad548bb0e77602786"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-04-俄珥巴.html",
+              "bytes": 11476,
+              "git_blob_sha": "fc2926fe82dbc9d7e55de3b689cb6c02bffa44eb"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-05-亚比但.docx",
+              "bytes": 10366,
+              "git_blob_sha": "c77ff799ea4ed3dc2fb89ec0ba91bc9e3f15217f"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-05-亚比但.html",
+              "bytes": 9490,
+              "git_blob_sha": "a65765cfd3ddf25b10891a2e2cd2468e327c3250"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-06-摩西.docx",
+              "bytes": 10144,
+              "git_blob_sha": "edacd92f15250f54cbd03b28007111d2c30f9580"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-06-摩西.html",
+              "bytes": 9271,
+              "git_blob_sha": "f5fd2bc8b9fc610b150ed80807ef93a09dcecd7c"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-07-心利.docx",
+              "bytes": 10634,
+              "git_blob_sha": "63ab78cf1c77df9ed0fc01f3d55c17234104c7c6"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-07-心利.html",
+              "bytes": 10205,
+              "git_blob_sha": "1ddc3e066a2bd2d9bc31ec99074c45bc152e1450"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-08-哥斯比.docx",
+              "bytes": 10816,
+              "git_blob_sha": "038cf77d32759dbba389ae4a0959ca9e24ad7c3e"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-08-哥斯比.html",
+              "bytes": 10632,
+              "git_blob_sha": "c76cf08f0c5d2736be295790bd0405c6aef83b34"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-09-非尼哈.docx",
+              "bytes": 10529,
+              "git_blob_sha": "effe6ee67d0afcfd13304314c1a425171ff64ea7"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-09-非尼哈.html",
+              "bytes": 10185,
+              "git_blob_sha": "d0da66588fdee792aaa892f169f6db0492ffb728"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-10-押拿.docx",
+              "bytes": 10396,
+              "git_blob_sha": "5fae86644184c2ebef2a18b93f9224b742beb2ce"
+            },
+            {
+              "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-10-押拿.html",
+              "bytes": 9550,
+              "git_blob_sha": "d21dec0a141dcd3290efe63829955ac2d30f1b66"
+            }
+          ],
+          "asset_root": "projects/script-mystery/works/shittim/assets/",
+          "visibility": "internal-intended",
+          "spoilers": true
+        }
+      ]
+    }
+  ]
+}
