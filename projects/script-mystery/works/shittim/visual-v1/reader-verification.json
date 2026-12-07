@@ -44,5 +44,14 @@
     "Tables, rows and cell counts match; original Word automatic numbering rendered separately, cached field display text retained.",
     "Exact pagination and fonts intentionally differ from Word; browser/print visual review pending.",
     "No approved asset in authoritative registry at first-phase check."
-  ]
+  ],
+  "remote_readback": {
+    "character_pages": 10,
+    "word_pages": 2,
+    "home_links_checked": true,
+    "host_anchor": "word-h-46",
+    "clues": 12,
+    "original_paths_changed_in_main_compare": 0,
+    "browser_test": "not executed; repository checkout unavailable in local container"
+  }
 }
