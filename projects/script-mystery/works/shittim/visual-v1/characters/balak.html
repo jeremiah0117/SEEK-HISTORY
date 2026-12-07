@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>巴勒 · V8视觉阅读样板 | SEEK-HISTORY</title><style>
+
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+
+body {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+  max-width: var(--page-content-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding: var(--margin-page) 0;
+}
+
+
+/* 页面规则与页眉页脚模型 */
+@page { @bottom-center { content: counter(page); }
+
+@page cover { @bottom-center { content: none; }
+
+section[role="cover"] { page: cover; }
+
+
+h1, h2, h3, h4 {
+  font-family: var(--ff-heading);
+  line-height: var(--lh-heading);
+  font-weight: var(--fw-bold);
+  color: var(--color-text);
+  margin-top: var(--spacing-section);
+  margin-bottom: var(--spacing-paragraph);
+}
+
+h1 { font-size: var(--fs-h1); text-align: center; }
+
+h2 { font-size: var(--fs-h2); border-bottom: 2px solid var(--color-primary); padding-bottom: var(--spacing-xs); }
+
+h3 { font-size: var(--fs-h3); }
+
+h4.act { font-size: var(--fs-h3); font-weight: bold; color: var(--color-primary); page-break-before: always; }
+
+
+section[role="body"] p { margin-bottom: var(--spacing-paragraph); text-indent: 2em; }
+
+
+ul, ol { padding-left: var(--indent-list); margin-bottom: var(--spacing-paragraph); }
+
+li { margin-bottom: var(--spacing-xs); }
+
+
+table { border-collapse: collapse; width: 100%; margin-bottom: var(--spacing-block); }
+
+th, td { padding: var(--spacing-cell); border: 1px solid var(--color-border); font-size: var(--fs-body); line-height: var(--lh-body); }
+
+th { font-weight: var(--fw-bold); background: var(--color-highlight); font-family: var(--ff-heading); }
+
+caption { font-size: var(--fs-small); margin-bottom: var(--spacing-s); text-align: left; color: var(--color-muted); }
+
+
+/* 封面 */
+.cover-eyebrow { text-align: center; font-size: var(--fs-body); color: var(--color-muted); margin-top: var(--cover-gap-top); }
+
+.cover-title { text-align: center; font-size: var(--fs-title); font-weight: var(--fw-bold); font-family: var(--ff-heading); margin-top: var(--cover-gap); }
+
+.cover-subtitle { text-align: center; font-size: var(--fs-body); color: var(--color-text); margin-top: var(--cover-gap); }
+
+.cover-meta { text-align: center; font-size: var(--fs-body); color: var(--color-muted); margin-top: var(--cover-gap-meta); }
+
+
+/* 经文卡：多段落底纹块用单列表格承载 */
+table.verse-card td { background: var(--color-highlight); border: 1px solid var(--color-border); }
+
+table.verse-card td p { text-indent: 0; margin-bottom: var(--spacing-paragraph); }
+
+
+/* 角色标签行 */
+p.role-tag { text-indent: 0; font-weight: var(--fw-bold); }
+
+
+p.doc-footer { margin-top: var(--spacing-section); color: var(--color-muted); font-size: var(--fs-small); text-indent: 0; }
+</style><link rel="stylesheet" href="../css/visual.css"></head><body><header class="sh-top sh-ui"><div class="sh-top-inner"><span class="sh-kicker">SEEK-HISTORY · 寻见 / WORK 001</span><a href="../index.html">返回作品入口</a></div></header><main class="sh-shell"><div class="sh-notice sh-ui"><strong>内部阅读样板 · 巴勒</strong><p>角色专用内容包含剧透；按主持人要求阅读。原文完整保留，导航不是安全权限。肖像尚待历史、版权和美术审核，当前采用无图版式。</p><a href="../../../../../../%E6%A7%90%E6%A0%91%E4%B8%8B%E7%9A%84%20%E6%AF%92%E9%A5%B5%EF%BC%9A%E4%BB%80%E4%BA%AD%E8%BF%B7%E5%B1%80/%E8%A7%92%E8%89%B2%E5%89%A7%E6%9C%AC-%E4%BF%AE%E8%AE%A2%E7%89%888/%E8%A7%92%E8%89%B2%E5%89%A7%E6%9C%AC-02-%E5%B7%B4%E5%8B%92.html">查看原始 HTML</a></div><div class="sh-toolbar sh-ui" role="group" aria-label="阅读设置"><button class="sh-button" data-action="smaller">A−</button><button class="sh-button" data-action="reset" data-size-label>100%</button><button class="sh-button" data-action="larger">A+</button><button class="sh-button" data-action="theme" aria-pressed="false">夜间模式</button><button class="sh-button" data-action="print">打印</button><button class="sh-button" data-action="top">回到顶部</button><span class="sh-progress">阅读位置 <span data-progress>0%</span></span><div class="sh-meter" aria-hidden="true"><span></span></div></div><div class="sh-layout"><aside class="sh-toc sh-ui" aria-label="章节导航"><strong>章节导航</strong><div class="sh-toc-links"></div><small>关闭 JavaScript 仍可完整阅读。</small></aside><article class="sh-original" data-source="6d232dab5e14afdd8304eee37073fb33a3663bec"><!-- ORIGINAL_BODY_START -->
+
+<section role="cover">
+  <p class="cover-eyebrow">圣经剧本杀 · 民数记 25 章</p>
+  <p class="cover-title">巴勒 —— 西拨的儿子，摩押王（从犯）</p>
+  <p class="cover-subtitle">《槐树下的毒饵：什亭迷局》角色剧本</p>
+  <p class="cover-meta">本卡仅供扮演者本人阅读 · 请勿翻看他人角色卡</p>
+</section>
+
+<section role="body" data-page-restart="1">
+
+<h3>2. 巴勒 —— 西拨的儿子，摩押王（从犯）</h3>
+
+<p class="role-tag">卷首 · 背景经文（先读这一页）：</p>
+
+<p>民 22–24 章梗概：摩押王巴勒见以色列人灭了亚摩利王西宏和巴珊王噩，心里惧怕，与米甸的长老商议后，派人带着卦金到米所波大米请先知巴兰来咒诅以色列。神先是不许巴兰去，后来许他去，但只许他说神让他说的话；路上驴开口拦他。到了摩押，巴勒带他上山，三次筑坛献祭，巴兰四次开口，说出来的全是祝福。事后经上记着：巴兰起来回他本地去，巴勒也回去了。</p>
+
+<table class="verse-card">
+  <thead>
+    <tr><th>民数记 25 章（和合本；第 8 节据和合本 2010 译作"帐棚"）</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>
+      <p>1 以色列人住在什亭，百姓与摩押女子行起淫乱。</p>
+      <p>2 因为这女子叫百姓来，一同给她们的神献祭，百姓就吃她们的祭物，跪拜她们的神。</p>
+      <p>3 以色列人与巴力毗珥连合，耶和华的怒气就向以色列人发作。</p>
+      <p>4 耶和华吩咐摩西说："将百姓中所有的族长在我面前对着日头悬挂，使我向以色列人所发的怒气可以消了。"</p>
+      <p>5 于是摩西吩咐以色列的审判官说："凡属你们的人，有与巴力毗珥连合的，你们各人要把他们杀了。"</p>
+      <p>6 摩西和以色列全会众正在会幕门前哭泣的时候，谁知，有以色列中的一个人，当他们眼前，带着一个米甸女人到他弟兄那里去。</p>
+      <p>7 祭司亚伦的孙子、以利亚撒的儿子非尼哈看见了，就从会中起来，手里拿着枪，</p>
+      <p>8 跟随那以色列人进帐棚里去，便将以色列人和那女人由腹中刺透。这样，在以色列人中瘟疫就止息了。</p>
+      <p>9 那时遭瘟疫死的，有二万四千人。</p>
+      <p>10 耶和华晓谕摩西说：</p>
+      <p>11 "祭司亚伦的孙子、以利亚撒的儿子非尼哈，使我向以色列人所发的怒消了，因他在他们中间，以我的忌邪为心，使我不在忌邪中把他们除灭。</p>
+      <p>12 因此，你要说：'我将我平安的约赐给他。</p>
+      <p>13 这约要给他和他的后裔，作为永远当祭司职任的约，因他为神有忌邪的心，为以色列人赎罪。'"</p>
+      <p>14 那与米甸女人一同被杀的以色列人，名叫心利，是撒路的儿子，是西缅一个宗族的首领。</p>
+      <p>15 那被杀的米甸女人，名叫哥斯比，是苏珥的女儿；这苏珥是米甸一个宗族的首领。</p>
+      <p>16 耶和华晓谕摩西说：</p>
+      <p>17 "你要扰害米甸人，击杀他们；</p>
+      <p>18 因为他们用诡计扰害你们，在毗珥的事上和他们的姊妹、米甸首领的女儿哥斯比的事上，用这诡计诱惑了你们；这哥斯比，当瘟疫流行的日子，因毗珥的事被杀了。"</p>
+    </td></tr>
+  </tbody>
+</table>
+
+<h4 class="act">第一幕 · 读完卷首接着读，读完停</h4>
+
+<p class="role-tag">人物介绍：</p>
+
+<p>我叫巴勒，西拨的儿子，摩押王。我在位这些年，亲眼看着以色列人灭掉我的两个邻居——亚摩利王西宏和巴珊王噩。如今这百姓扎营在我的边境上，人多得像牛要吃尽田间的草。</p>
+
+<p class="role-tag">我的经历：</p>
+
+<p>探子回报的那一天起，我就没睡过一个整觉。西宏比我强，噩也比我强，他们都没了。我把摩押的长老召来商议，越商议越慌，最后决定请米甸的长老一起想办法。这是我做的第一个决定：拉米甸下水。</p>
+
+<p>有人出主意，说米所波大米有个先知巴兰，咒诅谁谁就倒。我派长老带着卦金去请，摩押的长老和米甸的长老一起去的。第一次他拒了。我不死心，派了更尊贵的王子再去，应许他极大的尊荣。这一次他来了。</p>
+
+<p>后来的事，是我在山头上亲眼看着的。三次筑坛，四次开口，我一次次等着听以色列的灭门咒，听到的全是祝福。我气得拍巴掌，冲他喊：我召你来是咒诅我的仇敌，你倒三次祝福他们！巴兰只回我一句：神怎么说，他就得怎么说。我当时恨不得杀了他。</p>
+
+<p>可他临走前把我和米甸的首领叫到一处，说了另一番话。他说，咒诅这条路已经试死了，神护着这百姓，从外面动不了他们。但神是忌邪的神——叫这百姓自己犯罪，神自己会收拾他们。他教我拿女子作饵，去"款待"以色列人。</p>
+
+<p>我照办了。这事在摩押不难办——我们庙里拜巴力毗珥，庙妓与来拜神的人行淫，那是敬拜仪式的高潮，是她们受训练的身份。这一回只是让她们换了平常装束出庙门，主动去请以色列人。摩押的女子是我组织起来的，怎么办、说什么话，是我让长老们定的。米甸那边，苏珥连自己的女儿都派了出来。后来瘟疫在以色列营里杀了二万四千人，我听到消息，心里先是痛快，跟着又发毛——我清楚这百姓的神有多厉害，我不知道这笔账什么时候算到摩押头上。</p>
+
+<p class="role-tag">我的开场陈述：</p>
+
+<p>我是巴勒，摩押王。以色列人灭了我的邻居亚摩利王西宏和巴珊王噩，如今就扎营在我边境上，我怕他们，这我不否认。我请过先知巴兰来咒诅他们，那是几个月前的事，结果咒诅全变成了祝福，事情没办成，巴兰也回去了。我想灭他们，这是谁都知道的事。至于什亭出的这件事——他们的百姓自己跟摩押女子行淫、拜偶像，是他们自己得罪自己的神，与我有什么相干？</p>
+
+<p class="role-tag">第一幕你要做的事：</p>
+
+<p>承认你怕以色列、承认你雇过巴兰——这些本来就是人人知道的明账，痛快承认，反而显得你没有别的可藏。但什亭的事要撇开："咒诅没成，我就死心了。百姓自己行淫拜偶像，是他们自己得罪自己的神，与我有什么相干？"</p>
+
+<h4 class="act">第二幕 · 等主持人宣布再往下读</h4>
+
+<p class="role-tag">只有我自己知道的事：</p>
+
+<p>献"女子之计"给我和米甸首领的人，就是巴兰——他没有回本乡，他留在了米甸。我们有约在先：事成之后好处平分，谁出了事都不供出对方。摩押这边的事是我让长老们张罗的；米甸那边，苏珥连女儿都派出来了。</p>
+
+<p class="role-tag">第二幕你要做的事：</p>
+
+<p>让自己看起来就是那个主谋。你越像主谋，巴兰越安全。实在藏不住摩押女子有人组织这件事，就认下摩押这边，把另一半往米甸人身上推："米甸那边也是一起办的，苏珥连女儿都派出来了。"</p>
+
+<h4 class="act">第三幕 · 等主持人宣布再往下读</h4>
+
+<p>无论被怎么逼问，绝不供出巴兰。他被供出来，你也完了。</p>
+
+<p><strong>胜利条件</strong>：巴兰逃脱指认，且你没有被多数人投为"唯一真凶"（被认定是从犯不影响你的胜利）。</p>
+
+<p class="doc-footer">《槐树下的毒饵：什亭迷局》角色剧本 · 卷首经文为和合本（民 25:8 据和合本2010） · 化名角色与证物证词为剧情演绎</p>
+
+</section>
+
+<!-- ORIGINAL_BODY_END --></article></div><footer class="sh-footer sh-ui">V8 Visual Edition 1.0 · Pilot · 未发行 · 正文原件 SHA 6d232dab5e14afdd8304eee37073fb33a3663bec</footer></main><script src="../js/reader.js"></script></body></html>
