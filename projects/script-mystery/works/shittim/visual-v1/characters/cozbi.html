@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>哥斯比 · V8 角色阅读器 | SEEK-HISTORY</title><style>
+
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+
+body {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+  max-width: var(--page-content-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding: var(--margin-page) 0;
+}
+
+
+/* 页面规则与页眉页脚模型 */
+@page { @bottom-center { content: counter(page); }
+
+@page cover { @bottom-center { content: none; }
+
+section[role="cover"] { page: cover; }
+
+
+h1, h2, h3, h4 {
+  font-family: var(--ff-heading);
+  line-height: var(--lh-heading);
+  font-weight: var(--fw-bold);
+  color: var(--color-text);
+  margin-top: var(--spacing-section);
+  margin-bottom: var(--spacing-paragraph);
+}
+
+h1 { font-size: var(--fs-h1); text-align: center; }
+
+h2 { font-size: var(--fs-h2); border-bottom: 2px solid var(--color-primary); padding-bottom: var(--spacing-xs); }
+
+h3 { font-size: var(--fs-h3); }
+
+h4.act { font-size: var(--fs-h3); font-weight: bold; color: var(--color-primary); page-break-before: always; }
+
+
+section[role="body"] p { margin-bottom: var(--spacing-paragraph); text-indent: 2em; }
+
+
+ul, ol { padding-left: var(--indent-list); margin-bottom: var(--spacing-paragraph); }
+
+li { margin-bottom: var(--spacing-xs); }
+
+
+table { border-collapse: collapse; width: 100%; margin-bottom: var(--spacing-block); }
+
+th, td { padding: var(--spacing-cell); border: 1px solid var(--color-border); font-size: var(--fs-body); line-height: var(--lh-body); }
+
+th { font-weight: var(--fw-bold); background: var(--color-highlight); font-family: var(--ff-heading); }
+
+caption { font-size: var(--fs-small); margin-bottom: var(--spacing-s); text-align: left; color: var(--color-muted); }
+
+
+/* 封面 */
+.cover-eyebrow { text-align: center; font-size: var(--fs-body); color: var(--color-muted); margin-top: var(--cover-gap-top); }
+
+.cover-title { text-align: center; font-size: var(--fs-title); font-weight: var(--fw-bold); font-family: var(--ff-heading); margin-top: var(--cover-gap); }
+
+.cover-subtitle { text-align: center; font-size: var(--fs-body); color: var(--color-text); margin-top: var(--cover-gap); }
+
+.cover-meta { text-align: center; font-size: var(--fs-body); color: var(--color-muted); margin-top: var(--cover-gap-meta); }
+
+
+/* 经文卡：多段落底纹块用单列表格承载 */
+table.verse-card td { background: var(--color-highlight); border: 1px solid var(--color-border); }
+
+table.verse-card td p { text-indent: 0; margin-bottom: var(--spacing-paragraph); }
+
+
+/* 角色标签行 */
+p.role-tag { text-indent: 0; font-weight: var(--fw-bold); }
+
+
+p.doc-footer { margin-top: var(--spacing-section); color: var(--color-muted); font-size: var(--fs-small); text-indent: 0; }
+</style><link rel="stylesheet" href="../css/visual.css"></head><body><header class="sh-top sh-ui"><div class="sh-top-inner"><span class="sh-kicker">SEEK-HISTORY · 寻见 / WORK 001</span><a href="../index.html">返回作品入口</a></div></header><main class="sh-shell"><div class="sh-notice sh-ui"><strong>角色档案 08 · 哥斯比</strong><p>仅供本角色扮演者阅读；请遵从原文及主持人的阅读时机。图像尚未通过仓库审核，暂用纯色版式。</p><a href="../../../../../../%E6%A7%90%E6%A0%91%E4%B8%8B%E7%9A%84%20%E6%AF%92%E9%A5%B5%EF%BC%9A%E4%BB%80%E4%BA%AD%E8%BF%B7%E5%B1%80/%E8%A7%92%E8%89%B2%E5%89%A7%E6%9C%AC-%E4%BF%AE%E8%AE%A2%E7%89%888/%E8%A7%92%E8%89%B2%E5%89%A7%E6%9C%AC-08-%E5%93%A5%E6%96%AF%E6%AF%94.html">查看原始 HTML</a></div><div class="sh-toolbar sh-ui" role="group" aria-label="阅读设置"><button class="sh-button" type="button" data-action="smaller" aria-label="缩小字号">A−</button><button class="sh-button" type="button" data-action="reset" data-size-label aria-label="恢复字号">100%</button><button class="sh-button" type="button" data-action="larger" aria-label="增大字号">A+</button><button class="sh-button" type="button" data-action="theme" aria-pressed="false">夜间模式</button><button class="sh-button" type="button" data-action="print">打印</button><button class="sh-button" type="button" data-action="top">回到顶部</button><span class="sh-progress">阅读位置 <span data-progress>0%</span></span><div class="sh-meter" aria-hidden="true"><span></span></div></div><div class="sh-layout"><aside class="sh-toc sh-ui" aria-label="章节导航"><strong>章节导航</strong><nav class="sh-toc-links"></nav><small>关闭 JavaScript 仍可完整阅读。</small></aside><article class="sh-original" data-source="c76cf08f0c5d2736be295790bd0405c6aef83b34"><!-- ORIGINAL_BODY_START -->
+
+<section role="cover">
+  <p class="cover-eyebrow">圣经剧本杀 · 民数记 25 章</p>
+  <p class="cover-title">哥斯比 —— 米甸首领苏珥之女（亡者，追忆席）</p>
+  <p class="cover-subtitle">《槐树下的毒饵：什亭迷局》角色剧本</p>
+  <p class="cover-meta">本卡仅供扮演者本人阅读 · 请勿翻看他人角色卡</p>
+</section>
+
+<section role="body" data-page-restart="1">
+
+<h3>8. 哥斯比 —— 米甸首领苏珥之女（亡者，追忆席）</h3>
+
+<p class="role-tag">卷首 · 背景经文（先读这一页）：</p>
+
+<p>民 22–24 章梗概：摩押王巴勒见以色列人灭了亚摩利王西宏和巴珊王噩，心里惧怕，与米甸的长老商议后，派人带着卦金到米所波大米请先知巴兰来咒诅以色列。神先是不许巴兰去，后来许他去，但只许他说神让他说的话；路上驴开口拦他。到了摩押，巴勒带他上山，三次筑坛献祭，巴兰四次开口，说出来的全是祝福。事后经上记着：巴兰起来回他本地去，巴勒也回去了。</p>
+
+<table class="verse-card">
+  <thead>
+    <tr><th>民数记 25 章（和合本；第 8 节据和合本 2010 译作"帐棚"）</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>
+      <p>1 以色列人住在什亭，百姓与摩押女子行起淫乱。</p>
+      <p>2 因为这女子叫百姓来，一同给她们的神献祭，百姓就吃她们的祭物，跪拜她们的神。</p>
+      <p>3 以色列人与巴力毗珥连合，耶和华的怒气就向以色列人发作。</p>
+      <p>4 耶和华吩咐摩西说："将百姓中所有的族长在我面前对着日头悬挂，使我向以色列人所发的怒气可以消了。"</p>
+      <p>5 于是摩西吩咐以色列的审判官说："凡属你们的人，有与巴力毗珥连合的，你们各人要把他们杀了。"</p>
+      <p>6 摩西和以色列全会众正在会幕门前哭泣的时候，谁知，有以色列中的一个人，当他们眼前，带着一个米甸女人到他弟兄那里去。</p>
+      <p>7 祭司亚伦的孙子、以利亚撒的儿子非尼哈看见了，就从会中起来，手里拿着枪，</p>
+      <p>8 跟随那以色列人进帐棚里去，便将以色列人和那女人由腹中刺透。这样，在以色列人中瘟疫就止息了。</p>
+      <p>9 那时遭瘟疫死的，有二万四千人。</p>
+      <p>10 耶和华晓谕摩西说：</p>
+      <p>11 "祭司亚伦的孙子、以利亚撒的儿子非尼哈，使我向以色列人所发的怒消了，因他在他们中间，以我的忌邪为心，使我不在忌邪中把他们除灭。</p>
+      <p>12 因此，你要说：'我将我平安的约赐给他。</p>
+      <p>13 这约要给他和他的后裔，作为永远当祭司职任的约，因他为神有忌邪的心，为以色列人赎罪。'"</p>
+      <p>14 那与米甸女人一同被杀的以色列人，名叫心利，是撒路的儿子，是西缅一个宗族的首领。</p>
+      <p>15 那被杀的米甸女人，名叫哥斯比，是苏珥的女儿；这苏珥是米甸一个宗族的首领。</p>
+      <p>16 耶和华晓谕摩西说：</p>
+      <p>17 "你要扰害米甸人，击杀他们；</p>
+      <p>18 因为他们用诡计扰害你们，在毗珥的事上和他们的姊妹、米甸首领的女儿哥斯比的事上，用这诡计诱惑了你们；这哥斯比，当瘟疫流行的日子，因毗珥的事被杀了。"</p>
+    </td></tr>
+  </tbody>
+</table>
+
+<h4 class="act">第一幕 · 读完卷首接着读，读完停</h4>
+
+<p class="role-tag">人物介绍：</p>
+
+<p>我叫哥斯比，米甸人——我父亲苏珥是米甸一个宗族的首领，米甸五个宗族首领之一。我死在以色列营里，和撒路的儿子心利一起，被祭司非尼哈一枪刺透。</p>
+
+<p class="role-tag">我的经历（上）：</p>
+
+<p>什亭的事，父亲是交给我一件差事的，但不是庙里女子那样的差事。出发前父亲说得明白：那些女子去请营里的男人，是她们的事；我的差事另有一件——到什亭去，替他看着局面，顺便结交以色列营里有身份的人。父亲说，两族往后还要打交道，光靠一场局不够，得有人在上层牵线。</p>
+
+<p>我选了心利。他是撒路的儿子，西缅一个宗族的首领，年轻、冲动、说话有分量。我不必学庙里女子的手段——我是苏珥的女儿，我的身份就是敲门砖。我们在营外汲水的地方"遇上"，我以两族结亲的名义与他来往。他信了。他以为遇上了爱情，以为这门亲事能化解两族的仇怨。我由着他这么以为。</p>
+
+<p>那些日子我给父亲回过几次消息：局进行得顺，以色列营里从男丁到族长都松了。父亲和摩押王巴勒之间通过信，帐里来过什么客人，我不问——我的差事里没有这一条。</p>
+
+<p class="role-tag">我的追忆陈述：</p>
+
+<p>我叫哥斯比，米甸首领苏珥的女儿。什亭的那段日子，我以结亲的名义和心利来往。瘟疫起来、全会众在会幕门前哭的那一天，心利拉着我的手，当着所有人的面带我进了帐子。一个祭司跟进来，一枪把我们俩刺透了。我到死都没想到会是这个下场。</p>
+
+<p class="role-tag">第一幕你要做的事：</p>
+
+<p>咬定两族结亲："我和心利是真心的。父亲乐见这门亲事，摩押王也乐见。两族结亲有什么罪？"把话题往私情上引，不要让人往"计谋"上想。谁问庙里女子的事，你就说："那是摩押女子做的事，与我什么相干？"</p>
+
+<h4 class="act">第二幕 · 等主持人宣布再往下读</h4>
+
+<p class="role-tag">我的经历（下）：</p>
+
+<p>进帐的那一天，我记得每一个细节。会众聚在会幕门前哭，心利从人群里走过来，拉着我的手就往里走。有人喊他的名字，有人倒吸凉气，他没有停。我知道他想用这种方式逼会众认下我们的事。我本可以不去。我去了——我想把亲事坐实。再说，有父亲和巴勒王在，以色列人再怒，敢动米甸首领的女儿吗？</p>
+
+<p>帐子里很暗。我刚要开口跟他说"会众会认的"，帐帘被人掀开了。一个拿枪的祭司站在门口。我还没来得及叫出他的名字，枪已经进来了。</p>
+
+<p>我想错了。以色列人真敢。</p>
+
+<p class="role-tag">只有我自己知道的事：</p>
+
+<p>父亲是设局的人之一，与摩押王巴勒同谋。我来什亭，明面上是结亲，实际上是替他看局面、牵上线。计谋是谁出的、上面还有没有别人，父亲没跟我讲过，我也不知道。</p>
+
+<p class="role-tag">第二幕你要做的事：</p>
+
+<p>被追问得紧了，可以承认"父亲让我来结交以色列的上层"，但紧跟着把话推给摩押："请客办席是摩押人张罗的，巴勒王的意思。我父亲只是配合。"</p>
+
+<h4 class="act">第三幕 · 等主持人宣布再往下读</h4>
+
+<p>若有人提起"大河那边来的客人"，把话头往摩押王巴勒身上推："那是巴勒王派来和我父亲议事的人。我一个女子家，不问这些事。"</p>
+
+<p><strong>胜利条件</strong>：真凶没有被找出。你护住的是父亲和两族的上层；上面还有没有别人，你不知道，也不用知道。</p>
+
+<p class="doc-footer">《槐树下的毒饵：什亭迷局》角色剧本 · 卷首经文为和合本（民 25:8 据和合本2010） · 化名角色与证物证词为剧情演绎</p>
+
+</section>
+
+<!-- ORIGINAL_BODY_END --></article></div><footer class="sh-footer sh-ui">V8 Visual Edition 1.0 · 内部研发 · 正文原件 SHA c76cf08f0c5d2736be295790bd0405c6aef83b34</footer></main><script src="../js/reader.js"></script></body></html>

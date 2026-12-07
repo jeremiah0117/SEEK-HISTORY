@@ -178,7 +178,7 @@
           "spoilers": true,
           "visual_edition": {
             "id": "v8-visual-v1",
-            "status": "pilot-ui-draft",
+            "status": "reader-expansion-draft",
             "plan": "projects/script-mystery/works/shittim/design/visual-production-plan.md",
             "character_design": "projects/script-mystery/works/shittim/design/character-design.md",
             "prompts": "projects/script-mystery/works/shittim/design/image-prompts.md",
@@ -194,7 +194,8 @@
             ],
             "pilot_entry": "projects/script-mystery/works/shittim/visual-v1/index.html",
             "pilot_record": "projects/script-mystery/works/shittim/visual-v1/pilot-production.md",
-            "pilot_assets": "projects/script-mystery/works/shittim/visual-v1/pilot-assets.json"
+            "pilot_assets": "projects/script-mystery/works/shittim/visual-v1/pilot-assets.json",
+            "reader_record": "projects/script-mystery/works/shittim/visual-v1/reader-expansion.md"
           }
         }
       ]
