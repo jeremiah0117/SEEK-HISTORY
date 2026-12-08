@@ -2,24 +2,24 @@
   "schema_version": "1.0",
   "batch": "pilot",
   "target_branch": "shittim-v8-visual-pilot",
-  "source_branch": "shittim-v8-visual-pilot",
-  "base_commit": "7c909786ec6bcef768049ed27ae6539c3b0befa7",
+  "source_branch": "shittim-interactive-prototype",
+  "base_commit": "d832bb456b97bf8f54f3055da36cb6d0a51d161d",
   "delivery_commit": null,
   "pr_url": null,
-  "reported_at": "2026-12-07",
-  "producer": "ChatGPT",
+  "reported_at": "2026-12-08",
+  "producer": "Codex",
   "items": [
     {
       "task_id": "SH-CHAR-BALAAM-V01",
-      "result": "blocked",
-      "file_path": null,
-      "source_file_path": null,
-      "sha256": null,
-      "bytes": null,
-      "width": null,
-      "height": null,
-      "format": null,
-      "creator_tool": null,
+      "result": "delivered",
+      "file_path": "shared-assets/biblical-characters/balaam/shittim-era/portrait-v02.webp",
+      "source_file_path": "archive/shittim-v8/source-images/balaam-portrait-v02-source.png",
+      "sha256": "ed211fbbd9e6708e0ff384923339bb21b156df7b9285c11089656c5d54ade36a",
+      "bytes": 171916,
+      "width": 900,
+      "height": 1200,
+      "format": "webp",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
       "model": null,
       "created_at": null,
       "compiled_prompt": null,
@@ -28,17 +28,21 @@
       "license_status": "pending",
       "historical_review": {
         "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
         "source_ids": [],
         "source_locators": [],
         "supported_elements": [],
-        "analogy_limits": [],
-        "fiction_uncertainties": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
         "compiled_prompt": null,
-        "anachronism_check": null,
-        "spoiler_check": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
         "reviewer": null,
-        "review_date": null,
-        "result": "pending"
+        "review_date": null
       },
       "art_review": {
         "reviewer": null,
@@ -52,25 +56,28 @@
         "result": "pending"
       },
       "tests": [
-        "已核对本地归档真实图片、Pillow格式/尺寸及SHA-256；未核验远端图片。",
-        "远端分支树无对应图像；本地Git无法解析github.com；未实现连接器与容器二进制传递。"
+        "恢复文件 SHA-256 与 R03 原归档逐字节一致",
+        "Pillow 实际解码并核对格式和尺寸"
       ],
-      "evidence_paths": [],
-      "blocker": "远端真实图片尚未上传；不能登记为正式交付。历史、版权、美术及剧透审核尚未完成。",
-      "notes": "V02候选已找回，仍偏摄影且与巴勒相貌接近；不冒充V01。 本地交付ZIP：SEEK-HISTORY-pilot-recovery-delivery.zip；本地候选相对路径：shared-assets/biblical-characters/balaam/shittim-era/portrait-v02.webp；本地 SHA-256：ed211fbbd9e6708e0ff384923339bb21b156df7b9285c11089656c5d54ade36a；171916 bytes；900×1200。仅为本地核验记录，不是远端文件。",
-      "expected_path": "shared-assets/biblical-characters/balaam/shittim-era/portrait-v01.webp"
+      "evidence_paths": [
+        "projects/script-mystery/works/shittim/design/collaboration/receipts/archive-r03/visual-asset-inventory-v3.json"
+      ],
+      "blocker": null,
+      "notes": "真实候选已入研发工作树；交付不表示审核通过。V02 不覆盖 V01 计划；营地为 960×540 临时氛围裁切，不是标准场景。待 Git 提交后由后续状态记录引用交付 SHA。",
+      "expected_path": "shared-assets/biblical-characters/balaam/shittim-era/portrait-v01.webp",
+      "asset_id": "SH-CHAR-BALAAM-V02-WEBP"
     },
     {
       "task_id": "SH-CHAR-BALAK-V01",
-      "result": "blocked",
-      "file_path": null,
-      "source_file_path": null,
-      "sha256": null,
-      "bytes": null,
-      "width": null,
-      "height": null,
-      "format": null,
-      "creator_tool": null,
+      "result": "delivered",
+      "file_path": "shared-assets/biblical-characters/balak/shittim-era/portrait-v02.webp",
+      "source_file_path": "archive/shittim-v8/source-images/balak-portrait-v02-source.png",
+      "sha256": "449209ffebb4d611e37c385d9f193eac953387e3849cde969a55aaa6d7ddcdbe",
+      "bytes": 176024,
+      "width": 900,
+      "height": 1200,
+      "format": "webp",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
       "model": null,
       "created_at": null,
       "compiled_prompt": null,
@@ -79,17 +86,21 @@
       "license_status": "pending",
       "historical_review": {
         "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
         "source_ids": [],
         "source_locators": [],
         "supported_elements": [],
-        "analogy_limits": [],
-        "fiction_uncertainties": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
         "compiled_prompt": null,
-        "anachronism_check": null,
-        "spoiler_check": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
         "reviewer": null,
-        "review_date": null,
-        "result": "pending"
+        "review_date": null
       },
       "art_review": {
         "reviewer": null,
@@ -103,25 +114,28 @@
         "result": "pending"
       },
       "tests": [
-        "已核对本地归档真实图片、Pillow格式/尺寸及SHA-256；未核验远端图片。",
-        "远端分支树无对应图像；本地Git无法解析github.com；未实现连接器与容器二进制传递。"
+        "恢复文件 SHA-256 与 R03 原归档逐字节一致",
+        "Pillow 实际解码并核对格式和尺寸"
       ],
-      "evidence_paths": [],
-      "blocker": "远端真实图片尚未上传；不能登记为正式交付。历史、版权、美术及剧透审核尚未完成。",
-      "notes": "V02候选已找回；需加强身份辨识与服装层次；不冒充V01。 本地交付ZIP：SEEK-HISTORY-pilot-recovery-delivery.zip；本地候选相对路径：shared-assets/biblical-characters/balak/shittim-era/portrait-v02.webp；本地 SHA-256：449209ffebb4d611e37c385d9f193eac953387e3849cde969a55aaa6d7ddcdbe；176024 bytes；900×1200。仅为本地核验记录，不是远端文件。",
-      "expected_path": "shared-assets/biblical-characters/balak/shittim-era/portrait-v01.webp"
+      "evidence_paths": [
+        "projects/script-mystery/works/shittim/design/collaboration/receipts/archive-r03/visual-asset-inventory-v3.json"
+      ],
+      "blocker": null,
+      "notes": "真实候选已入研发工作树；交付不表示审核通过。V02 不覆盖 V01 计划；营地为 960×540 临时氛围裁切，不是标准场景。待 Git 提交后由后续状态记录引用交付 SHA。",
+      "expected_path": "shared-assets/biblical-characters/balak/shittim-era/portrait-v01.webp",
+      "asset_id": "SH-CHAR-BALAK-V02-WEBP"
     },
     {
       "task_id": "SH-COVER-001-V01",
-      "result": "blocked",
-      "file_path": null,
-      "source_file_path": null,
-      "sha256": null,
-      "bytes": null,
-      "width": null,
-      "height": null,
-      "format": null,
-      "creator_tool": null,
+      "result": "delivered",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp",
+      "source_file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "d4bb7662277d42829cfec2effe359e19fa77343599136cd61cd109a0ccefb998",
+      "bytes": 517078,
+      "width": 1086,
+      "height": 1448,
+      "format": "webp",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
       "model": null,
       "created_at": null,
       "compiled_prompt": null,
@@ -130,23 +144,28 @@
       "license_status": "pending",
       "historical_review": {
         "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
         "source_ids": [],
         "source_locators": [],
         "supported_elements": [],
-        "analogy_limits": [],
-        "fiction_uncertainties": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
         "compiled_prompt": null,
-        "anachronism_check": null,
-        "spoiler_check": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
         "reviewer": null,
-        "review_date": null,
-        "result": "pending"
+        "review_date": null
       },
       "art_review": {
-        "reviewer": null,
+        "result": "direction-selected",
+        "reviewer": "用户（历史归档记录）",
         "date": null,
-        "result": "pending",
-        "evidence": null
+        "evidence": "projects/script-mystery/works/shittim/design/collaboration/receipts/archive-r03/main-poster-v02-record.json",
+        "scope": "仅美术方向认可，非历史与权利批准"
       },
       "rights_review": {
         "reviewer": null,
@@ -154,25 +173,28 @@
         "result": "pending"
       },
       "tests": [
-        "已核对本地归档真实图片、Pillow格式/尺寸及SHA-256；未核验远端图片。",
-        "远端分支树无对应图像；本地Git无法解析github.com；未实现连接器与容器二进制传递。"
+        "恢复文件 SHA-256 与 R03 原归档逐字节一致",
+        "Pillow 实际解码并核对格式和尺寸"
       ],
-      "evidence_paths": [],
-      "blocker": "远端真实图片尚未上传；不能登记为正式交付。历史、版权、美术及剧透审核尚未完成。",
-      "notes": "已找回用户认可V02主海报原图及WebP；V01无字底图另存；未将V02覆盖V01。 本地交付ZIP：SEEK-HISTORY-pilot-recovery-delivery.zip；本地候选相对路径：projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp；本地 SHA-256：d4bb7662277d42829cfec2effe359e19fa77343599136cd61cd109a0ccefb998；517078 bytes；1086×1448。仅为本地核验记录，不是远端文件。",
-      "expected_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-poster-v01.webp"
+      "evidence_paths": [
+        "projects/script-mystery/works/shittim/design/collaboration/receipts/archive-r03/visual-asset-inventory-v3.json"
+      ],
+      "blocker": null,
+      "notes": "真实候选已入研发工作树；交付不表示审核通过。V02 不覆盖 V01 计划；营地为 960×540 临时氛围裁切，不是标准场景。待 Git 提交后由后续状态记录引用交付 SHA。",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-poster-v01.webp",
+      "asset_id": "SH-COVER-001-V02-WEBP"
     },
     {
       "task_id": "SH-SCENE-001-V01",
-      "result": "blocked",
-      "file_path": null,
-      "source_file_path": null,
-      "sha256": null,
-      "bytes": null,
-      "width": null,
-      "height": null,
-      "format": null,
-      "creator_tool": null,
+      "result": "delivered",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-camp-atmosphere-crop-v01.webp",
+      "source_file_path": "archive/shittim-v8/source-images/shittim-atmosphere-cover-v01-source.png",
+      "sha256": "86a3fca96d4d53af03c2ed2bddf4bc4f94637e2f9b55a64428e6eeba86fd1f55",
+      "bytes": 145846,
+      "width": 960,
+      "height": 540,
+      "format": "webp",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
       "model": null,
       "created_at": null,
       "compiled_prompt": null,
@@ -181,17 +203,23 @@
       "license_status": "pending",
       "historical_review": {
         "standard_version": "SH-HIST-V1.0",
-        "source_ids": [],
+        "result": "pending",
+        "source_ids": [
+          "R04"
+        ],
         "source_locators": [],
         "supported_elements": [],
-        "analogy_limits": [],
-        "fiction_uncertainties": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
         "compiled_prompt": null,
-        "anachronism_check": null,
-        "spoiler_check": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
         "reviewer": null,
-        "review_date": null,
-        "result": "pending"
+        "review_date": null
       },
       "art_review": {
         "reviewer": null,
@@ -205,13 +233,16 @@
         "result": "pending"
       },
       "tests": [
-        "已核对本地归档真实图片、Pillow格式/尺寸及SHA-256；未核验远端图片。",
-        "远端分支树无对应图像；本地Git无法解析github.com；未实现连接器与容器二进制传递。"
+        "恢复文件 SHA-256 与 R03 原归档逐字节一致",
+        "Pillow 实际解码并核对格式和尺寸"
       ],
-      "evidence_paths": [],
-      "blocker": "远端真实图片尚未上传；不能登记为正式交付。历史、版权、美术及剧透审核尚未完成。",
-      "notes": "复用旧无字底图横幅，未新生成；仅氛围候选，非独立定稿。 本地交付ZIP：SEEK-HISTORY-pilot-recovery-delivery.zip；本地候选相对路径：projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-v01.webp；本地 SHA-256：1c50ebcf98bf7d649431dfb7d1f0f3017ace1926044906210dbb3d4eb6bad7d3；175748 bytes；1200×675。仅为本地核验记录，不是远端文件。",
-      "expected_path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-v01.webp"
+      "evidence_paths": [
+        "projects/script-mystery/works/shittim/design/collaboration/receipts/archive-r03/visual-asset-inventory-v3.json"
+      ],
+      "blocker": null,
+      "notes": "真实候选已入研发工作树；交付不表示审核通过。V02 不覆盖 V01 计划；营地为 960×540 临时氛围裁切，不是标准场景。待 Git 提交后由后续状态记录引用交付 SHA。",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-v01.webp",
+      "asset_id": "SH-DER-CAMP-ATMOSPHERE-V01"
     }
   ]
 }

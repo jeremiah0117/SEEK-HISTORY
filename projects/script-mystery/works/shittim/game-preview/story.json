@@ -1,0 +1,208 @@
+{
+  "id": "shittim-camp-preview",
+  "version": "0.1.0",
+  "title": "槐树下的毒饵：什亭迷局",
+  "source": {
+    "path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局·线索卡打印稿（修订版5）.docx",
+    "sha256": "7f07db2d3e5a28267a6bd19b20b5f07d45849b0269c1b4df427182e2d048e25d",
+    "edition": "V5 线索卡；V8 只读基线"
+  },
+  "assets": {
+    "camp": {
+      "id": "SH-DER-CAMP-ATMOSPHERE-V01",
+      "url": "assets/shittim-camp-atmosphere-crop-v01.webp"
+    },
+    "poster": {
+      "id": "SH-COVER-001-V02-WEBP",
+      "url": "assets/shittim-main-poster-v02.webp"
+    },
+    "balaam": {
+      "id": "SH-CHAR-BALAAM-V02-WEBP",
+      "url": "assets/balaam-portrait-v02.webp"
+    },
+    "balak": {
+      "id": "SH-CHAR-BALAK-V02-WEBP",
+      "url": "assets/balak-portrait-v02.webp"
+    }
+  },
+  "roles": [
+    {
+      "id": "balaam",
+      "name": "巴兰",
+      "identity": "比珥之子 · 外邦先知",
+      "lens": "从言语出发，辨明咒诅与祝福的旧事。",
+      "question": "旧日的咒诅与眼前的事，是否真有联系？"
+    },
+    {
+      "id": "balak",
+      "name": "巴勒",
+      "identity": "西拨之子 · 摩押王",
+      "lens": "从边境出发，留意人物之间的往来。",
+      "question": "边境上的往来，说明了什么，又没有说明什么？"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "camp",
+      "name": "什亭营地",
+      "subtitle": "风起河东，故事尚未落定。",
+      "focus": "50% 50%",
+      "description": "先回望来路，再循着营地周围的探索点，寻找可以相互印证的记述。"
+    },
+    {
+      "id": "records",
+      "name": "旧约档案",
+      "subtitle": "翻开旧账，辨认言语留下的痕迹。",
+      "focus": "0% 50%",
+      "description": "这里收录了关于摩押、亚扪与巴兰的一段经文，以及原线索卡的档案员批注。"
+    },
+    {
+      "id": "trade",
+      "name": "边境商道",
+      "subtitle": "往来的脚步，也许比传闻更值得留意。",
+      "focus": "65% 50%",
+      "description": "听取原线索中的商队见闻，区分证词与自己的推断。"
+    },
+    {
+      "id": "edge",
+      "name": "营地边缘",
+      "subtitle": "寻常的席面之下，还有未被问起的问题。",
+      "focus": "95% 50%",
+      "description": "查阅祭肉来路的原线索。画面只提供氛围，不作为实物证据。"
+    }
+  ],
+  "clues": [
+    {
+      "id": "1",
+      "title": "摩押与亚扪的禁令",
+      "scene": "records",
+      "classification": "S 经文 + F 档案批注",
+      "paragraphs": [
+        "「亚扪人或是摩押人不可入耶和华的会；他们的子孙，虽过十代，也永不可入耶和华的会。因为你们出埃及的时候，他们没有拿食物和水在路上迎接你们，又因他们雇了米所波大米的毗夺人比珥的儿子巴兰来咒诅你们。然而耶和华你的神不肯听从巴兰，咒诅的言语变为祝福的话，因为耶和华你的神爱你。你一生一世永不可求他们的平安和他们的利益。」（申 23:3-6）",
+        "档案员批注：摩押人雇过巴兰，这是旧账。注意神对这笔旧账的态度——咒诅变成了祝福。"
+      ],
+      "source_paragraphs": [
+        3,
+        4
+      ],
+      "stage": "第二幕第一批"
+    },
+    {
+      "id": "3",
+      "title": "边境商队的见闻",
+      "scene": "trade",
+      "classification": "F 剧情证词",
+      "paragraphs": [
+        "一个常在摩押与米甸之间走货的人作证：出事前半个多月，摩押的长老几回过米甸，米甸的长老也来过摩押，两边帐里来往很密。也是那些天，两族都有年轻女子被长辈分批召去，一去就是大半天。问起来，只说\"有差事\"。"
+      ],
+      "source_paragraphs": [
+        12
+      ],
+      "stage": "第二幕第一批"
+    },
+    {
+      "id": "4",
+      "title": "祭肉的来路",
+      "scene": "edge",
+      "classification": "F 剧情线索",
+      "paragraphs": [
+        "祭司非尼哈查问所得：按摩押人的规矩，祭肉必先在巴力毗珥庙里祭过，才能端出来吃；祭过的肉不能过夜。巴力毗珥的庙在山上，离什亭有一天的路。",
+        "可在什亭营外请客的那些日子，席上的祭肉天天是新鲜的，从没断过。",
+        "档案员批注：天天有新鲜祭肉，就得天天有人往返庙里运肉。女子们自己办得到吗？"
+      ],
+      "source_paragraphs": [
+        15,
+        16,
+        17
+      ],
+      "stage": "第二幕第一批"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "event-1",
+      "text": "以色列人出埃及，过红海",
+      "source_paragraph": 47
+    },
+    {
+      "id": "event-2",
+      "text": "玛拉的苦水变甜",
+      "source_paragraph": 48
+    },
+    {
+      "id": "event-3",
+      "text": "吗哪和鹌鹑",
+      "source_paragraph": 49
+    },
+    {
+      "id": "event-4",
+      "text": "磐石出水",
+      "source_paragraph": 50
+    },
+    {
+      "id": "event-5",
+      "text": "摩西上西奈山，领受法版",
+      "source_paragraph": 51
+    },
+    {
+      "id": "event-6",
+      "text": "山下百姓铸金牛犊",
+      "source_paragraph": 52
+    },
+    {
+      "id": "event-7",
+      "text": "十二探子窥探迦南，百姓发怨言",
+      "source_paragraph": 53
+    },
+    {
+      "id": "event-8",
+      "text": "神宣判：二十岁以上的一代不得进迦南",
+      "source_paragraph": 54
+    },
+    {
+      "id": "event-9",
+      "text": "旷野漂流三十八年",
+      "source_paragraph": 55
+    },
+    {
+      "id": "event-10",
+      "text": "击杀亚摩利王西宏、巴珊王噩",
+      "source_paragraph": 56
+    },
+    {
+      "id": "event-11",
+      "text": "在什亭安营",
+      "source_paragraph": 57
+    },
+    {
+      "id": "event-12",
+      "text": "巴勒请巴兰咒诅以色列，咒诅都成了祝福",
+      "source_paragraph": 58
+    },
+    {
+      "id": "event-13",
+      "text": "什亭的恶事与瘟疫",
+      "source_paragraph": 59
+    }
+  ],
+  "conclusions": [
+    {
+      "id": "coordinated",
+      "label": "往来和持续供应值得追查，但还不足以指认幕后人物。",
+      "supported": true,
+      "feedback": "你把「值得怀疑」和「已经证明」分开了。旧日雇请、边境往来与持续供应，可以形成进一步调查的方向；三张线索还不能独自完成指认。"
+    },
+    {
+      "id": "accuse",
+      "label": "仅凭旧日的雇请，就可以确定这次事件的幕后人物。",
+      "supported": false,
+      "feedback": "旧日的动机不等于这次事件的完整证据。再比较边境见闻与祭肉来路，看看哪些环节仍然缺少直接支持。"
+    },
+    {
+      "id": "unrelated",
+      "label": "这些事彼此毫无关系，没有继续追查的必要。",
+      "supported": false,
+      "feedback": "商队见闻与持续供应留下了可以追问的联系。暂不定罪，也不必过早排除线索。"
+    }
+  ]
+}

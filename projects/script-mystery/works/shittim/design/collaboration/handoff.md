@@ -32,3 +32,10 @@
 保存回执到任务指定 receipt_path。pilot/batch-1 采用每批单一 JSON，保留既有条目按 task_id 更新；其他回执按固定路径。回执遵循 receipts/template.json；实际图片入库后同步权威 shared-assets/asset-catalog.json 的 file_path、sha256、creator_tool、review 等真实字段及 catalog 统计；不要改原始母本，不擅自立项候选。仅在已获团队批准的条件下升级资产状态。
 完成后在研发分支提交实际图片、回执、台账修改（可用独立子分支/PR，回执必须说明 head 分支和提交号，等待合并至目标研发分支）；检查真实文件路径、格式、尺寸、校验值与回执一致。严禁用空文件、外链、占位图或假审核充数。若 Git 不可写，交付保留相对目录的 ZIP 与回执，明确未提交。
 返回简短总结：批次、完成/阻塞 ID、回执路径、真实文件路径、提交号/PR、待审核项。用户回到原聊天只需回复“之前的任务已完成（批次：pilot）”，后续 Agent 从固定路径重读仓库并核验接入。
+
+
+## 2026-12-08 · 互动试玩接管补充
+
+继承本协议，当前开发在 `shittim-interactive-prototype`，目标仍为 `shittim-v8-visual-pilot`。R03 真实候选已恢复，具体文件及校验值见台账和最新 pilot/style-reference 回执。旧阻塞回执另存 archive-r03，不再把“无法上传真实图片”作为当前结论。游戏研发继续使用本目录 task-queue.json；跨阶段入口见根目录 docs/agent/MASTER-PROMPT.md、PROJECT-STATE.md 和 HANDOFF.md。
+
+运行 `python scripts/sync-collaboration.py` 可从最新权威 JSON 更新工作台快照；不需要联网 fetch。主海报 V02 仍保留原图，未通过 Pilot 历史/权利/人物美术审核。候选仅进入团队试玩，正式阅读器原文和审核关卡保持。

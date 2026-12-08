@@ -2,24 +2,24 @@
   "schema_version": "1.0",
   "batch": "pilot",
   "target_branch": "shittim-v8-visual-pilot",
-  "source_branch": "shittim-v8-visual-pilot",
-  "base_commit": "7c909786ec6bcef768049ed27ae6539c3b0befa7",
+  "source_branch": "shittim-interactive-prototype",
+  "base_commit": "d832bb456b97bf8f54f3055da36cb6d0a51d161d",
   "delivery_commit": null,
   "pr_url": null,
-  "reported_at": "2026-12-07",
-  "producer": "ChatGPT",
+  "reported_at": "2026-12-08",
+  "producer": "Codex",
   "items": [
     {
       "task_id": "STYLE-REF",
-      "result": "blocked",
-      "file_path": null,
-      "source_file_path": null,
-      "sha256": null,
-      "bytes": null,
-      "width": null,
-      "height": null,
-      "format": null,
-      "creator_tool": null,
+      "result": "delivered",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "source_file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764",
+      "bytes": 3021136,
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "creator_tool": "ChatGPT ImageGen (exact model revision unavailable)",
       "model": null,
       "created_at": null,
       "compiled_prompt": null,
@@ -28,23 +28,28 @@
       "license_status": "pending",
       "historical_review": {
         "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
         "source_ids": [],
         "source_locators": [],
         "supported_elements": [],
-        "analogy_limits": [],
-        "fiction_uncertainties": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
         "compiled_prompt": null,
-        "anachronism_check": null,
-        "spoiler_check": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
         "reviewer": null,
-        "review_date": null,
-        "result": "pending"
+        "review_date": null
       },
       "art_review": {
-        "reviewer": null,
+        "result": "direction-selected",
+        "reviewer": "用户（历史归档记录）",
         "date": null,
-        "result": "pending",
-        "evidence": null
+        "evidence": "projects/script-mystery/works/shittim/design/collaboration/receipts/archive-r03/main-poster-v02-record.json",
+        "scope": "仅美术方向认可，非历史与权利批准"
       },
       "rights_review": {
         "reviewer": null,
@@ -52,13 +57,16 @@
         "result": "pending"
       },
       "tests": [
-        "已核对本地归档真实图片、Pillow格式/尺寸及SHA-256；未核验远端图片。",
-        "远端分支树无对应图像；本地Git无法解析github.com；未实现连接器与容器二进制传递。"
+        "恢复文件 SHA-256 与 R03 原归档逐字节一致",
+        "Pillow 实际解码并核对格式和尺寸"
       ],
-      "evidence_paths": [],
-      "blocker": "远端真实图片尚未上传；不能登记为正式交付。历史、版权、美术及剧透审核尚未完成。",
-      "notes": "原图已找回且匹配此前归档。原始PNG 1086×1448，3021136 bytes，SHA-256 6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764；用户美术方向认可，非独立审核通过。 本地交付ZIP：SEEK-HISTORY-pilot-recovery-delivery.zip；本地候选相对路径：projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png；本地 SHA-256：6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764；3021136 bytes；1086×1448。仅为本地核验记录，不是远端文件。",
-      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json"
+      "evidence_paths": [
+        "projects/script-mystery/works/shittim/design/collaboration/receipts/archive-r03/visual-asset-inventory-v3.json"
+      ],
+      "blocker": null,
+      "notes": "真实候选已入研发工作树；交付不表示审核通过。V02 不覆盖 V01 计划；营地为 960×540 临时氛围裁切，不是标准场景。待 Git 提交后由后续状态记录引用交付 SHA。",
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json",
+      "asset_id": "SH-COVER-001-V02"
     }
   ]
 }

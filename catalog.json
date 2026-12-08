@@ -13,7 +13,8 @@
     "architecture": "docs/repository-architecture.md",
     "plans_index": "docs/plans/README.md",
     "collaboration": "docs/plans/ai-collaboration.md",
-    "historical_standard": "docs/standards/historical-integrity.md"
+    "historical_standard": "docs/standards/historical-integrity.md",
+    "development_state": "docs/agent/PROJECT-STATE.md"
   },
   "projects": [
     {
@@ -178,7 +179,7 @@
           "spoilers": true,
           "visual_edition": {
             "id": "v8-visual-v1",
-            "status": "full-reader-draft-pending-browser-and-art-review",
+            "status": "full-reader-browser-verified-art-pending",
             "plan": "projects/script-mystery/works/shittim/design/visual-production-plan.md",
             "character_design": "projects/script-mystery/works/shittim/design/character-design.md",
             "prompts": "projects/script-mystery/works/shittim/design/image-prompts.md",
@@ -202,6 +203,18 @@
             "collaboration_entry": "projects/script-mystery/works/shittim/design/collaboration/index.html",
             "collaboration_queue": "projects/script-mystery/works/shittim/design/collaboration/task-queue.json",
             "collaboration_protocol": "projects/script-mystery/works/shittim/design/collaboration/handoff.md"
+          },
+          "interactive_preview": {
+            "id": "shittim-camp-0.1",
+            "status": "development-review",
+            "source": "projects/script-mystery/works/shittim/game-preview/",
+            "instructions": "projects/script-mystery/works/shittim/game-preview/README.md",
+            "build": "npm run build",
+            "output": "dist/",
+            "branch": "shittim-interactive-prototype",
+            "preview_url": null,
+            "includes_private_roles": false,
+            "includes_host_answers": false
           }
         }
       ]
@@ -212,9 +225,11 @@
     "entry": "shared-assets/index.html",
     "registry": "shared-assets/asset-catalog.json",
     "standard": "shared-assets/production-standard.md",
-    "status": "planning",
-    "planned_count": 17,
+    "status": "recovered-review-pending",
+    "planned_count": 16,
     "approved_count": 0,
-    "roadmap": "shared-assets/asset-roadmap.md"
+    "roadmap": "shared-assets/asset-roadmap.md",
+    "review_count": 16,
+    "file_count": 16
   }
 }
