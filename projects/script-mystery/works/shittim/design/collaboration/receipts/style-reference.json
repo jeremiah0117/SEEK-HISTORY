@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "batch": "pilot",
+  "target_branch": "shittim-v8-visual-pilot",
+  "source_branch": "shittim-v8-visual-pilot",
+  "base_commit": "7c909786ec6bcef768049ed27ae6539c3b0befa7",
+  "delivery_commit": null,
+  "pr_url": null,
+  "reported_at": "2026-12-07",
+  "producer": "ChatGPT",
+  "items": [
+    {
+      "task_id": "STYLE-REF",
+      "result": "blocked",
+      "file_path": null,
+      "source_file_path": null,
+      "sha256": null,
+      "bytes": null,
+      "width": null,
+      "height": null,
+      "format": null,
+      "creator_tool": null,
+      "model": null,
+      "created_at": null,
+      "compiled_prompt": null,
+      "reference_asset_ids": [],
+      "source_locators": [],
+      "license_status": "pending",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      },
+      "art_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending",
+        "evidence": null
+      },
+      "rights_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending"
+      },
+      "tests": [
+        "已核对本地归档真实图片、Pillow格式/尺寸及SHA-256；未核验远端图片。",
+        "远端分支树无对应图像；本地Git无法解析github.com；未实现连接器与容器二进制传递。"
+      ],
+      "evidence_paths": [],
+      "blocker": "远端真实图片尚未上传；不能登记为正式交付。历史、版权、美术及剧透审核尚未完成。",
+      "notes": "原图已找回且匹配此前归档。原始PNG 1086×1448，3021136 bytes，SHA-256 6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764；用户美术方向认可，非独立审核通过。 本地交付ZIP：SEEK-HISTORY-pilot-recovery-delivery.zip；本地候选相对路径：projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png；本地 SHA-256：6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764；3021136 bytes；1086×1448。仅为本地核验记录，不是远端文件。",
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json"
+    }
+  ]
+}

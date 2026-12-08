@@ -26,3 +26,6 @@
 
 ## 当前实施边界
 已建共享库及规划文档、品牌/项目/作品导航、资产中心看板；首批17张全部待制作，先4张样板；没有正式图片，也没有完成视觉增强版角色阅读器或V9改稿。此前建议的33张总候选中另16张尚未立项。工作分支和审核后合并是后续生产规则；本次只提交方案归档，未改原文。原始图片参考未核实出处及许可。仓库公开，仍需团队自行决定保密权限。
+
+## V8 视觉协作工作台（研发分支）
+- [长期协作入口](../../projects/script-mystery/works/shittim/design/collaboration/index.html)：按批次筛选、复制提示词、导入台账与回执、导出空白回执；[机器任务队列](../../projects/script-mystery/works/shittim/design/collaboration/task-queue.json) · [回填协议](../../projects/script-mystery/works/shittim/design/collaboration/handoff.md)。

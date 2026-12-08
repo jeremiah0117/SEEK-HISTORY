@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "batch": "pilot",
+  "target_branch": "shittim-v8-visual-pilot",
+  "source_branch": null,
+  "base_commit": null,
+  "delivery_commit": null,
+  "pr_url": null,
+  "reported_at": null,
+  "producer": null,
+  "items": [
+    {
+      "task_id": "SH-COVER-001-V01",
+      "result": "pending",
+      "file_path": null,
+      "source_file_path": null,
+      "sha256": null,
+      "bytes": null,
+      "width": null,
+      "height": null,
+      "format": null,
+      "creator_tool": null,
+      "model": null,
+      "created_at": null,
+      "compiled_prompt": null,
+      "reference_asset_ids": [],
+      "source_locators": [],
+      "license_status": "pending",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      },
+      "art_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending",
+        "evidence": null
+      },
+      "rights_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending"
+      },
+      "tests": [],
+      "evidence_paths": [],
+      "blocker": null,
+      "notes": null
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "schema_version": "1.0",
+  "work_id": "shittim",
+  "edition": "v8-visual-v1",
+  "base_branch": "shittim-v8-visual-pilot",
+  "base_commit": "097f0b1480e62c7d57f4077d35aa6ce23cd78798",
+  "registry": "shared-assets/asset-catalog.json",
+  "registry_blob_sha": "5f3aa03e6e2b2d12fb48636ec375355f5d5d6df7",
+  "policy": "SH-HIST-V1.0",
+  "snapshot_note": "图像状态仅以实时资产台账为准；任务状态以真实回执和验证结果为准。队列不重复定义审核状态。",
+  "receipt_directory": "projects/script-mystery/works/shittim/design/collaboration/receipts/",
+  "tasks": [
+    {
+      "id": "SH-CHAR-BALAAM-V01",
+      "name": "巴兰 · 标准肖像",
+      "batch": "pilot",
+      "priority": "P0",
+      "type": "image",
+      "registry_id": "SH-CHAR-BALAAM-V01",
+      "expected_path": "shared-assets/biblical-characters/balaam/shittim-era/portrait-v01.webp",
+      "dimensions": "900x1200",
+      "ratio": "3:4",
+      "target_kb": 180,
+      "source_path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-01-巴兰.html",
+      "depends_on": [],
+      "use": "角色首页及专用阅读器；中性无剧透肖像",
+      "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-BALAAM-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+    },
+    {
+      "id": "SH-CHAR-BALAK-V01",
+      "name": "巴勒 · 标准肖像",
+      "batch": "pilot",
+      "priority": "P0",
+      "type": "image",
+      "registry_id": "SH-CHAR-BALAK-V01",
+      "expected_path": "shared-assets/biblical-characters/balak/shittim-era/portrait-v01.webp",
+      "dimensions": "900x1200",
+      "ratio": "3:4",
+      "target_kb": 180,
+      "source_path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-02-巴勒.html",
+      "depends_on": [],
+      "use": "角色首页及专用阅读器；中性无剧透肖像",
+      "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-BALAK-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+    },
+    {
+      "id": "SH-CHAR-JOHA-V01",
+      "name": "约哈 · 标准肖像",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-CHAR-JOHA-V01",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/characters/joha-portrait-v01.webp",
+      "dimensions": "900x1200",
+      "ratio": "3:4",
+      "target_kb": 180,
+      "source_path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-03-约哈.html",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "角色首页及专用阅读器；中性无剧透肖像",
+      "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-JOHA-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-CHAR-ORPAH-V01",
+      "name": "俄珥巴 · 标准肖像",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-CHAR-ORPAH-V01",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/characters/orpah-portrait-v01.webp",
+      "dimensions": "900x1200",
+      "ratio": "3:4",
+      "target_kb": 180,
+      "source_path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-04-俄珥巴.html",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "角色首页及专用阅读器；中性无剧透肖像",
+      "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-ORPAH-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-CHAR-ABIDAN-V01",
+      "name": "亚比但 · 标准肖像",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-CHAR-ABIDAN-V01",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/characters/abidan-portrait-v01.webp",
+      "dimensions": "900x1200",
+      "ratio": "3:4",
+      "target_kb": 180,
+      "source_path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-05-亚比但.html",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "角色首页及专用阅读器；中性无剧透肖像",
+      "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-ABIDAN-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-CHAR-MOSES-V01",
+      "name": "摩西 · 标准肖像",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-CHAR-MOSES-V01",
+      "expected_path": "shared-assets/biblical-characters/moses/shittim-era/portrait-v01.webp",
+      "dimensions": "900x1200",
+      "ratio": "3:4",
+      "target_kb": 180,
+      "source_path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-06-摩西.html",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "角色首页及专用阅读器；中性无剧透肖像",
+      "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-MOSES-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-CHAR-ZIMRI-V01",
+      "name": "心利 · 标准肖像",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-CHAR-ZIMRI-V01",
+      "expected_path": "shared-assets/biblical-characters/zimri/shittim-era/portrait-v01.webp",
+      "dimensions": "900x1200",
+      "ratio": "3:4",
+      "target_kb": 180,
+      "source_path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-07-心利.html",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "角色首页及专用阅读器；中性无剧透肖像",
+      "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-ZIMRI-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-CHAR-COZBI-V01",
+      "name": "哥斯比 · 标准肖像",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-CHAR-COZBI-V01",
+      "expected_path": "shared-assets/biblical-characters/cozbi/shittim-era/portrait-v01.webp",
+      "dimensions": "900x1200",
+      "ratio": "3:4",
+      "target_kb": 180,
+      "source_path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-08-哥斯比.html",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "角色首页及专用阅读器；中性无剧透肖像",
+      "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-COZBI-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-CHAR-PHINEHAS-V01",
+      "name": "非尼哈 · 标准肖像",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-CHAR-PHINEHAS-V01",
+      "expected_path": "shared-assets/biblical-characters/phinehas/shittim-era/portrait-v01.webp",
+      "dimensions": "900x1200",
+      "ratio": "3:4",
+      "target_kb": 180,
+      "source_path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-09-非尼哈.html",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "角色首页及专用阅读器；中性无剧透肖像",
+      "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-PHINEHAS-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-CHAR-OSHNA-V01",
+      "name": "押拿 · 标准肖像",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-CHAR-OSHNA-V01",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/characters/oshna-portrait-v01.webp",
+      "dimensions": "900x1200",
+      "ratio": "3:4",
+      "target_kb": 180,
+      "source_path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-10-押拿.html",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "角色首页及专用阅读器；中性无剧透肖像",
+      "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-OSHNA-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-COVER-001-V01",
+      "name": "什亭迷局 · 主视觉",
+      "batch": "pilot",
+      "priority": "P0",
+      "type": "image",
+      "registry_id": "SH-COVER-001-V01",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-poster-v01.webp",
+      "dimensions": "1200x1600",
+      "ratio": "3:4",
+      "target_kb": 350,
+      "source_path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局（修订版8）.docx",
+      "depends_on": [],
+      "use": "作品首页主视觉；复用已认可原图，标题由 HTML 排版",
+      "instruction": "优先找回已认可的高清油画质感主海报，禁止未获授权重画替代。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-COVER-001-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+    },
+    {
+      "id": "SH-SCENE-001-V01",
+      "name": "什亭营地",
+      "batch": "pilot",
+      "priority": "P0",
+      "type": "image",
+      "registry_id": "SH-SCENE-001-V01",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-v01.webp",
+      "dimensions": "1600x900",
+      "ratio": "16:9",
+      "target_kb": 250,
+      "source_path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局（修订版8）.docx",
+      "depends_on": [],
+      "use": "首页或已核对段落的氛围插图；不作为线索证据",
+      "instruction": "先核对母本位置及历史来源，未确认细节省略。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-001-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+    },
+    {
+      "id": "SH-SCENE-002-V01",
+      "name": "摩押王宫",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-SCENE-002-V01",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/scenes/moab-palace-v01.webp",
+      "dimensions": "1600x900",
+      "ratio": "16:9",
+      "target_kb": 250,
+      "source_path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局（修订版8）.docx",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "首页或已核对段落的氛围插图；不作为线索证据",
+      "instruction": "先核对母本位置及历史来源，未确认细节省略。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-002-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-SCENE-003-V01",
+      "name": "巴兰途经的旷野",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-SCENE-003-V01",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/scenes/wilderness-road-v01.webp",
+      "dimensions": "1600x900",
+      "ratio": "16:9",
+      "target_kb": 250,
+      "source_path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局（修订版8）.docx",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "首页或已核对段落的氛围插图；不作为线索证据",
+      "instruction": "先核对母本位置及历史来源，未确认细节省略。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-003-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-SCENE-004-V01",
+      "name": "会幕与营地",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-SCENE-004-V01",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/scenes/tabernacle-camp-v01.webp",
+      "dimensions": "1600x900",
+      "ratio": "16:9",
+      "target_kb": 250,
+      "source_path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局（修订版8）.docx",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "首页或已核对段落的氛围插图；不作为线索证据",
+      "instruction": "先核对母本位置及历史来源，未确认细节省略。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-004-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-SCENE-005-V01",
+      "name": "山地祭坛",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-SCENE-005-V01",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/scenes/mountain-altar-v01.webp",
+      "dimensions": "1600x900",
+      "ratio": "16:9",
+      "target_kb": 250,
+      "source_path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局（修订版8）.docx",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "首页或已核对段落的氛围插图；不作为线索证据",
+      "instruction": "先核对母本位置及历史来源，未确认细节省略。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-005-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "SH-SCENE-006-V01",
+      "name": "摩押宴席",
+      "batch": "batch-1",
+      "priority": "P1",
+      "type": "image",
+      "registry_id": "SH-SCENE-006-V01",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/scenes/moab-banquet-v01.webp",
+      "dimensions": "1600x900",
+      "ratio": "16:9",
+      "target_kb": 250,
+      "source_path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局（修订版8）.docx",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "首页或已核对段落的氛围插图；不作为线索证据",
+      "instruction": "先核对母本位置及历史来源，未确认细节省略。",
+      "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-006-V01",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+    },
+    {
+      "id": "STYLE-REF",
+      "name": "确认主海报风格与源图",
+      "batch": "pilot",
+      "priority": "P0",
+      "type": "record",
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json",
+      "depends_on": [],
+      "use": "后续肖像与场景统一油画质感、克制写实、细节丰富的风格基准",
+      "instruction": "优先找回用户已认可的主海报高清原图，记录实际源文件路径、SHA-256、工具、提示词和用户美术认可依据；历史/权利审核独立。若找不到原图，报告 blocked，不随机重画。",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json"
+    },
+    {
+      "id": "GATE-PILOT",
+      "name": "四张样板历史、权利与美术复核",
+      "batch": "review",
+      "priority": "P0",
+      "type": "gate",
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-review.json",
+      "depends_on": [
+        "SH-CHAR-BALAAM-V01",
+        "SH-CHAR-BALAK-V01",
+        "SH-COVER-001-V01",
+        "SH-SCENE-001-V01",
+        "STYLE-REF"
+      ],
+      "use": "决定是否允许批量制作和正式网页接入",
+      "instruction": "逐张检查真实文件、历史规范、来源权利及团队确认；记录审核人、日期和 pass/fail/pending，未全部通过不得改 approved/integrated。",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-review.json"
+    },
+    {
+      "id": "DERIVE-HERO",
+      "name": "主视觉横版派生（按需）",
+      "batch": "optional",
+      "priority": "P2",
+      "type": "derived",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-hero-v01.webp",
+      "dimensions": "1600x900",
+      "ratio": "16:9",
+      "depends_on": [
+        "SH-COVER-001-V01",
+        "GATE-PILOT"
+      ],
+      "use": "桌面首页横幅",
+      "instruction": "先试 CSS object-position 或从已审核海报裁切；只有确实不适合横向且团队同意时才另行生成。登记母资产 ID 和裁切参数；不得直接加入正式台账，须审核。",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/optional.json"
+    },
+    {
+      "id": "MAP-BRIEF",
+      "name": "地图与时间轴资料整理（按需）",
+      "batch": "optional",
+      "priority": "P2",
+      "type": "research",
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/map-brief.json",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "未来 SVG 地图和交互时间轴",
+      "instruction": "先交经文锚点、可靠来源、区域示意和不确定项；不编造精确路线、遗址、营地平面或新证据，不直接生成定稿。",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/map-brief.json"
+    },
+    {
+      "id": "QA-BROWSER",
+      "name": "离线阅读器桌面 / 手机 / 打印实测",
+      "batch": "qa",
+      "priority": "P0",
+      "type": "test",
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/browser-qa.json",
+      "depends_on": [],
+      "use": "发现实际阅读与显示问题，允许与素材制作并行",
+      "instruction": "完整克隆仓库，运行 visual-v1/verify_reader.py（如存在）及 --browser；桌面 1440×900、手机 390×844，断网打开首页、10角色、主持、线索，检查横向溢出、章节、字号、主题、翻阅、打印；图片放大须在真实审核图接入后复测。保存脱敏截图或测试日志，不把未执行写成 pass。",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/browser-qa.json"
+    },
+    {
+      "id": "QA-INTEGRATED",
+      "name": "正式图像接入后的视觉与资源复测",
+      "batch": "qa",
+      "priority": "P1",
+      "type": "test",
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/integration-qa.json",
+      "depends_on": [
+        "GATE-PILOT"
+      ],
+      "use": "验证真实素材在首页、角色阅读器、移动端、打印中显示正常",
+      "instruction": "接入后复跑原文、路径、断网、键盘、图片放大和打印检查，记录具体页面、截图和缺陷；由阅读器执行者负责，不要求美术 Agent 修改正文。",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/integration-qa.json"
+    }
+  ]
+}
