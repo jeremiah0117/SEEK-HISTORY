@@ -13,3 +13,7 @@
 自动化结果以 browser-results.json 的实际记录为准。线上访问、Vercel 登录保护及真实预览 URL 独立记录在部署回执；本地通过不冒充线上已部署。
 
 待审核：人物与标准营地图的美术/历史/权利；真实多人权限尚未实现，不以静态测试代替服务端授权验收。
+
+线上实测：https://seek-history-86crxztmj-artworldgift.vercel.app；对应应用提交 `9d67501bbdaecfa3f757bed608ffec07b60a7cf6`。授权浏览器通过完整巴兰视角任务链、三线索、推理结算、刷新恢复；四张图片真实解码。Production 未发布。完整手机/平板通关来自本地 Chromium 响应式测试，不冒充真实手机硬件实测。
+
+未登录 HTTP 探测返回 302，重定向到 Vercel SSO；没有发送登录 Cookie 或绕过密钥。

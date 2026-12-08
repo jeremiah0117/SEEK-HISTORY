@@ -4,8 +4,8 @@
   "target_branch": "shittim-v8-visual-pilot",
   "source_branch": "shittim-interactive-prototype",
   "base_commit": "d832bb456b97bf8f54f3055da36cb6d0a51d161d",
-  "delivery_commit": null,
-  "pr_url": null,
+  "delivery_commit": "9d67501bbdaecfa3f757bed608ffec07b60a7cf6",
+  "pr_url": "https://github.com/jeremiah0117/SEEK-HISTORY/pull/2",
   "reported_at": "2026-12-08",
   "producer": "Codex",
   "items": [
@@ -64,7 +64,7 @@
         "projects/script-mystery/works/shittim/design/collaboration/receipts/archive-r03/visual-asset-inventory-v3.json"
       ],
       "blocker": null,
-      "notes": "真实候选已入研发工作树；交付不表示审核通过。V02 不覆盖 V01 计划；营地为 960×540 临时氛围裁切，不是标准场景。待 Git 提交后由后续状态记录引用交付 SHA。",
+      "notes": "真实候选已入研发工作树；交付不表示审核通过。V02 不覆盖 V01 计划；营地为 960×540 临时氛围裁切，不是标准场景。真实文件已通过 GitHub 连接器提交，远端树与本地已测树一致。",
       "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json",
       "asset_id": "SH-COVER-001-V02"
     }

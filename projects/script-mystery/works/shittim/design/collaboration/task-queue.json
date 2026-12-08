@@ -37,7 +37,9 @@
         "sha256-matches-r03",
         "actual-image-decode"
       ],
-      "commit_refs": [],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
       "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-BALAAM-V02-WEBP",
       "expected_artifacts": [
         "shared-assets/biblical-characters/balaam/shittim-era/portrait-v01.webp"
@@ -71,7 +73,9 @@
         "sha256-matches-r03",
         "actual-image-decode"
       ],
-      "commit_refs": [],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
       "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-BALAK-V02-WEBP",
       "expected_artifacts": [
         "shared-assets/biblical-characters/balak/shittim-era/portrait-v01.webp"
@@ -345,7 +349,9 @@
         "sha256-matches-r03",
         "actual-image-decode"
       ],
-      "commit_refs": [],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
       "review_ref": "shared-assets/asset-catalog.json#SH-COVER-001-V02-WEBP",
       "expected_artifacts": [
         "projects/script-mystery/works/shittim/assets/images/covers/shittim-poster-v01.webp"
@@ -379,7 +385,9 @@
         "sha256-matches-r03",
         "actual-image-decode"
       ],
-      "commit_refs": [],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
       "review_ref": "shared-assets/asset-catalog.json#SH-DER-CAMP-ATMOSPHERE-V01",
       "expected_artifacts": [
         "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-v01.webp"
@@ -557,7 +565,9 @@
         "sha256-matches-r03",
         "actual-image-decode"
       ],
-      "commit_refs": [],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
       "review_ref": "shared-assets/asset-catalog.json#SH-COVER-001-V02",
       "expected_artifacts": [
         "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json"
@@ -666,7 +676,9 @@
         "static-pass",
         "browser-pass"
       ],
-      "commit_refs": [],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
       "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/browser-qa.json",
       "expected_artifacts": [
         "projects/script-mystery/works/shittim/design/collaboration/receipts/browser-qa.json"
@@ -723,7 +735,9 @@
       "validation": [
         "既有队列与资产台账复用，无第二任务源"
       ],
-      "commit_refs": [],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
       "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json#DEV-P0-PROTOCOL",
       "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
       "instruction": "遵循 docs/agent/MASTER-PROMPT.md 与依赖；不擅自发布生产、改写原文或批准美术。"
@@ -781,7 +795,9 @@
       "validation": [
         "16 images decoded and matched to archive hashes"
       ],
-      "commit_refs": [],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
       "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json#DEV-P1-RECOVERY",
       "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
       "instruction": "遵循 docs/agent/MASTER-PROMPT.md 与依赖；不擅自发布生产、改写原文或批准美术。"
@@ -816,7 +832,9 @@
         "3 viewport complete browser loops pass",
         "HTTP no missing resources; archive paths 404"
       ],
-      "commit_refs": [],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
       "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json#DEV-P3-SLICE",
       "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
       "instruction": "遵循 docs/agent/MASTER-PROMPT.md 与依赖；不擅自发布生产、改写原文或批准美术。"
@@ -829,7 +847,7 @@
       "batch": "development",
       "type": "engineering",
       "priority": "P4",
-      "status": "in-progress",
+      "status": "verified",
       "executor": "Codex",
       "depends_on": [
         "DEV-P3-SLICE"
@@ -841,12 +859,17 @@
       ],
       "actual_artifacts": [
         "vercel.json",
-        "docs/agent/DEPLOYMENT.md"
+        "docs/agent/DEPLOYMENT.md",
+        "https://seek-history-86crxztmj-artworldgift.vercel.app"
       ],
       "validation": [
-        "Vercel 项目已建立，Standard Protection 已开启；Git/实际部署待验证"
+        "Preview Ready",
+        "Standard Protection enabled",
+        "online full loop and save recovery passed"
       ],
-      "commit_refs": [],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
       "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json#DEV-P4-PREVIEW",
       "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
       "instruction": "遵循 docs/agent/MASTER-PROMPT.md 与依赖；不擅自发布生产、改写原文或批准美术。"

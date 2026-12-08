@@ -8,4 +8,4 @@
 - 增加白名单构建、只发布 dist 的本地服务、Vercel 配置及生产构建禁令。
 - 增加状态、源文和浏览器测试；保留 22 个冻结原件与 V9 提案。
 - 完善 AGENTS、统一研发入口、状态、决策、交接、部署、验收；延续原队列、回执及 HTML 工作台。
-- Vercel 项目 seek-history 已连接仓库，登录保护开启，输出 dist，仅构建 pre-production；真实部署结果另记于回执。
+- Vercel 项目 seek-history 已连接仓库，登录保护开启，输出 dist，仅构建 pre-production；实际 Preview Ready、线上完整通关和存档恢复通过，URL 见部署回执。

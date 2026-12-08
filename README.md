@@ -6,6 +6,8 @@ SEEK-HISTORY 是品牌；剧本杀是旗下一个项目；《槐树下的毒饵�
 
 ## 可交互试玩（研发分支）
 
+[打开受保护的在线试玩](https://seek-history-86crxztmj-artworldgift.vercel.app)（使用有权访问 AWG 项目的 Vercel 账号登录） · [草稿 PR #2](https://github.com/jeremiah0117/SEEK-HISTORY/pull/2)
+
 当前分支 `shittim-interactive-prototype` 提供两个人物公开视角、营地探索、原文时间线任务、三条线索、推理练习和自动存档。运行 `npm run build`、`npm run preview`，打开 http://localhost:4173；也可构建后直接双击 dist/index.html。
 
 [试玩运行说明](projects/script-mystery/works/shittim/game-preview/README.md) · [当前研发状态](docs/agent/PROJECT-STATE.md) · [接管入口](docs/agent/MASTER-PROMPT.md) · [验收](docs/agent/ACCEPTANCE.md) · [部署](docs/agent/DEPLOYMENT.md)

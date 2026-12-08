@@ -4,7 +4,7 @@
   "source_branch": "shittim-interactive-prototype",
   "target_branch": "shittim-v8-visual-pilot",
   "base_commit": "d832bb456b97bf8f54f3055da36cb6d0a51d161d",
-  "delivery_commit": null,
+  "delivery_commit": "9d67501bbdaecfa3f757bed608ffec07b60a7cf6",
   "reported_at": "2026-12-08",
   "producer": "Codex",
   "items": [
@@ -22,5 +22,6 @@
       "review_status": "physical-print-and-art-review-pending",
       "blocker": null
     }
-  ]
+  ],
+  "pr_url": "https://github.com/jeremiah0117/SEEK-HISTORY/pull/2"
 }

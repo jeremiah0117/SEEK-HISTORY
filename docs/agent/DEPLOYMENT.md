@@ -26,3 +26,11 @@
 若 GitHub App 无访问权或 Hobby 作者验证阻止构建，应记录错误并由已授权账户完成连接；不得伪造提交作者、获取隐藏令牌或绕过保护。无需购买 Password Protection，也不创建自动化绕过密钥。
 
 服务端多人暂未立项；未来评估 Railway 时，先明确秘密权限、房间主持、断线恢复及成本，再申请必要新增资源。
+
+## 已核验部署
+
+试玩：https://seek-history-86crxztmj-artworldgift.vercel.app
+
+控制台：https://vercel.com/artworldgift/seek-history/JE3vpQBAgZgLUvGL2tQ159foZxXe
+
+应用 Commit：`9d67501bbdaecfa3f757bed608ffec07b60a7cf6`；草稿 PR：https://github.com/jeremiah0117/SEEK-HISTORY/pull/2。已在授权浏览器完整通关，并验证刷新后恢复、四张图片加载。仅 Preview，生产域名未服务流量。首次默认部署被 pre-production 规则取消；没有临时关闭保护或发布生产。

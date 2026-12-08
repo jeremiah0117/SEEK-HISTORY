@@ -16,3 +16,5 @@
 `scripts/prepare-assets.py` 只重放 R03 恢复元数据；正常迭代无需重复运行。`archive-r03` 是历史证据，不是第二台账。更新实际回执后运行 `python scripts/sync-collaboration.py` 同步离线协作页面。
 
 任务状态与美术审核是不同维度。candidate-delivered/implemented/verified 不表示 approved。未完成的资源、收费服务、授权或生产发布明确阻塞，继续其他独立工作。
+
+本批最终应用已交付：`9d67501bbdaecfa3f757bed608ffec07b60a7cf6`，PR #2（draft，未合并）。线上完整通关已验证：https://seek-history-86crxztmj-artworldgift.vercel.app。接管先查看 deployment.json；正常情况下下一步是用户体验/美术审核，不重复部署或重新生成已有素材。

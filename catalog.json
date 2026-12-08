@@ -206,15 +206,17 @@
           },
           "interactive_preview": {
             "id": "shittim-camp-0.1",
-            "status": "development-review",
+            "status": "preview-ready-pending-user-review",
             "source": "projects/script-mystery/works/shittim/game-preview/",
             "instructions": "projects/script-mystery/works/shittim/game-preview/README.md",
             "build": "npm run build",
             "output": "dist/",
             "branch": "shittim-interactive-prototype",
-            "preview_url": null,
+            "preview_url": "https://seek-history-86crxztmj-artworldgift.vercel.app",
             "includes_private_roles": false,
-            "includes_host_answers": false
+            "includes_host_answers": false,
+            "app_commit": "9d67501bbdaecfa3f757bed608ffec07b60a7cf6",
+            "pr_url": "https://github.com/jeremiah0117/SEEK-HISTORY/pull/2"
           }
         }
       ]
