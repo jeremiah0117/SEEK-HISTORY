@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "work_id": "shittim",
   "edition": "v8-visual-v1",
   "base_branch": "shittim-v8-visual-pilot",
-  "base_commit": "097f0b1480e62c7d57f4077d35aa6ce23cd78798",
+  "base_commit": "d832bb456b97bf8f54f3055da36cb6d0a51d161d",
   "registry": "shared-assets/asset-catalog.json",
-  "registry_blob_sha": "5f3aa03e6e2b2d12fb48636ec375355f5d5d6df7",
+  "registry_blob_sha": "b9124a02bf07074628d7650960d0d14524005a29",
   "policy": "SH-HIST-V1.0",
   "snapshot_note": "图像状态仅以实时资产台账为准；任务状态以真实回执和验证结果为准。队列不重复定义审核状态。",
   "receipt_directory": "projects/script-mystery/works/shittim/design/collaboration/receipts/",
@@ -26,7 +26,25 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-BALAAM-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json",
+      "goal": "角色首页及专用阅读器；中性无剧透肖像",
+      "executor": "Codex",
+      "status": "candidate-delivered",
+      "actual_artifacts": [
+        "shared-assets/biblical-characters/balaam/shittim-era/portrait-v02.webp"
+      ],
+      "validation": [
+        "sha256-matches-r03",
+        "actual-image-decode"
+      ],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
+      "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-BALAAM-V02-WEBP",
+      "expected_artifacts": [
+        "shared-assets/biblical-characters/balaam/shittim-era/portrait-v01.webp"
+      ],
+      "candidate_asset_id": "SH-CHAR-BALAAM-V02-WEBP"
     },
     {
       "id": "SH-CHAR-BALAK-V01",
@@ -44,7 +62,25 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-BALAK-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json",
+      "goal": "角色首页及专用阅读器；中性无剧透肖像",
+      "executor": "Codex",
+      "status": "candidate-delivered",
+      "actual_artifacts": [
+        "shared-assets/biblical-characters/balak/shittim-era/portrait-v02.webp"
+      ],
+      "validation": [
+        "sha256-matches-r03",
+        "actual-image-decode"
+      ],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
+      "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-BALAK-V02-WEBP",
+      "expected_artifacts": [
+        "shared-assets/biblical-characters/balak/shittim-era/portrait-v01.webp"
+      ],
+      "candidate_asset_id": "SH-CHAR-BALAK-V02-WEBP"
     },
     {
       "id": "SH-CHAR-JOHA-V01",
@@ -64,7 +100,17 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-JOHA-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "角色首页及专用阅读器；中性无剧透肖像",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-JOHA-V01",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/characters/joha-portrait-v01.webp"
+      ]
     },
     {
       "id": "SH-CHAR-ORPAH-V01",
@@ -84,7 +130,17 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-ORPAH-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "角色首页及专用阅读器；中性无剧透肖像",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-ORPAH-V01",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/characters/orpah-portrait-v01.webp"
+      ]
     },
     {
       "id": "SH-CHAR-ABIDAN-V01",
@@ -104,7 +160,17 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-ABIDAN-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "角色首页及专用阅读器；中性无剧透肖像",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-ABIDAN-V01",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/characters/abidan-portrait-v01.webp"
+      ]
     },
     {
       "id": "SH-CHAR-MOSES-V01",
@@ -124,7 +190,17 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-MOSES-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "角色首页及专用阅读器；中性无剧透肖像",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-MOSES-V01",
+      "expected_artifacts": [
+        "shared-assets/biblical-characters/moses/shittim-era/portrait-v01.webp"
+      ]
     },
     {
       "id": "SH-CHAR-ZIMRI-V01",
@@ -144,7 +220,17 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-ZIMRI-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "角色首页及专用阅读器；中性无剧透肖像",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-ZIMRI-V01",
+      "expected_artifacts": [
+        "shared-assets/biblical-characters/zimri/shittim-era/portrait-v01.webp"
+      ]
     },
     {
       "id": "SH-CHAR-COZBI-V01",
@@ -164,7 +250,17 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-COZBI-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "角色首页及专用阅读器；中性无剧透肖像",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-COZBI-V01",
+      "expected_artifacts": [
+        "shared-assets/biblical-characters/cozbi/shittim-era/portrait-v01.webp"
+      ]
     },
     {
       "id": "SH-CHAR-PHINEHAS-V01",
@@ -184,7 +280,17 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-PHINEHAS-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "角色首页及专用阅读器；中性无剧透肖像",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-PHINEHAS-V01",
+      "expected_artifacts": [
+        "shared-assets/biblical-characters/phinehas/shittim-era/portrait-v01.webp"
+      ]
     },
     {
       "id": "SH-CHAR-OSHNA-V01",
@@ -204,7 +310,17 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-OSHNA-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "角色首页及专用阅读器；中性无剧透肖像",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-CHAR-OSHNA-V01",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/characters/oshna-portrait-v01.webp"
+      ]
     },
     {
       "id": "SH-COVER-001-V01",
@@ -222,7 +338,25 @@
       "use": "作品首页主视觉；复用已认可原图，标题由 HTML 排版",
       "instruction": "优先找回已认可的高清油画质感主海报，禁止未获授权重画替代。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-COVER-001-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json",
+      "goal": "作品首页主视觉；复用已认可原图，标题由 HTML 排版",
+      "executor": "Codex",
+      "status": "candidate-delivered",
+      "actual_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp"
+      ],
+      "validation": [
+        "sha256-matches-r03",
+        "actual-image-decode"
+      ],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
+      "review_ref": "shared-assets/asset-catalog.json#SH-COVER-001-V02-WEBP",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-poster-v01.webp"
+      ],
+      "candidate_asset_id": "SH-COVER-001-V02-WEBP"
     },
     {
       "id": "SH-SCENE-001-V01",
@@ -240,7 +374,25 @@
       "use": "首页或已核对段落的氛围插图；不作为线索证据",
       "instruction": "先核对母本位置及历史来源，未确认细节省略。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-001-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json",
+      "goal": "首页或已核对段落的氛围插图；不作为线索证据",
+      "executor": "Codex",
+      "status": "candidate-delivered",
+      "actual_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-camp-atmosphere-crop-v01.webp"
+      ],
+      "validation": [
+        "sha256-matches-r03",
+        "actual-image-decode"
+      ],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
+      "review_ref": "shared-assets/asset-catalog.json#SH-DER-CAMP-ATMOSPHERE-V01",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-v01.webp"
+      ],
+      "candidate_asset_id": "SH-DER-CAMP-ATMOSPHERE-V01"
     },
     {
       "id": "SH-SCENE-002-V01",
@@ -260,7 +412,17 @@
       "use": "首页或已核对段落的氛围插图；不作为线索证据",
       "instruction": "先核对母本位置及历史来源，未确认细节省略。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-002-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "首页或已核对段落的氛围插图；不作为线索证据",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-SCENE-002-V01",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/scenes/moab-palace-v01.webp"
+      ]
     },
     {
       "id": "SH-SCENE-003-V01",
@@ -280,7 +442,17 @@
       "use": "首页或已核对段落的氛围插图；不作为线索证据",
       "instruction": "先核对母本位置及历史来源，未确认细节省略。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-003-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "首页或已核对段落的氛围插图；不作为线索证据",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-SCENE-003-V01",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/scenes/wilderness-road-v01.webp"
+      ]
     },
     {
       "id": "SH-SCENE-004-V01",
@@ -300,7 +472,17 @@
       "use": "首页或已核对段落的氛围插图；不作为线索证据",
       "instruction": "先核对母本位置及历史来源，未确认细节省略。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-004-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "首页或已核对段落的氛围插图；不作为线索证据",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-SCENE-004-V01",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/scenes/tabernacle-camp-v01.webp"
+      ]
     },
     {
       "id": "SH-SCENE-005-V01",
@@ -320,7 +502,17 @@
       "use": "首页或已核对段落的氛围插图；不作为线索证据",
       "instruction": "先核对母本位置及历史来源，未确认细节省略。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-005-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "首页或已核对段落的氛围插图；不作为线索证据",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-SCENE-005-V01",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/scenes/mountain-altar-v01.webp"
+      ]
     },
     {
       "id": "SH-SCENE-006-V01",
@@ -340,7 +532,17 @@
       "use": "首页或已核对段落的氛围插图；不作为线索证据",
       "instruction": "先核对母本位置及历史来源，未确认细节省略。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-006-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/batch-1.json",
+      "goal": "首页或已核对段落的氛围插图；不作为线索证据",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "shared-assets/asset-catalog.json#SH-SCENE-006-V01",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/scenes/moab-banquet-v01.webp"
+      ]
     },
     {
       "id": "STYLE-REF",
@@ -352,7 +554,25 @@
       "depends_on": [],
       "use": "后续肖像与场景统一油画质感、克制写实、细节丰富的风格基准",
       "instruction": "优先找回用户已认可的主海报高清原图，记录实际源文件路径、SHA-256、工具、提示词和用户美术认可依据；历史/权利审核独立。若找不到原图，报告 blocked，不随机重画。",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json",
+      "goal": "后续肖像与场景统一油画质感、克制写实、细节丰富的风格基准",
+      "executor": "Codex",
+      "status": "delivered",
+      "actual_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png"
+      ],
+      "validation": [
+        "sha256-matches-r03",
+        "actual-image-decode"
+      ],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
+      "review_ref": "shared-assets/asset-catalog.json#SH-COVER-001-V02",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json"
+      ],
+      "candidate_asset_id": "SH-COVER-001-V02"
     },
     {
       "id": "GATE-PILOT",
@@ -370,7 +590,19 @@
       ],
       "use": "决定是否允许批量制作和正式网页接入",
       "instruction": "逐张检查真实文件、历史规范、来源权利及团队确认；记录审核人、日期和 pass/fail/pending，未全部通过不得改 approved/integrated。",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-review.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-review.json",
+      "goal": "决定是否允许批量制作和正式网页接入",
+      "executor": null,
+      "status": "pending-review",
+      "actual_artifacts": [],
+      "validation": [
+        "文件已恢复，历史/权利/人物美术与标准营地仍未通过"
+      ],
+      "commit_refs": [],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-review.json",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-review.json"
+      ]
     },
     {
       "id": "DERIVE-HERO",
@@ -387,7 +619,17 @@
       ],
       "use": "桌面首页横幅",
       "instruction": "先试 CSS object-position 或从已审核海报裁切；只有确实不适合横向且团队同意时才另行生成。登记母资产 ID 和裁切参数；不得直接加入正式台账，须审核。",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/optional.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/optional.json",
+      "goal": "桌面首页横幅",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/optional.json",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-hero-v01.webp"
+      ]
     },
     {
       "id": "MAP-BRIEF",
@@ -401,7 +643,17 @@
       ],
       "use": "未来 SVG 地图和交互时间轴",
       "instruction": "先交经文锚点、可靠来源、区域示意和不确定项；不编造精确路线、遗址、营地平面或新证据，不直接生成定稿。",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/map-brief.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/map-brief.json",
+      "goal": "未来 SVG 地图和交互时间轴",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/map-brief.json",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/design/collaboration/receipts/map-brief.json"
+      ]
     },
     {
       "id": "QA-BROWSER",
@@ -413,7 +665,24 @@
       "depends_on": [],
       "use": "发现实际阅读与显示问题，允许与素材制作并行",
       "instruction": "完整克隆仓库，运行 visual-v1/verify_reader.py（如存在）及 --browser；桌面 1440×900、手机 390×844，断网打开首页、10角色、主持、线索，检查横向溢出、章节、字号、主题、翻阅、打印；图片放大须在真实审核图接入后复测。保存脱敏截图或测试日志，不把未执行写成 pass。",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/browser-qa.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/browser-qa.json",
+      "goal": "发现实际阅读与显示问题，允许与素材制作并行",
+      "executor": "Codex",
+      "status": "verified",
+      "actual_artifacts": [
+        "projects/script-mystery/works/shittim/design/collaboration/receipts/browser-qa.json"
+      ],
+      "validation": [
+        "static-pass",
+        "browser-pass"
+      ],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/browser-qa.json",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/design/collaboration/receipts/browser-qa.json"
+      ]
     },
     {
       "id": "QA-INTEGRATED",
@@ -427,7 +696,257 @@
       ],
       "use": "验证真实素材在首页、角色阅读器、移动端、打印中显示正常",
       "instruction": "接入后复跑原文、路径、断网、键盘、图片放大和打印检查，记录具体页面、截图和缺陷；由阅读器执行者负责，不要求美术 Agent 修改正文。",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/integration-qa.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/integration-qa.json",
+      "goal": "验证真实素材在首页、角色阅读器、移动端、打印中显示正常",
+      "executor": null,
+      "status": "pending",
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/integration-qa.json",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/design/collaboration/receipts/integration-qa.json"
+      ]
+    },
+    {
+      "id": "DEV-P0-PROTOCOL",
+      "name": "统一研发接管与权威索引",
+      "goal": "统一研发接管与权威索引",
+      "use": "统一研发接管与权威索引",
+      "batch": "development",
+      "type": "engineering",
+      "priority": "P0",
+      "status": "verified",
+      "executor": "Codex",
+      "depends_on": [],
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "expected_artifacts": [
+        "AGENTS.md",
+        "docs/agent/MASTER-PROMPT.md",
+        "docs/agent/PROJECT-STATE.md",
+        "docs/agent/HANDOFF.md"
+      ],
+      "actual_artifacts": [
+        "AGENTS.md",
+        "docs/agent/MASTER-PROMPT.md",
+        "docs/agent/PROJECT-STATE.md",
+        "docs/agent/HANDOFF.md"
+      ],
+      "validation": [
+        "既有队列与资产台账复用，无第二任务源"
+      ],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json#DEV-P0-PROTOCOL",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "instruction": "遵循 docs/agent/MASTER-PROMPT.md 与依赖；不擅自发布生产、改写原文或批准美术。"
+    },
+    {
+      "id": "DEV-P1-RECOVERY",
+      "name": "恢复真实图像并修复候选路径",
+      "goal": "恢复真实图像并修复候选路径",
+      "use": "恢复真实图像并修复候选路径",
+      "batch": "development",
+      "type": "engineering",
+      "priority": "P1",
+      "status": "verified",
+      "executor": "Codex",
+      "depends_on": [
+        "STYLE-REF"
+      ],
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "expected_artifacts": [
+        "archive/shittim-v8/source-images/shittim-atmosphere-cover-v01-source.png",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-wide-v01.png",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-wide-v01.webp",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-poster-v01.webp",
+        "archive/shittim-v8/source-images/balaam-portrait-v02-source.png",
+        "shared-assets/biblical-characters/balaam/shittim-era/portrait-v02.webp",
+        "shared-assets/biblical-characters/balaam/shittim-era/avatar-v02.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-hero-banner-v01.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-square-v01.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-poster-thumb-v01.webp",
+        "archive/shittim-v8/source-images/balak-portrait-v02-source.png",
+        "shared-assets/biblical-characters/balak/shittim-era/portrait-v02.webp",
+        "shared-assets/biblical-characters/balak/shittim-era/avatar-v02.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-camp-atmosphere-crop-v01.webp"
+      ],
+      "actual_artifacts": [
+        "archive/shittim-v8/source-images/shittim-atmosphere-cover-v01-source.png",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-wide-v01.png",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-wide-v01.webp",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-poster-v01.webp",
+        "archive/shittim-v8/source-images/balaam-portrait-v02-source.png",
+        "shared-assets/biblical-characters/balaam/shittim-era/portrait-v02.webp",
+        "shared-assets/biblical-characters/balaam/shittim-era/avatar-v02.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-hero-banner-v01.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-square-v01.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-poster-thumb-v01.webp",
+        "archive/shittim-v8/source-images/balak-portrait-v02-source.png",
+        "shared-assets/biblical-characters/balak/shittim-era/portrait-v02.webp",
+        "shared-assets/biblical-characters/balak/shittim-era/avatar-v02.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-camp-atmosphere-crop-v01.webp"
+      ],
+      "validation": [
+        "16 images decoded and matched to archive hashes"
+      ],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json#DEV-P1-RECOVERY",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "instruction": "遵循 docs/agent/MASTER-PROMPT.md 与依赖；不擅自发布生产、改写原文或批准美术。"
+    },
+    {
+      "id": "DEV-P3-SLICE",
+      "name": "完成可通关的双视角单人纵向试玩",
+      "goal": "完成可通关的双视角单人纵向试玩",
+      "use": "完成可通关的双视角单人纵向试玩",
+      "batch": "development",
+      "type": "engineering",
+      "priority": "P3",
+      "status": "verified",
+      "executor": "Codex",
+      "depends_on": [
+        "DEV-P1-RECOVERY"
+      ],
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "expected_artifacts": [
+        "projects/script-mystery/works/shittim/game-preview/",
+        "scripts/build-preview.cjs",
+        "tests/"
+      ],
+      "actual_artifacts": [
+        "projects/script-mystery/works/shittim/game-preview/",
+        "scripts/build-preview.cjs",
+        "tests/"
+      ],
+      "validation": [
+        "5 state tests pass",
+        "13 events and 6 clue paragraphs match source",
+        "3 viewport complete browser loops pass",
+        "HTTP no missing resources; archive paths 404"
+      ],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json#DEV-P3-SLICE",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "instruction": "遵循 docs/agent/MASTER-PROMPT.md 与依赖；不擅自发布生产、改写原文或批准美术。"
+    },
+    {
+      "id": "DEV-P4-PREVIEW",
+      "name": "受保护的 Vercel 预览与 Git 自动部署",
+      "goal": "受保护的 Vercel 预览与 Git 自动部署",
+      "use": "受保护的 Vercel 预览与 Git 自动部署",
+      "batch": "development",
+      "type": "engineering",
+      "priority": "P4",
+      "status": "verified",
+      "executor": "Codex",
+      "depends_on": [
+        "DEV-P3-SLICE"
+      ],
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "expected_artifacts": [
+        "vercel.json",
+        "docs/agent/DEPLOYMENT.md"
+      ],
+      "actual_artifacts": [
+        "vercel.json",
+        "docs/agent/DEPLOYMENT.md",
+        "https://seek-history-86crxztmj-artworldgift.vercel.app"
+      ],
+      "validation": [
+        "Preview Ready",
+        "Standard Protection enabled",
+        "online full loop and save recovery passed"
+      ],
+      "commit_refs": [
+        "9d67501bbdaecfa3f757bed608ffec07b60a7cf6"
+      ],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json#DEV-P4-PREVIEW",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "instruction": "遵循 docs/agent/MASTER-PROMPT.md 与依赖；不擅自发布生产、改写原文或批准美术。"
+    },
+    {
+      "id": "DEV-P5-NARRATIVE",
+      "name": "扩展正式剧情、角色、地图和推理",
+      "goal": "扩展正式剧情、角色、地图和推理",
+      "use": "扩展正式剧情、角色、地图和推理",
+      "batch": "development",
+      "type": "engineering",
+      "priority": "P5",
+      "status": "pending",
+      "executor": null,
+      "depends_on": [
+        "GATE-PILOT",
+        "DEV-P3-SLICE"
+      ],
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "expected_artifacts": [
+        "待前置阶段完成后细化"
+      ],
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json#DEV-P5-NARRATIVE",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "instruction": "遵循 docs/agent/MASTER-PROMPT.md 与依赖；不擅自发布生产、改写原文或批准美术。"
+    },
+    {
+      "id": "DEV-P6-MULTIPLAYER",
+      "name": "设计服务端房间、私密信息授权与恢复",
+      "goal": "设计服务端房间、私密信息授权与恢复",
+      "use": "设计服务端房间、私密信息授权与恢复",
+      "batch": "development",
+      "type": "engineering",
+      "priority": "P6",
+      "status": "pending",
+      "executor": null,
+      "depends_on": [
+        "DEV-P5-NARRATIVE"
+      ],
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "expected_artifacts": [
+        "待前置阶段完成后细化"
+      ],
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json#DEV-P6-MULTIPLAYER",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "instruction": "遵循 docs/agent/MASTER-PROMPT.md 与依赖；不擅自发布生产、改写原文或批准美术。"
+    },
+    {
+      "id": "DEV-P7-REUSABLE",
+      "name": "验证第二部作品的数据与规则复用",
+      "goal": "验证第二部作品的数据与规则复用",
+      "use": "验证第二部作品的数据与规则复用",
+      "batch": "development",
+      "type": "engineering",
+      "priority": "P7",
+      "status": "pending",
+      "executor": null,
+      "depends_on": [
+        "DEV-P5-NARRATIVE"
+      ],
+      "expected_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "expected_artifacts": [
+        "待前置阶段完成后细化"
+      ],
+      "actual_artifacts": [],
+      "validation": [],
+      "commit_refs": [],
+      "review_ref": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json#DEV-P7-REUSABLE",
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/development.json",
+      "instruction": "遵循 docs/agent/MASTER-PROMPT.md 与依赖；不擅自发布生产、改写原文或批准美术。"
     }
-  ]
+  ],
+  "current_development_branch": "shittim-interactive-prototype"
 }

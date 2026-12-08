@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "reported_at": "2026-12-08",
+  "source_branch": "shittim-interactive-prototype",
+  "delivery_commit": "9d67501bbdaecfa3f757bed608ffec07b60a7cf6",
+  "pr_url": "https://github.com/jeremiah0117/SEEK-HISTORY/pull/2",
+  "environment": "preview",
+  "production_release": false,
+  "project": "artworldgift/seek-history",
+  "project_id": "prj_5rRW66ppZpaMPVpny9UH3uFTWnW5",
+  "preview_url": "https://seek-history-86crxztmj-artworldgift.vercel.app",
+  "deployment_url": "https://vercel.com/artworldgift/seek-history/JE3vpQBAgZgLUvGL2tQ159foZxXe",
+  "deployment_status": "ready",
+  "protection": "Vercel Authentication / Standard Protection enabled",
+  "build_command": "npm run build",
+  "output_directory": "dist",
+  "git_connected": true,
+  "production_branch": "main",
+  "ignored_build_behavior": "Only build pre-production",
+  "items": [
+    {
+      "task_id": "DEV-P4-PREVIEW",
+      "result": "verified",
+      "tests": [
+        "authenticated online page loaded",
+        "camp, both portraits and main poster decoded",
+        "Balaam public perspective, 13 timeline events, 3 clues, reasoning conclusion and completion passed",
+        "reload restored complete save",
+        "test progress cleared via UI to leave fresh entrance"
+      ],
+      "review_status": "pending-user-review"
+    }
+  ],
+  "prior_attempt": {
+    "deployment_id": "CirdZ4SdWFBH4pGnxH4GwdS2NTzQ",
+    "result": "canceled-by-preview-only-build-policy",
+    "note": "GitHub status success was not proof of a playable deployment. Actual Preview Ready and browser interaction verified separately."
+  },
+  "unauthenticated_probe": {
+    "status": 302,
+    "redirect": "https://vercel.com/sso-api",
+    "result": "login-required"
+  }
+}

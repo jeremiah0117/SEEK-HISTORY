@@ -8,7 +8,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import unquote, urlsplit
 from hashlib import sha1
-import argparse, json, re, zipfile
+import argparse, json, re, zipfile, os
 import xml.etree.ElementTree as ET
 
 BASE = Path(__file__).resolve().parent
@@ -78,7 +78,7 @@ def static():
 def browser():
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
-        br = pw.chromium.launch()
+        br = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'), args=['--disable-dev-shm-usage'])
         for viewport in [{"width":1366,"height":900},{"width":390,"height":844}]:
             ctx = br.new_context(viewport=viewport, offline=True)
             for path in PAGES:

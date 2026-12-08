@@ -36,3 +36,14 @@ SEEK-HISTORY 是品牌名（寻见），不是某一部剧本杀的名称。剧�
 ## 7. 强制历史真实性关卡
 
 所有历史题材素材生成前须读取 docs/standards/historical-integrity.md，以及 catalog.json 中对应作品的 historical_policy 和 historical_required_read。什亭迷局使用 SH-HIST-V1.0，先读 design/history/，再读取原角色、素材提示和台账。历史规范优先于纯美术偏好；明确记录实际来源和不确定性，使用统一前缀与禁用后缀，审核前不得 approved/integrated。与原文冲突只登记，不擅自修改母本。历史审核与版权及美术审核分别完成。
+
+## 8. 自主研发接管（2026-12-08）
+
+- 当前用户已授权研发、素材恢复、测试、研发分支提交、草稿 PR 及受保护的 Vercel Preview；第 2 节是只读获取模板，不覆盖本次研发授权。
+- 接管时读取 `docs/agent/MASTER-PROMPT.md`、`PROJECT-STATE.md`、`HANDOFF.md` 和作品既有协作队列；先检查 Git 状态、远端分支、开放 PR 及最新回执。
+- 唯一任务源继续使用 `projects/script-mystery/works/shittim/design/collaboration/task-queue.json`。不另建同内容的 TASK-QUEUE。资产真相继续使用 `shared-assets/asset-catalog.json`；协作 HTML 只是可重新生成的快照。
+- 并发 Agent 使用独立分支/worktree，写明领取任务、依赖、产物、验证和审核引用；不同时改同一文件。推送前检查远端是否前进，不强推、不改写别人提交。
+- `game-preview/` 是独立试玩层，V8 全文阅读器、22 个原始文件和 V9 提案继续保留。候选图可以进入明确标识的团队试玩，不等于通过 Pilot 关卡，不得接入正式阅读器或批量衍生。
+- 发布只允许构建后的 `dist/` 白名单。完整主持资料、角色秘密、历史归档不得进入部署包。前端本地存档不是多人权限系统，不能声称可保护已发送到客户端的秘密。
+- 未经用户审核，不合并 main，不发布 Production，不新增付费服务。构建脚本主动拒绝 `VERCEL_ENV=production`。预览须核实 Vercel Authentication，不能用 robots/noindex 代替访问控制。
+- 执行本次相关验收，记录实际错误和未测项。提交后更新交接与回执；自引用 Commit 字段使用后续记录提交引用交付提交，不伪造 SHA。

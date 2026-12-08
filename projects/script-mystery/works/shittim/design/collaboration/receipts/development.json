@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "batch": "development",
+  "source_branch": "shittim-interactive-prototype",
+  "target_branch": "shittim-v8-visual-pilot",
+  "base_commit": "d832bb456b97bf8f54f3055da36cb6d0a51d161d",
+  "delivery_commit": "9d67501bbdaecfa3f757bed608ffec07b60a7cf6",
+  "reported_at": "2026-12-08",
+  "producer": "Codex",
+  "items": [
+    {
+      "task_id": "DEV-P0-PROTOCOL",
+      "result": "verified",
+      "actual_artifacts": [
+        "AGENTS.md",
+        "docs/agent/MASTER-PROMPT.md",
+        "docs/agent/PROJECT-STATE.md",
+        "docs/agent/HANDOFF.md"
+      ],
+      "tests": [
+        "既有队列与资产台账复用，无第二任务源"
+      ],
+      "review_status": "pending-user-review",
+      "blocker": null
+    },
+    {
+      "task_id": "DEV-P1-RECOVERY",
+      "result": "verified",
+      "actual_artifacts": [
+        "archive/shittim-v8/source-images/shittim-atmosphere-cover-v01-source.png",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-wide-v01.png",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-wide-v01.webp",
+        "projects/script-mystery/works/shittim/assets/images/covers/shittim-poster-v01.webp",
+        "archive/shittim-v8/source-images/balaam-portrait-v02-source.png",
+        "shared-assets/biblical-characters/balaam/shittim-era/portrait-v02.webp",
+        "shared-assets/biblical-characters/balaam/shittim-era/avatar-v02.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-hero-banner-v01.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-square-v01.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-poster-thumb-v01.webp",
+        "archive/shittim-v8/source-images/balak-portrait-v02-source.png",
+        "shared-assets/biblical-characters/balak/shittim-era/portrait-v02.webp",
+        "shared-assets/biblical-characters/balak/shittim-era/avatar-v02.webp",
+        "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-camp-atmosphere-crop-v01.webp"
+      ],
+      "tests": [
+        "16 images decoded and matched to archive hashes"
+      ],
+      "review_status": "pending-user-review",
+      "blocker": null
+    },
+    {
+      "task_id": "DEV-P3-SLICE",
+      "result": "verified",
+      "actual_artifacts": [
+        "projects/script-mystery/works/shittim/game-preview/",
+        "scripts/build-preview.cjs",
+        "tests/"
+      ],
+      "tests": [
+        "5 state tests pass",
+        "13 events and 6 clue paragraphs match source",
+        "3 viewport complete browser loops pass",
+        "HTTP no missing resources; archive paths 404"
+      ],
+      "review_status": "pending-user-review",
+      "blocker": null
+    },
+    {
+      "task_id": "DEV-P4-PREVIEW",
+      "result": "verified",
+      "actual_artifacts": [
+        "vercel.json",
+        "docs/agent/DEPLOYMENT.md",
+        "https://seek-history-86crxztmj-artworldgift.vercel.app"
+      ],
+      "tests": [
+        "Vercel Preview Ready",
+        "4 real images loaded in authenticated browser",
+        "online full timeline / 3 clues / conclusion complete",
+        "reload restored completed progress"
+      ],
+      "review_status": "pending-user-review",
+      "blocker": null
+    },
+    {
+      "task_id": "DEV-P5-NARRATIVE",
+      "result": "pending",
+      "actual_artifacts": [],
+      "tests": [],
+      "review_status": "pending-user-review",
+      "blocker": null
+    },
+    {
+      "task_id": "DEV-P6-MULTIPLAYER",
+      "result": "pending",
+      "actual_artifacts": [],
+      "tests": [],
+      "review_status": "pending-user-review",
+      "blocker": null
+    },
+    {
+      "task_id": "DEV-P7-REUSABLE",
+      "result": "pending",
+      "actual_artifacts": [],
+      "tests": [],
+      "review_status": "pending-user-review",
+      "blocker": null
+    }
+  ],
+  "pr_url": "https://github.com/jeremiah0117/SEEK-HISTORY/pull/2"
+}

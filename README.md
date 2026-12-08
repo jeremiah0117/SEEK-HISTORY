@@ -4,6 +4,16 @@
 
 SEEK-HISTORY 是品牌；剧本杀是旗下一个项目；《槐树下的毒饵：什亭迷局》是该项目第一部研发作品。后续可继续建立其他剧本和独立项目。
 
+## 可交互试玩（研发分支）
+
+[打开受保护的在线试玩](https://seek-history-86crxztmj-artworldgift.vercel.app)（使用有权访问 AWG 项目的 Vercel 账号登录） · [草稿 PR #2](https://github.com/jeremiah0117/SEEK-HISTORY/pull/2)
+
+当前分支 `shittim-interactive-prototype` 提供两个人物公开视角、营地探索、原文时间线任务、三条线索、推理练习和自动存档。运行 `npm run build`、`npm run preview`，打开 http://localhost:4173；也可构建后直接双击 dist/index.html。
+
+[试玩运行说明](projects/script-mystery/works/shittim/game-preview/README.md) · [当前研发状态](docs/agent/PROJECT-STATE.md) · [接管入口](docs/agent/MASTER-PROMPT.md) · [验收](docs/agent/ACCEPTANCE.md) · [部署](docs/agent/DEPLOYMENT.md)
+
+主海报与 16 个真实素材文件已恢复到仓库；候选美术仍待审。试玩发行包仅包含必要资源，不包含完整主持资料或私密角色卡。尚未提供多人服务。
+
 ## 本地浏览与同步
 
 - [打开品牌 HTML 入口（下载后本地双击 index.html）](index.html)
@@ -27,7 +37,7 @@ git clone https://github.com/jeremiah0117/SEEK-HISTORY.git
 ## 品牌共享美术资产
 
 - [数字美术资产中心](shared-assets/index.html) · [资产生产标准](shared-assets/production-standard.md) · [统一资产台账](shared-assets/asset-catalog.json)
-- [什亭迷局 V8 视觉增强执行方案](projects/script-mystery/works/shittim/design/visual-production-plan.md)：首批17张计划，先制作4张样板；尚无正式图像入库，原文保持不变。
+- [什亭迷局 V8 视觉增强执行方案](projects/script-mystery/works/shittim/design/visual-production-plan.md)：原首批17张计划保留；当前真实素材与审核状态见台账，16个文件已恢复，Pilot 独立审核仍待完成，原文保持不变。
 
 ## 品牌项目
 

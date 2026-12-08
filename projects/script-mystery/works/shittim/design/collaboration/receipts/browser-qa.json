@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "batch": "qa",
+  "source_branch": "shittim-interactive-prototype",
+  "target_branch": "shittim-v8-visual-pilot",
+  "base_commit": "d832bb456b97bf8f54f3055da36cb6d0a51d161d",
+  "delivery_commit": "9d67501bbdaecfa3f757bed608ffec07b60a7cf6",
+  "reported_at": "2026-12-08",
+  "producer": "Codex",
+  "items": [
+    {
+      "task_id": "QA-BROWSER",
+      "result": "verified",
+      "file_path": "projects/script-mystery/works/shittim/visual-v1/verify_reader.py",
+      "tests": [
+        "STATIC PASS: 22 original blobs; 10 exact character bodies; 2 Word documents; 13 pages; 33 link targets",
+        "BROWSER PASS: Chromium desktop/mobile offline; interactions and print media"
+      ],
+      "evidence_paths": [
+        "docs/qa/validation.md"
+      ],
+      "review_status": "physical-print-and-art-review-pending",
+      "blocker": null
+    }
+  ],
+  "pr_url": "https://github.com/jeremiah0117/SEEK-HISTORY/pull/2"
+}

@@ -1,0 +1,96 @@
+{
+  "browser": "Chromium",
+  "transport": "file://, offline=True",
+  "results": [
+    {
+      "viewport": [
+        1440,
+        1000
+      ],
+      "result": "pass",
+      "browser_errors": [],
+      "external_requests": [],
+      "tested": [
+        "real image decode",
+        "timeline gate",
+        "wrong answer",
+        "all 13 timeline events",
+        "clue source equality",
+        "3 clues",
+        "notes escaped",
+        "reload/save",
+        "evidence links",
+        "unsupported conclusion",
+        "completion",
+        "download save",
+        "invalid import rejected",
+        "reset and import recovery",
+        "large text",
+        "reduced motion",
+        "completed-save recovery"
+      ]
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "result": "pass",
+      "browser_errors": [],
+      "external_requests": [],
+      "tested": [
+        "real image decode",
+        "timeline gate",
+        "wrong answer",
+        "all 13 timeline events",
+        "clue source equality",
+        "3 clues",
+        "notes escaped",
+        "reload/save",
+        "evidence links",
+        "unsupported conclusion",
+        "completion",
+        "download save",
+        "invalid import rejected",
+        "reset and import recovery",
+        "large text",
+        "reduced motion",
+        "completed-save recovery"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "browser_errors": [],
+      "external_requests": [],
+      "tested": [
+        "real image decode",
+        "timeline gate",
+        "wrong answer",
+        "all 13 timeline events",
+        "clue source equality",
+        "3 clues",
+        "notes escaped",
+        "reload/save",
+        "evidence links",
+        "unsupported conclusion",
+        "completion",
+        "download save",
+        "invalid import rejected",
+        "reset and import recovery",
+        "large text",
+        "reduced motion",
+        "completed-save recovery"
+      ]
+    },
+    {
+      "transport": "HTTP",
+      "result": "pass",
+      "resource_errors": [],
+      "private_paths_status": 404
+    }
+  ]
+}

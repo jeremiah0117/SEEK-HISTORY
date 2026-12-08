@@ -1,0 +1,13 @@
+{
+  "name": "seek-history-preview",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dependency-free Shittim interactive preview; frozen V8 originals remain separate",
+  "scripts": {
+    "build": "node scripts/build-preview.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "check:readers": "python3 projects/script-mystery/works/shittim/visual-v1/verify_reader.py",
+    "preview": "node scripts/serve-preview.cjs"
+  },
+  "engines": {"node": ">=20"}
+}

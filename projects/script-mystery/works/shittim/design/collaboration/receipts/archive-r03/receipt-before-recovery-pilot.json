@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "batch": "pilot",
+  "target_branch": "shittim-v8-visual-pilot",
+  "source_branch": "shittim-v8-visual-pilot",
+  "base_commit": "7c909786ec6bcef768049ed27ae6539c3b0befa7",
+  "delivery_commit": null,
+  "pr_url": null,
+  "reported_at": "2026-12-07",
+  "producer": "ChatGPT",
+  "items": [
+    {
+      "task_id": "SH-CHAR-BALAAM-V01",
+      "result": "blocked",
+      "file_path": null,
+      "source_file_path": null,
+      "sha256": null,
+      "bytes": null,
+      "width": null,
+      "height": null,
+      "format": null,
+      "creator_tool": null,
+      "model": null,
+      "created_at": null,
+      "compiled_prompt": null,
+      "reference_asset_ids": [],
+      "source_locators": [],
+      "license_status": "pending",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      },
+      "art_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending",
+        "evidence": null
+      },
+      "rights_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending"
+      },
+      "tests": [
+        "已核对本地归档真实图片、Pillow格式/尺寸及SHA-256；未核验远端图片。",
+        "远端分支树无对应图像；本地Git无法解析github.com；未实现连接器与容器二进制传递。"
+      ],
+      "evidence_paths": [],
+      "blocker": "远端真实图片尚未上传；不能登记为正式交付。历史、版权、美术及剧透审核尚未完成。",
+      "notes": "V02候选已找回，仍偏摄影且与巴勒相貌接近；不冒充V01。 本地交付ZIP：SEEK-HISTORY-pilot-recovery-delivery.zip；本地候选相对路径：shared-assets/biblical-characters/balaam/shittim-era/portrait-v02.webp；本地 SHA-256：ed211fbbd9e6708e0ff384923339bb21b156df7b9285c11089656c5d54ade36a；171916 bytes；900×1200。仅为本地核验记录，不是远端文件。",
+      "expected_path": "shared-assets/biblical-characters/balaam/shittim-era/portrait-v01.webp"
+    },
+    {
+      "task_id": "SH-CHAR-BALAK-V01",
+      "result": "blocked",
+      "file_path": null,
+      "source_file_path": null,
+      "sha256": null,
+      "bytes": null,
+      "width": null,
+      "height": null,
+      "format": null,
+      "creator_tool": null,
+      "model": null,
+      "created_at": null,
+      "compiled_prompt": null,
+      "reference_asset_ids": [],
+      "source_locators": [],
+      "license_status": "pending",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      },
+      "art_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending",
+        "evidence": null
+      },
+      "rights_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending"
+      },
+      "tests": [
+        "已核对本地归档真实图片、Pillow格式/尺寸及SHA-256；未核验远端图片。",
+        "远端分支树无对应图像；本地Git无法解析github.com；未实现连接器与容器二进制传递。"
+      ],
+      "evidence_paths": [],
+      "blocker": "远端真实图片尚未上传；不能登记为正式交付。历史、版权、美术及剧透审核尚未完成。",
+      "notes": "V02候选已找回；需加强身份辨识与服装层次；不冒充V01。 本地交付ZIP：SEEK-HISTORY-pilot-recovery-delivery.zip；本地候选相对路径：shared-assets/biblical-characters/balak/shittim-era/portrait-v02.webp；本地 SHA-256：449209ffebb4d611e37c385d9f193eac953387e3849cde969a55aaa6d7ddcdbe；176024 bytes；900×1200。仅为本地核验记录，不是远端文件。",
+      "expected_path": "shared-assets/biblical-characters/balak/shittim-era/portrait-v01.webp"
+    },
+    {
+      "task_id": "SH-COVER-001-V01",
+      "result": "blocked",
+      "file_path": null,
+      "source_file_path": null,
+      "sha256": null,
+      "bytes": null,
+      "width": null,
+      "height": null,
+      "format": null,
+      "creator_tool": null,
+      "model": null,
+      "created_at": null,
+      "compiled_prompt": null,
+      "reference_asset_ids": [],
+      "source_locators": [],
+      "license_status": "pending",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      },
+      "art_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending",
+        "evidence": null
+      },
+      "rights_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending"
+      },
+      "tests": [
+        "已核对本地归档真实图片、Pillow格式/尺寸及SHA-256；未核验远端图片。",
+        "远端分支树无对应图像；本地Git无法解析github.com；未实现连接器与容器二进制传递。"
+      ],
+      "evidence_paths": [],
+      "blocker": "远端真实图片尚未上传；不能登记为正式交付。历史、版权、美术及剧透审核尚未完成。",
+      "notes": "已找回用户认可V02主海报原图及WebP；V01无字底图另存；未将V02覆盖V01。 本地交付ZIP：SEEK-HISTORY-pilot-recovery-delivery.zip；本地候选相对路径：projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp；本地 SHA-256：d4bb7662277d42829cfec2effe359e19fa77343599136cd61cd109a0ccefb998；517078 bytes；1086×1448。仅为本地核验记录，不是远端文件。",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-poster-v01.webp"
+    },
+    {
+      "task_id": "SH-SCENE-001-V01",
+      "result": "blocked",
+      "file_path": null,
+      "source_file_path": null,
+      "sha256": null,
+      "bytes": null,
+      "width": null,
+      "height": null,
+      "format": null,
+      "creator_tool": null,
+      "model": null,
+      "created_at": null,
+      "compiled_prompt": null,
+      "reference_asset_ids": [],
+      "source_locators": [],
+      "license_status": "pending",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [],
+        "fiction_uncertainties": [],
+        "compiled_prompt": null,
+        "anachronism_check": null,
+        "spoiler_check": null,
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      },
+      "art_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending",
+        "evidence": null
+      },
+      "rights_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending"
+      },
+      "tests": [
+        "已核对本地归档真实图片、Pillow格式/尺寸及SHA-256；未核验远端图片。",
+        "远端分支树无对应图像；本地Git无法解析github.com；未实现连接器与容器二进制传递。"
+      ],
+      "evidence_paths": [],
+      "blocker": "远端真实图片尚未上传；不能登记为正式交付。历史、版权、美术及剧透审核尚未完成。",
+      "notes": "复用旧无字底图横幅，未新生成；仅氛围候选，非独立定稿。 本地交付ZIP：SEEK-HISTORY-pilot-recovery-delivery.zip；本地候选相对路径：projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-v01.webp；本地 SHA-256：1c50ebcf98bf7d649431dfb7d1f0f3017ace1926044906210dbb3d4eb6bad7d3；175748 bytes；1200×675。仅为本地核验记录，不是远端文件。",
+      "expected_path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-v01.webp"
+    }
+  ]
+}

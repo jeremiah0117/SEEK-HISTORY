@@ -1,0 +1,40 @@
+{
+  "asset_id": "SH-COVER-001-V02",
+  "work_id": "shittim",
+  "status": "review",
+  "usage_decision": "user-selected main poster; visual direction accepted",
+  "historical_review": "pending",
+  "license_review": "pending",
+  "integration": "not performed",
+  "generated_at": "2026-12-07",
+  "creator_tool": "ChatGPT image generation",
+  "generation_id": "4b9e6fcd-e95d-421b-a0aa-636c63dceb6b",
+  "original_prompt": null,
+  "source_type": "ai-original",
+  "files": [
+    {
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "bytes": 3021136,
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764",
+      "pixels": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp",
+      "bytes": 517078,
+      "sha256": "d4bb7662277d42829cfec2effe359e19fa77343599136cd61cd109a0ccefb998",
+      "pixels": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/design/visual-style-lock-v1.md",
+      "bytes": 3414,
+      "sha256": "4c4e881cd9a6a3b929d7c7b2ac1f2590706096b677071b4fa30ab1f81be74986"
+    }
+  ],
+  "note": "Local delivery; no remote repository write. Existing V01 preserved. New ID and filenames proposed."
+}

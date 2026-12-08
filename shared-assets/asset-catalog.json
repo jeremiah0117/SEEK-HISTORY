@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "brand": "SEEK-HISTORY",
   "module": "digital-art-asset-center",
-  "status": "production-planning",
+  "status": "pilot-recovered-review-pending",
   "status_values": [
     "planned",
     "draft",
@@ -11,7 +11,7 @@
     "integrated",
     "retired"
   ],
-  "note": "唯一资产状态台账。planned_path 是目标路径而非存在的文件；file_path 仅在真实文件入库时填写。所有17项为计划，暂无正式图片。身份描述来自角色源，视觉设定为F；场景位置待对照完整母本。",
+  "note": "唯一实时资产台账。R03真实图片已恢复并校验，未批准或正式接入V8阅读器；game-preview仅作团队审阅。旧V01人物计划与V02候选分开保留。",
   "assets": [
     {
       "id": "SH-CHAR-BALAAM-V01",
@@ -52,7 +52,8 @@
         "reviewer": null,
         "review_date": null,
         "result": "pending"
-      }
+      },
+      "candidate_asset_id": "SH-CHAR-BALAAM-V02-WEBP"
     },
     {
       "id": "SH-CHAR-BALAK-V01",
@@ -93,7 +94,8 @@
         "reviewer": null,
         "review_date": null,
         "result": "pending"
-      }
+      },
+      "candidate_asset_id": "SH-CHAR-BALAK-V02-WEBP"
     },
     {
       "id": "SH-CHAR-JOHA-V01",
@@ -435,34 +437,57 @@
       "spoiler_level": "neutral",
       "batch": "pilot",
       "priority": "P0",
-      "status": "planned",
+      "status": "review",
       "aspect_ratio": "3:4",
       "target_pixels": "1200x1600",
       "target_kb": 350,
       "planned_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-poster-v01.webp",
-      "file_path": null,
-      "source_type": "planned-ai-original",
+      "file_path": "archive/shittim-v8/source-images/shittim-atmosphere-cover-v01-source.png",
+      "source_type": "ai-master",
       "source_url": null,
-      "creator_tool": null,
+      "creator_tool": "ChatGPT ImageGen (exact model revision unavailable)",
       "license_status": "pending",
-      "sha256": null,
-      "review": null,
+      "sha256": "6ab3f81af9926215f04220a26c2c490357df67f5fb02c1ba35e5f5c151ae429c",
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
       "prompt": "古代近东旷野营地远景，一棵树冠舒展的金合欢类树作为前景，远处帐棚、山地与薄暮；自然光影、沉静悬疑氛围，预留标题空间，不生成文字，不绘制任何剧情证据。 统一低饱和砂岩、旷野墨绿、自然侧光、电影感历史档案风格。无文字水印、现代物件、奇幻特效；仅氛围演绎，不新增剧情。",
       "historical_review": {
         "standard_version": "SH-HIST-V1.0",
-        "status": "pending",
+        "result": "pending",
         "source_ids": [],
         "source_locators": [],
         "supported_elements": [],
-        "analogy_limits": [],
-        "fiction_uncertainties": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
         "compiled_prompt": null,
-        "anachronism_check": null,
-        "spoiler_check": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
         "reviewer": null,
-        "review_date": null,
-        "result": "pending"
-      }
+        "review_date": null
+      },
+      "bytes": 2499104,
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "generation_id": "7d6024ff-7bd6-43ac-8a6c-1d9ffa5c59e5",
+      "parent_asset_id": null,
+      "compiled_prompt": null,
+      "visible_instruction": null,
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "旧版底图保留作辅助背景，不再作为首选主海报。"
     },
     {
       "id": "SH-SCENE-001-V01",
@@ -708,6 +733,818 @@
         "reviewer": null,
         "review_date": null,
         "result": "pending"
+      }
+    },
+    {
+      "id": "SH-COVER-001-V02",
+      "name": "竖版主海报",
+      "work_id": "shittim",
+      "category": "source",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "bytes": 3021136,
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764",
+      "creator_tool": "ChatGPT ImageGen (exact model revision unavailable)",
+      "source_type": "ai-master",
+      "generation_id": "4b9e6fcd-e95d-421b-a0aa-636c63dceb6b",
+      "parent_asset_id": null,
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": "从指定四联图中的第一张主海报独立高清重绘。",
+      "review": {
+        "art": "user-selected-art-direction",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "用户已确认主海报及美术风格；历史、权利、剧透审核仍待完成。原图字节保留。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-COVER-001-V02-WEBP",
+      "name": "竖版主海报网页版",
+      "work_id": "shittim",
+      "category": "derived",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp",
+      "bytes": 517078,
+      "width": 1086,
+      "height": 1448,
+      "format": "webp",
+      "sha256": "d4bb7662277d42829cfec2effe359e19fa77343599136cd61cd109a0ccefb998",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
+      "source_type": "derived",
+      "generation_id": null,
+      "parent_asset_id": "SH-COVER-001-V02",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": null,
+      "review": {
+        "art": "user-selected-art-direction",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "同尺寸压缩，不改变原构图；继承母图审批边界。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-COVER-WIDE-001-V01",
+      "name": "横版主海报",
+      "work_id": "shittim",
+      "category": "source",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-wide-v01.png",
+      "bytes": 2966485,
+      "width": 1672,
+      "height": 941,
+      "format": "png",
+      "sha256": "7f6b7d23519e1de8a2f77f0c01c903e9f9bd82844f752188d4dfbb5cc1c43808",
+      "creator_tool": "ChatGPT ImageGen (exact model revision unavailable)",
+      "source_type": "ai-master",
+      "generation_id": "d41c23f9-dd87-4dfb-8fe4-71a229a29f0e",
+      "parent_asset_id": "SH-COVER-001-V02",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": "以已选竖版为母版，扩展为16:9横版；保留人物形象、半写实油画质感、金色光影及原有标题，不简单拉伸或裁切。",
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "用户授权按竖版参考扩展，尚未明确验收横版成图；王冠、旗帜、饰物为艺术演绎待专项核验。原图字节保留。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-COVER-WIDE-001-V01-WEBP",
+      "name": "横版主海报网页版",
+      "work_id": "shittim",
+      "category": "derived",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-wide-v01.webp",
+      "bytes": 416148,
+      "width": 1672,
+      "height": 941,
+      "format": "webp",
+      "sha256": "851608b36175f8479b50b472389f72a46320dc80565f2ef4bd03db59862f315b",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
+      "source_type": "derived",
+      "generation_id": null,
+      "parent_asset_id": "SH-COVER-WIDE-001-V01",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": null,
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "原生尺寸压缩，约16:9，未人为放大。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-COVER-001-V01-WEBP",
+      "name": "无字氛围底图网页版",
+      "work_id": "shittim",
+      "category": "derived",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-poster-v01.webp",
+      "bytes": 317906,
+      "width": 1200,
+      "height": 1600,
+      "format": "webp",
+      "sha256": "2ccbf0914c5323d6d499c843d0809dbec0ee639ccc03eee6f18d6798a197579f",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
+      "source_type": "derived",
+      "generation_id": null,
+      "parent_asset_id": "SH-COVER-001-V01",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": null,
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "历史路径保留；1200×1600为既有重采样版本。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-CHAR-BALAAM-V02",
+      "name": "巴兰新版肖像原稿",
+      "work_id": "shittim",
+      "category": "source",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "archive/shittim-v8/source-images/balaam-portrait-v02-source.png",
+      "bytes": 2908870,
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "sha256": "7a946639a2749bc0a2b0d912aa56df59a2a545483af259a3763ea4d0f18138d2",
+      "creator_tool": "ChatGPT ImageGen (exact model revision unavailable)",
+      "source_type": "ai-master",
+      "generation_id": "5015d51d-69f9-47e7-8472-e3def6ccfdcd",
+      "parent_asset_id": null,
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": "单人平视，素色深棕粗织披肩、灰褐胡须、柔和侧光，無冠、首饰、杖、文字。",
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "上一轮历史初检未见明显禁用饰物，偏摄影质感，需与用户锁定的半写实油画风格再次比对。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-CHAR-BALAAM-V02-WEBP",
+      "name": "巴兰新版标准肖像",
+      "work_id": "shittim",
+      "category": "derived",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "shared-assets/biblical-characters/balaam/shittim-era/portrait-v02.webp",
+      "bytes": 171916,
+      "width": 900,
+      "height": 1200,
+      "format": "webp",
+      "sha256": "ed211fbbd9e6708e0ff384923339bb21b156df7b9285c11089656c5d54ade36a",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
+      "source_type": "derived",
+      "generation_id": null,
+      "parent_asset_id": "SH-CHAR-BALAAM-V02",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": null,
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "尚非定妆批准。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-DER-BALAAM-AVATAR-V01",
+      "name": "巴兰方形头像",
+      "work_id": "shittim",
+      "category": "derived",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "shared-assets/biblical-characters/balaam/shittim-era/avatar-v02.webp",
+      "bytes": 74690,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": "3431f4d2e36c265445843554c90021ca728096640ba30faf17187a958595883c",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
+      "source_type": "derived",
+      "generation_id": null,
+      "parent_asset_id": "SH-CHAR-BALAAM-V02",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": null,
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-DER-COVER-BANNER-V01",
+      "name": "无字底图横幅",
+      "work_id": "shittim",
+      "category": "derived",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-hero-banner-v01.webp",
+      "bytes": 175748,
+      "width": 1200,
+      "height": 675,
+      "format": "webp",
+      "sha256": "1c50ebcf98bf7d649431dfb7d1f0f3017ace1926044906210dbb3d4eb6bad7d3",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
+      "source_type": "derived",
+      "generation_id": null,
+      "parent_asset_id": "SH-COVER-001-V01",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": null,
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "从旧无字母图裁切；不是当前主海报横版。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-DER-COVER-SQUARE-V01",
+      "name": "无字底图方形版",
+      "work_id": "shittim",
+      "category": "derived",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-square-v01.webp",
+      "bytes": 148966,
+      "width": 900,
+      "height": 900,
+      "format": "webp",
+      "sha256": "9aa7d7f2d7ab22f600b1c612f1d204b07d9fcdc5f1bd27ec3d76b4c9689fc266",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
+      "source_type": "derived",
+      "generation_id": null,
+      "parent_asset_id": "SH-COVER-001-V01",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": null,
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "从旧无字母图裁切；不是当前主海报横版。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-DER-COVER-THUMB-V01",
+      "name": "无字底图缩略图",
+      "work_id": "shittim",
+      "category": "derived",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-poster-thumb-v01.webp",
+      "bytes": 47814,
+      "width": 360,
+      "height": 480,
+      "format": "webp",
+      "sha256": "6ab19456cb183ddc2506cc0b881ccc9e42487c98c3abf17efae6fcc11d950d3c",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
+      "source_type": "derived",
+      "generation_id": null,
+      "parent_asset_id": "SH-COVER-001-V01",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": null,
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "从旧无字母图裁切；不是当前主海报横版。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-CHAR-BALAK-V02",
+      "name": "巴勒新版肖像原稿",
+      "work_id": "shittim",
+      "category": "source",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "archive/shittim-v8/source-images/balak-portrait-v02-source.png",
+      "bytes": 2794998,
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "sha256": "9ea0b2a4d8a5abcee30f9b251a8563869c86da2aa637578eab95e6247d9cce5a",
+      "creator_tool": "ChatGPT ImageGen (exact model revision unavailable)",
+      "source_type": "ai-master",
+      "generation_id": "d8932661-731d-4784-9d3b-e2628f800cc6",
+      "parent_asset_id": null,
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": "参考已选主海报的精细半写实油画笔触、暖金侧光与砂岩色背景。只画一位成熟成年男性，黑褐短发与端正胡须，裸头，素色精细织物披肩，平视、胸像，神情沉静。无王冠、无首饰、无道具、无图案、无文字，竖幅3:4。SH-HIST-V1.0，衣饰与容貌为艺术演绎。",
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "初检未见王冠、首饰、文字或新线索；暖金光及绘画质感较贴近主海报，但与巴兰V02相貌及构图过于接近，服装品质未明显传达王者身份；最终角色身份辨识及历史权利审核待完成。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-CHAR-BALAK-V02-WEBP",
+      "name": "巴勒标准肖像候选",
+      "work_id": "shittim",
+      "category": "derived",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "shared-assets/biblical-characters/balak/shittim-era/portrait-v02.webp",
+      "bytes": 176024,
+      "width": 900,
+      "height": 1200,
+      "format": "webp",
+      "sha256": "449209ffebb4d611e37c385d9f193eac953387e3849cde969a55aaa6d7ddcdbe",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
+      "source_type": "derived",
+      "generation_id": null,
+      "parent_asset_id": "SH-CHAR-BALAK-V02",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": null,
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "900×1200 网页候选图；继承母图待审状态。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-CHAR-BALAK-V02-AVATAR",
+      "name": "巴勒头像候选",
+      "work_id": "shittim",
+      "category": "derived",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "shared-assets/biblical-characters/balak/shittim-era/avatar-v02.webp",
+      "bytes": 54952,
+      "width": 480,
+      "height": 480,
+      "format": "webp",
+      "sha256": "3b2d11ea0faf0d4382a410b4cc4efcb80aaa9a3d311c6e5a9542f9927236557f",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
+      "source_type": "derived",
+      "generation_id": null,
+      "parent_asset_id": "SH-CHAR-BALAK-V02",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": null,
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "原图顶部正方形裁切480×480，不重复生成。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      }
+    },
+    {
+      "id": "SH-DER-CAMP-ATMOSPHERE-V01",
+      "name": "什亭营地临时氛围图",
+      "work_id": "shittim",
+      "category": "derived",
+      "batch": "recovered-r03",
+      "design_type": "F",
+      "spoiler_level": "neutral",
+      "status": "review",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/derivatives/shittim-camp-atmosphere-crop-v01.webp",
+      "bytes": 145846,
+      "width": 960,
+      "height": 540,
+      "format": "webp",
+      "sha256": "86a3fca96d4d53af03c2ed2bddf4bc4f94637e2f9b55a64428e6eeba86fd1f55",
+      "creator_tool": "Pillow crop/resample/WebP; no new AI generation",
+      "source_type": "derived",
+      "generation_id": null,
+      "parent_asset_id": "SH-COVER-001-V01",
+      "license_status": "pending",
+      "compiled_prompt": null,
+      "visible_instruction": "原图1086×1448；裁切框(x0,y820,x1086,y1431)，缩至960×540，WebP quality 88。",
+      "review": {
+        "art": "pending",
+        "history": "pending",
+        "rights": "pending"
+      },
+      "source_archive": "SEEK-HISTORY-shittim-v8-visual-archive-r03.zip",
+      "source_library_id": "libfile_9c88f38c675081919c7be089f61fff7d",
+      "recovered_at": "2026-12-08",
+      "usage_scope": "development-preview-only",
+      "related_pages": [
+        "projects/script-mystery/works/shittim/game-preview/index.html"
+      ],
+      "notes": "与原有横幅不同，强化帐棚及地面；河谷、树木与普通帐棚可见，无可见文字、会幕或旗帜。区域艺术演绎，历史审核待完成；尺寸低于1600×900目标，非标准宽景，禁止代替最终场景资产。",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [
+          "R04"
+        ],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
       }
     }
   ],
