@@ -1,0 +1,116 @@
+{
+  "generatedAt": "2026-09-01T13:41:29.195Z",
+  "note": "这些图片是地貌、工艺或后世图像参照，不是已发现的摩西时代会幕原物照片。",
+  "sources": [
+    {
+      "key": "sinai-geography",
+      "title": "西南西奈：山地与 El Ramla 沙漠交界",
+      "date": "2021-03-11（Landsat 8 地貌影像）",
+      "sourceUrl": "https://earthobservatory.nasa.gov/images/148048/dry-country-of-turquoise",
+      "license": "NASA/USGS image-use guidelines",
+      "author": "NASA Earth Observatory / Lauren Dauphin; Landsat data: USGS",
+      "evidenceType": "地貌参照",
+      "localPath": "./assets/evidence/sinai-geography.webp",
+      "remoteImageUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/148000/148048/serabitzm_oli_202170.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
+    },
+    {
+      "key": "new-kingdom-basin",
+      "title": "铜或铜合金盆",
+      "date": "埃及新王国，约前 1550–1458 年",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/544807",
+      "license": "Public Domain / The Met Open Access",
+      "author": "The Metropolitan Museum of Art, object 16.10.436",
+      "evidenceType": "同时期区域器物类比",
+      "localPath": "./assets/evidence/new-kingdom-basin.webp",
+      "remoteImageUrl": "https://images.metmuseum.org/CRDImages/eg/web-large/16.10.436_EGDP010740.jpg"
+    },
+    {
+      "key": "painted-linen",
+      "title": "献给哈索尔的彩绘亚麻布",
+      "date": "埃及新王国，约前 1473–1458 年",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/549474",
+      "license": "Public Domain / The Met Open Access",
+      "author": "The Metropolitan Museum of Art, object 07.230.23",
+      "evidenceType": "同时期织物工艺类比",
+      "localPath": "./assets/evidence/painted-linen.webp",
+      "remoteImageUrl": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-07_230_23_EGDP026654.jpg"
+    },
+    {
+      "key": "timna-dyed-textile",
+      "title": "亭纳出土红蓝条带染色织物",
+      "date": "南黎凡特，前 11–10 世纪",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179014",
+      "license": "CC BY 4.0",
+      "author": "Clara Amit / Israel Antiquities Authority; Sukenik et al., PLOS ONE 2017",
+      "evidenceType": "南黎凡特染织与色带类比",
+      "localPath": "./assets/evidence/timna-dyed-textile.webp",
+      "remoteImageUrl": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3633/5489155/54e6b77a2467/pone.0179014.g002.jpg"
+    },
+    {
+      "key": "iron-age-horned-altars",
+      "title": "以革伦出土的四角石坛",
+      "date": "铁器时代，约前 1200–550 年；照片 2015",
+      "sourceUrl": "https://www.asor.org/resources/photo-collection/pid000023/",
+      "license": "CC BY-ND 4.0",
+      "author": "Susan Ackerman / ASOR Photo Collection, PID000023",
+      "evidenceType": "后期以色列四角坛类比",
+      "localPath": "./assets/evidence/iron-age-horned-altars.webp",
+      "remoteImageUrl": "https://www.asor.org/wp-content/uploads/2020/06/PID000023_Israel_Tel-Miqne_2006_01_Stone-Altars-AIAR-Lab.jpg"
+    },
+    {
+      "key": "arch-titus-menorah",
+      "title": "提多拱门：耶路撒冷圣殿器物浮雕",
+      "date": "罗马，约公元 81 年；照片 2005",
+      "sourceUrl": "https://artmuseum.princeton.edu/art/collections/objects/15989",
+      "license": "Public Domain / Princeton University Art Museum Open Access",
+      "author": "Sommer and Behles, ca. 1860s / Princeton University Art Museum",
+      "evidenceType": "后世圣殿图像",
+      "localPath": "./assets/evidence/arch-titus-menorah.webp",
+      "remoteImageUrl": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV21439/full/!1024,1024/0/default.jpg"
+    },
+    {
+      "key": "egyptian-pectoral",
+      "title": "西塔托里乌涅特胸饰与项链",
+      "date": "埃及中王国，约前 1887–1878 年",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/544232",
+      "license": "Public Domain / The Met Open Access",
+      "author": "The Metropolitan Museum of Art, object 16.1.3a, b",
+      "evidenceType": "埃及金工与宝石镶嵌类比",
+      "localPath": "./assets/evidence/egyptian-pectoral.webp",
+      "remoteImageUrl": "https://images.metmuseum.org/CRDImages/eg/web-large/DT531.jpg"
+    },
+    {
+      "key": "south-arabian-incense",
+      "title": "西南阿拉伯铜香炉",
+      "date": "约前 500 年",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/324075",
+      "license": "Public Domain / The Met Open Access",
+      "author": "The Metropolitan Museum of Art, object 49.71.2",
+      "evidenceType": "后期区域功能类比",
+      "localPath": "./assets/evidence/south-arabian-incense.webp",
+      "remoteImageUrl": "https://images.metmuseum.org/CRDImages/an/web-large/DP-45749-001.jpg"
+    },
+    {
+      "key": "painted-wood-box",
+      "title": "森尼杰姆家族彩绘木制沙布提箱",
+      "date": "埃及新王国，约前 1290–1224 年",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/590952",
+      "license": "Public Domain / The Met Open Access",
+      "author": "The Metropolitan Museum of Art, object 86.1.14, .18, .21, .28; 67.80",
+      "evidenceType": "同时期木箱工艺类比",
+      "localPath": "./assets/evidence/painted-wood-box.webp",
+      "remoteImageUrl": "https://images.metmuseum.org/CRDImages/eg/web-large/DT202025.jpg"
+    },
+    {
+      "key": "winged-sphinx",
+      "title": "镂雕翼狮身人面像家具板",
+      "date": "新亚述，约前 9–8 世纪",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/325346",
+      "license": "Public Domain / The Met Open Access",
+      "author": "The Metropolitan Museum of Art, object 61.197.3",
+      "evidenceType": "后期古代近东翼兽图像类比",
+      "localPath": "./assets/evidence/winged-sphinx.webp",
+      "remoteImageUrl": "https://images.metmuseum.org/CRDImages/an/web-large/DP110675.jpg"
+    }
+  ]
+}

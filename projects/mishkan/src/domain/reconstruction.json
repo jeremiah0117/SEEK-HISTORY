@@ -1,0 +1,58 @@
+{
+  "version": "0.2.0",
+  "reviewedAt": "2026-09-11",
+  "status": "engineering-draft-not-scholarly-approved",
+  "scope": "用户狮面约柜设计版 V1；承接首批尺寸校准，不代表全场考据完成",
+  "reviewBoundary": "已做经文译本、馆藏记录及工程交叉复核；未获独立古代近东/希伯来文本专家终审。T1是来源类型，不是模型验收结论。",
+  "coordinateSystem": {
+    "order": ["east", "north", "up"],
+    "unit": "meter",
+    "origin": "外院地面中心；项目基准，不是已知地理坐标"
+  },
+  "units": { "metersPerCubit": 0.445, "claimId": "unit.cubit" },
+  "dimensionsInCubits": {
+    "courtyard": { "length": 100, "width": 50, "height": 5 },
+    "tent": { "length": 30, "width": 10, "height": 10 },
+    "ark": { "length": 2.5, "width": 1.5, "height": 1.5 },
+    "cover": { "length": 2.5, "width": 1.5 }
+  },
+  "layoutInMeters": {
+    "tentFrontEast": -6.675,
+    "incenseOffsetEastOfVeil": 0.72
+  },
+  "decisions": [
+    { "id": "D-UNIT-001", "kind": "engineering-assumption", "parameter": "/units/metersPerCubit", "claimId": "unit.cubit", "status": "provisional", "reason": "暂保留现有资产的统一换算；经文来源只支持肘数，不证明0.445米。变更需同步重建既有资产与未参数化场景。" },
+    { "id": "D-AXIS-001", "kind": "engineering-assumption", "parameter": "ARK_GEOMETRY.longAxisYaw", "claimId": "ark.axis", "status": "provisional", "reason": "保留当前南北长轴供观察及回归；尚无已审定的史料论证支持其为唯一方向。" },
+    { "id": "D-ARK-LION-001", "kind": "user-design-reference", "parameter": "ark_lion_reference_v1.glb", "claimId": "ark.cherubim-form", "status": "design-selected-not-historical-proof", "reason": "依用户 2026-09-11 指定图制作狮面胸像、圆耳、短宽口鼻、鬃毛和层叠羽翼，不采用人面、鹰首或四足。该选择不是经文对基路伯物种的规定。", "designReferenceId": "user-ark-lion-20260911" },
+    { "id": "D-ARK-DETAIL-001", "kind": "engineering-assumption", "parameter": "ARK_GEOMETRY.coverThickness,ringHeightFraction,poleLength", "claimId": "ark.joinery", "status": "provisional", "reason": "盖厚 0.037 米、环中心高为柜体高度的 0.23、杠长 2.25 米；为本版视觉与装配选值，非经文尺寸或出土测量。" }
+  ],
+  "designReferences": [
+    { "id": "user-ark-lion-20260911", "kind": "user-design-reference", "title": "用户指定的狮面约柜设计参考", "receivedAt": "2026-09-11", "localAsset": "assets/evidence/user-ark-lion-reference.png", "sourceCopy": "assets-source/references/ark-lion-user-reference.png", "evidenceTier": "t3", "rights": "用户提供；原作者与授权范围未核实，仅用于本项目本地设计核对，公开发行前须完成权利核验。", "boundary": "现代设计图；原图中的历史准确性标题不作为事实认证，非约柜实物或古代图像。" }
+  ],
+  "sources": [
+    { "id": "ex25", "title": "出埃及记 25:10–22 · KJV 经文核对", "url": "https://www.biblegateway.com/passage/?search=Exodus+25%3A10-22&version=KJV" },
+    { "id": "ex25-esv", "title": "出埃及记 25 · ESV 译法对照（只转述，不再分发全文）", "url": "https://www.biblegateway.com/passage/?search=Exodus+25&version=ESV" },
+    { "id": "ex26", "title": "出埃及记 26 · 板架、幔子与器物相对位置", "url": "https://www.biblegateway.com/passage/?search=Exodus+26&version=KJV" },
+    { "id": "ex27", "title": "出埃及记 27 · 外院与东面院门", "url": "https://www.biblegateway.com/passage/?search=Exodus+27&version=KJV" },
+    { "id": "ex40", "title": "出埃及记 40:20–21 · 约柜与遮掩幔子", "url": "https://www.biblegateway.com/passage/?search=Exodus+40%3A20-21&version=KJV" },
+    { "id": "met-sphinx", "title": "The Met · 61.197.3 · 后期翼兽类比，非约柜实物；不再作为本版面容蓝本", "url": "https://www.metmuseum.org/art/collection/search/325346" },
+    { "id": "met-wood-box", "title": "The Met · 森尼杰姆家族木箱 · 工艺背景对照，非约柜实物", "url": "https://www.metmuseum.org/art/collection/search/590952" }
+  ],
+  "claims": [
+    { "id": "unit.cubit", "tier": "t3", "basis": "engineering-assumption", "label": "肘的米制换算", "statement": "本版暂取 1 肘 = 0.445 米统一工程尺度，待度量衡专题复核。经文给出肘数，不能证明这一精确米值；当前也不支持切换肘长后全场自动重建。", "sources": ["ex25"], "locator": "25:10只约束肘数，不支持0.445米选值", "implementation": "applied" },
+    { "id": "courtyard.dimensions", "tier": "t1", "label": "外院尺度与东门", "statement": "外院长 100 肘、宽 50 肘、高 5 肘，院门在东面。", "sources": ["ex27"], "locator": "27:13–18", "implementation": "applied" },
+    { "id": "tent.layout", "tier": "t2", "label": "帐幕与内室布局", "statement": "采用 30 × 10 × 10 肘的整体复原与西端 10 肘深内室；内净宽、板厚、精确坐标和约柜居中仍属复原决策。", "sources": ["ex26"], "locator": "26:1–6、15–33；尺寸组合与内室分隔需结构复核", "implementation": "partial" },
+    { "id": "tent.west-boards", "tier": "t1", "label": "西墙板数：已知待修", "statement": "西面应有六块后板与两块角板；现有七板灰盒不符合数量要求，角部接合方案待研究后重建。", "sources": ["ex26"], "locator": "26:22–25", "implementation": "open-defect" },
+    { "id": "tent.sockets-bars", "tier": "t1", "label": "银座与闩：尚未完整建模", "statement": "板下每板两银座，南北各四十银座、西侧十六银座；三面各五闩，中闩贯通。现版缺少完整板座与闩系统。", "sources": ["ex26"], "locator": "26:19–29", "implementation": "open-defect" },
+    { "id": "ark.body-dimensions", "tier": "t1", "label": "柜体名义尺寸", "statement": "柜体长 2.5 肘、宽 1.5 肘、高 1.5 肘；与选定换算对应约 1.1125 × 0.6675 × 0.6675 米。", "sources": ["ex25"], "locator": "25:10", "implementation": "applied" },
+    { "id": "ark.cover-dimensions", "tier": "t1", "label": "施恩座名义尺寸", "statement": "施恩座长 2.5 肘、宽 1.5 肘，与柜体名义长宽一致；本版盖厚 0.037 米是参照视觉比例的工程值，不属于经文尺寸。", "sources": ["ex25"], "locator": "25:17只给长宽", "implementation": "applied" },
+    { "id": "ark.material", "tier": "t1", "label": "木芯、包金与精金", "statement": "柜体与杠为皂荚木包金；柜体里外包金；施恩座为精金。新版资产将柜体木芯、内外金层和盖体分开建模，金色 PBR 用于外观表现；材料厚度、木工接合及金工制作尚未完成工艺验证。", "sources": ["ex25"], "locator": "25:10–13、17", "implementation": "partial" },
+    { "id": "ark.rings-poles", "tier": "t1", "label": "四环与穿环的杠", "statement": "柜两侧各有两金环，杠穿入环内，并留在环内；本版保留四环与两根贯穿的杠。环径、杠径、杠长与装配间隙为工程选值。", "sources": ["ex25"], "locator": "25:12–15", "implementation": "applied" },
+    { "id": "ark.ring-location", "tier": "t2", "basis": "translation-question", "label": "低位四环：译法与承重待核", "statement": "25:12的安装部位，KJV译为四角，ESV译为四脚。新版按用户参考图选用低位四环，环中心约在柜高的 23%；该高度是 T3 工程选值，不是已证实的原件数据，希伯来文本、译注及承重仍待专题审核。", "sources": ["ex25", "ex25-esv"], "locator": "25:12；安装高度没有明确数值", "implementation": "partial" },
+    { "id": "ark.placement", "tier": "t1", "label": "约柜在幔子以内", "statement": "约柜置于分隔圣所与至圣所的幔子以内；精确距墙尺寸及正中位置不是经文明定。", "sources": ["ex26", "ex40"], "locator": "26:33；40:20–21", "implementation": "applied" },
+    { "id": "ark.axis", "tier": "t3", "basis": "engineering-assumption", "label": "南北长轴是工程暂定", "statement": "保留南北向长轴和沿长轴的两杠作为待论证的工程方案；出埃及记未规定约柜长轴的罗盘方位，不能标为经文唯一正确方向。", "sources": ["ex25", "ex26"], "locator": "25:12–15；26:33只给约束，不直接支持南北选向", "implementation": "applied" },
+    { "id": "ark.cherubim-text", "tier": "t1", "label": "基路伯的明文约束", "statement": "两基路伯在施恩座两端，以金锤成，并与施恩座相连成一体；翅膀向上遮掩，脸相对并朝向施恩座。新版以相对的双胸像和上拱羽翼表现这些关系；准确俯面姿态、一体锤揲工艺仍待复核，数字模型相接不等于工艺已被证明。", "sources": ["ex25", "ex25-esv"], "locator": "25:18–20；19节对照", "implementation": "partial" },
+    { "id": "ark.cherubim-form", "tier": "t3", "basis": "user-design-reference", "label": "狮面胸像：用户设计方案", "statement": "本版按用户指定图选择狮子短宽口鼻、圆耳、厚鬃毛、胸像式基座和层叠羽翼，不采用人面、鹰首或四足。该图是设计输入；经文未指定这里的基路伯为狮面，造型不是已证实的历史原像。", "sources": ["ex25"], "designReferenceIds": ["user-ark-lion-20260911"], "locator": "用户设计图；出 25:18–20不规定面容物种", "implementation": "applied" },
+    { "id": "ark.joinery", "tier": "t3", "basis": "engineering-assumption", "label": "工程细节与展览补光", "statement": "盖厚 0.037 米、环中心高为柜高的 0.23、杠长 2.25 米；包金层厚度、环径、安装耳、牙边截面、表面粗糙度和补光也均为当前工程或视觉选择，不能从模型反推原件数据。", "sources": ["ex25"], "locator": "25:10–20 未给出这些数值", "implementation": "applied" }
+  ]
+}
