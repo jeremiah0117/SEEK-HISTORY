@@ -1,0 +1,205 @@
+{
+  "base_commit": "b102ff60e3c102821287ff054d3d1f303d869926",
+  "files": [
+    {
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/baseline-report.md",
+      "sha256": "9e5eaacb8cd8d3400a59f7c81af104d6a36e16226f4f0a5a7bbbb00c6851a277"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/data-contract.json",
+      "sha256": "07f565195e90c0b704f1344ef0dbd773190822bd96610472af4ab05b64659a76"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/prototype-receipt.json",
+      "sha256": "8e184350b2e9c56b8b462d3fe04aafd8ca7f3d98a133bc54de62c1e2e08ecbfc"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/reference-audit.md",
+      "sha256": "89372eef24970e49230cca6c6cdb9a97abe0fb9bcf9d14f7b5ca2b77270d065f"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/README.md",
+      "sha256": "68e1f8cc5f380debf14e852ce7af5b2d641bf58aa24fa21e07a4b3a0750fefdc"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/game.js",
+      "sha256": "3f67fac7585800c6fd8795527e7334594e8242d4cb464c2bd0091693f77f7521"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/index.html",
+      "sha256": "d070cd91d38e5563848cb67f68a5dc2714b1c6cb18eff7f84f50e19e772e573c"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/style.css",
+      "sha256": "764d2bc8fa61e05e271a07367f64d25da0cace3030a4bf6e466d3602dd87fa61"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/characters/abidan.html",
+      "sha256": "8c4e7d63cc313437178345247adf92c6f0e5e44a1e9808f5cffe376fc54e3d0d"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/characters/balaam.html",
+      "sha256": "dba790c37a282df8687b3cdbb13f072f6edf7ca29c6847f1b8d94e9f8cbc1d82"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/characters/balak.html",
+      "sha256": "635634bf626cb3f862abc450eefca2306cd593797bb56c686d6b0752a25c62a3"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/characters/cozbi.html",
+      "sha256": "ace2a18e28e8b460156d81c50f57645acccd1ee1efa2d1f9aa92c41f65ed8751"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/characters/joha.html",
+      "sha256": "ac8712acb461bce8d660b9c112fdac094e9406f8a52e523147393863a5919c9d"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/characters/moses.html",
+      "sha256": "48c12dbbb0a2476d415916dc679a0ce24619dc1128cdf46d314b720b900f5e11"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/characters/orpah.html",
+      "sha256": "def10d89549d7d40d104be84df831f314764182333c631f1baf37a4bbe039fd7"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/characters/oshna.html",
+      "sha256": "6e64b5713430a454c910062c664d238a6fe01d8c6a39095969d674336b20deb6"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/characters/phinehas.html",
+      "sha256": "13cf9980b0d96e92d5b16c5506b17242796bf05041cd7ac4f8438b9a1e79f00b"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/characters/zimri.html",
+      "sha256": "5fceaa67d2ae8022c1289dbcc626e8542ecd52b2faf8698bd6a34ac6995f75d3"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/clues/index.html",
+      "sha256": "25deb5045d2b0a9295a8b8b43f4f2836a9a1b29c6b3d99b4c1f8d468ad560233"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/css/visual.css",
+      "sha256": "cb4e2bcae297dca0d170a2b817295f45a91a54ff39e14057bab8fbf234893584"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/host/index.html",
+      "sha256": "e26735afe4317f86bd46a5d951d82bd6fd2b268f895c6c7bc82be9eaf58aa534"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/index.html",
+      "sha256": "f66d347f3afca3c502ab9a8b941bf31afb8980433305182b7367dbcc6ed82845"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/js/reader.js",
+      "sha256": "aed323e2f6d628f73f05d502bdffc4ee062f28a50edfce72c58c06c06bdc333f"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/pilot-assets.json",
+      "sha256": "92c08f34b27a48c31a1a0f4851d86c8004dd19251c5bb607363a80b353d7bc5e"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/pilot-production.md",
+      "sha256": "6ba8a74ded724c83309b204ef7c4f4650652cb955018df0eaf0ce1432c2d8983"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/reader-expansion.md",
+      "sha256": "3392e583263de87796e5ea8f6c22cf2f7f1ead2a9af83220393fe776df706973"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/reader-verification.json",
+      "sha256": "6757e181634cd7ec99f6dbfa2af2fa9f96d34d3229265320daae9fa12540dadf"
+    },
+    {
+      "path": "projects/script-mystery/works/shittim/visual-v1/verify_reader.py",
+      "sha256": "65384820f2cdc57e93f09e48bd8d34ac4176025b84618aa452c62067d58a183a"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局·线索卡打印稿（修订版5）.docx",
+      "sha256": "7f07db2d3e5a28267a6bd19b20b5f07d45849b0269c1b4df427182e2d048e25d"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/槐树下的毒饵：什亭迷局（修订版8）.docx",
+      "sha256": "88d3408b87b95a3b69ed79f83adec15b23c64142bc76af4821d68685ee29c94c"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-01-巴兰.docx",
+      "sha256": "ebca33db009407bb8e9d96ee9e41d2e073df2223ae60d0a3ca4a8370ae5b833f"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-01-巴兰.html",
+      "sha256": "d4fb89442648ab71ce333173a07b22b60dbadab97139155bdaf1fbdabb74a7c1"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-02-巴勒.docx",
+      "sha256": "6ba94cdcb5ba7a0481a6f6930e6986cee23ce4c52f54bbe6e91c1bc40950df60"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-02-巴勒.html",
+      "sha256": "ac5d09e92cdd3eaaff1a9138087cc570f2f98cc10ded887562b91e2d5ef8905d"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-03-约哈.docx",
+      "sha256": "7ac7181ad546ae72d4f1d1420d8dad8dd6129e94dc023fb20a43e27966b70b40"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-03-约哈.html",
+      "sha256": "82b6e27c034530c07cd1e05fed9bea31d7d9bc10fb93078c8ca0212202349966"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-04-俄珥巴.docx",
+      "sha256": "932ccfff815e7d05fb39cdb5de5fc8961bd66bb6f3ab6571a30d6c1b1b02fa86"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-04-俄珥巴.html",
+      "sha256": "c23de9afa1494c438f5c52ea7656a242e007a87c3fc62a509e8635b6868d0201"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-05-亚比但.docx",
+      "sha256": "d72f163fd04c69a9232d29936db0806a955e72a9b381c40d56f01f92c209c11d"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-05-亚比但.html",
+      "sha256": "09ed8c47eb6458cc2a9a73588c53e1a6db0b2e4b9429746a6ac04560997bbb48"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-06-摩西.docx",
+      "sha256": "9fc1f79f874a8f7b279ec6af828962f0a8b7a4924ffc0309b1171649a70b1e96"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-06-摩西.html",
+      "sha256": "b459f89d44a55f0c3119d6dfd35cf47a0b179ac41d6f4f942f1a9c3593d271bc"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-07-心利.docx",
+      "sha256": "711f714d8a0edfccc22e22c4be9568b3cf91aac4c6270a57186b09a806507773"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-07-心利.html",
+      "sha256": "f20150f995cfe6ef3164b985107b51aded6c82f6c8a3f2d4d9fc60e932b45065"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-08-哥斯比.docx",
+      "sha256": "c491060c66633556720ae23d62249a2d59567168a42b6e29e7e64d79b3985401"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-08-哥斯比.html",
+      "sha256": "edb0ce935060a9334e3f05ad141f3753e35120143f14cd8bb4815621f62576ac"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-09-非尼哈.docx",
+      "sha256": "3e0e40e6642500cf7462e9a5049ee6356451f3d401207723e63281a1fc8f1dea"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-09-非尼哈.html",
+      "sha256": "b338fa7d61e5f238976c62a1b444c73e137ebcf4172ff8a0bfd6f13e67680306"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-10-押拿.docx",
+      "sha256": "c3360a49a4cb09596241a818a4576b4e8166fa329e0f9ca393ce0143ab2d4f40"
+    },
+    {
+      "path": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-10-押拿.html",
+      "sha256": "3620814eaf4a7c18fe8f156251716eeedbad800cfd2f8eb3554e32118e8b8962"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "base_commit": "b102ff60e3c102821287ff054d3d1f303d869926",
+  "recovered": [
+    {
+      "id": "SH-COVER-001-V02",
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764",
+      "source_commit": "871b88e2aff56b01566f645ff7eb0ac191c47912"
+    },
+    {
+      "id": "SH-COVER-001-V02-WEBP",
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp",
+      "sha256": "d4bb7662277d42829cfec2effe359e19fa77343599136cd61cd109a0ccefb998",
+      "source_commit": "871b88e2aff56b01566f645ff7eb0ac191c47912"
+    },
+    {
+      "id": "SH-CHAR-BALAAM-V02",
+      "path": "archive/shittim-v8/source-images/balaam-portrait-v02-source.png",
+      "sha256": "7a946639a2749bc0a2b0d912aa56df59a2a545483af259a3763ea4d0f18138d2",
+      "source_commit": "871b88e2aff56b01566f645ff7eb0ac191c47912"
+    },
+    {
+      "id": "SH-CHAR-BALAAM-V02-WEBP",
+      "path": "shared-assets/biblical-characters/balaam/shittim-era/portrait-v02.webp",
+      "sha256": "ed211fbbd9e6708e0ff384923339bb21b156df7b9285c11089656c5d54ade36a",
+      "source_commit": "871b88e2aff56b01566f645ff7eb0ac191c47912"
+    },
+    {
+      "id": "SH-DER-BALAAM-AVATAR-V01",
+      "path": "shared-assets/biblical-characters/balaam/shittim-era/avatar-v02.webp",
+      "sha256": "3431f4d2e36c265445843554c90021ca728096640ba30faf17187a958595883c",
+      "source_commit": "871b88e2aff56b01566f645ff7eb0ac191c47912"
+    },
+    {
+      "id": "SH-CHAR-BALAK-V02",
+      "path": "archive/shittim-v8/source-images/balak-portrait-v02-source.png",
+      "sha256": "9ea0b2a4d8a5abcee30f9b251a8563869c86da2aa637578eab95e6247d9cce5a",
+      "source_commit": "871b88e2aff56b01566f645ff7eb0ac191c47912"
+    },
+    {
+      "id": "SH-CHAR-BALAK-V02-WEBP",
+      "path": "shared-assets/biblical-characters/balak/shittim-era/portrait-v02.webp",
+      "sha256": "449209ffebb4d611e37c385d9f193eac953387e3849cde969a55aaa6d7ddcdbe",
+      "source_commit": "871b88e2aff56b01566f645ff7eb0ac191c47912"
+    },
+    {
+      "id": "SH-CHAR-BALAK-V02-AVATAR",
+      "path": "shared-assets/biblical-characters/balak/shittim-era/avatar-v02.webp",
+      "sha256": "3b2d11ea0faf0d4382a410b4cc4efcb80aaa9a3d311c6e5a9542f9927236557f",
+      "source_commit": "871b88e2aff56b01566f645ff7eb0ac191c47912"
+    }
+  ],
+  "generated": [
+    "SH-SCENE-001-V02"
+  ],
+  "approval": "pending; GATE-PILOT remains blocked"
+}
