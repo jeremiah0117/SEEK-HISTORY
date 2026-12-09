@@ -32,3 +32,8 @@
 保存回执到任务指定 receipt_path。pilot/batch-1 采用每批单一 JSON，保留既有条目按 task_id 更新；其他回执按固定路径。回执遵循 receipts/template.json；实际图片入库后同步权威 shared-assets/asset-catalog.json 的 file_path、sha256、creator_tool、review 等真实字段及 catalog 统计；不要改原始母本，不擅自立项候选。仅在已获团队批准的条件下升级资产状态。
 完成后在研发分支提交实际图片、回执、台账修改（可用独立子分支/PR，回执必须说明 head 分支和提交号，等待合并至目标研发分支）；检查真实文件路径、格式、尺寸、校验值与回执一致。严禁用空文件、外链、占位图或假审核充数。若 Git 不可写，交付保留相对目录的 ZIP 与回执，明确未提交。
 返回简短总结：批次、完成/阻塞 ID、回执路径、真实文件路径、提交号/PR、待审核项。用户回到原聊天只需回复“之前的任务已完成（批次：pilot）”，后续 Agent 从固定路径重读仓库并核验接入。
+
+
+## 2026-12-09最新接力
+
+研发分支 shittim-interactive-v02-v04；独立版本位于 interactive-pilot/v02-v04/。旧阅读器/V0.1未改。当前实际状态见 ../interactive-pilot/v02-v04/delivery-report.md 与本目录 receipts/pilot-v02-v04.json。未批准图片只允许内部审看。

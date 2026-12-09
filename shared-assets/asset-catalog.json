@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "brand": "SEEK-HISTORY",
   "module": "digital-art-asset-center",
-  "status": "production-planning",
+  "status": "pilot-candidates-in-review",
   "status_values": [
     "planned",
     "draft",
@@ -11,7 +11,7 @@
     "integrated",
     "retired"
   ],
-  "note": "唯一资产状态台账。planned_path 是目标路径而非存在的文件；file_path 仅在真实文件入库时填写。所有17项为计划，暂无正式图片。身份描述来自角色源，视觉设定为F；场景位置待对照完整母本。",
+  "note": "2026-12-09：4项Pilot任务已有真实V02候选。恢复8个既有文件，新增营地PNG与WebP两文件；全部待审。原17条planned记录保留，候选不得自动批准。",
   "assets": [
     {
       "id": "SH-CHAR-BALAAM-V01",
@@ -52,7 +52,12 @@
         "reviewer": null,
         "review_date": null,
         "result": "pending"
-      }
+      },
+      "review_candidate_ids": [
+        "SH-CHAR-BALAAM-V02",
+        "SH-CHAR-BALAAM-V02-WEBP"
+      ],
+      "candidate_note": "原计划路径未写入；实际V02候选见关联记录，未approved/integrated。"
     },
     {
       "id": "SH-CHAR-BALAK-V01",
@@ -93,7 +98,12 @@
         "reviewer": null,
         "review_date": null,
         "result": "pending"
-      }
+      },
+      "review_candidate_ids": [
+        "SH-CHAR-BALAK-V02",
+        "SH-CHAR-BALAK-V02-WEBP"
+      ],
+      "candidate_note": "原计划路径未写入；实际V02候选见关联记录，未approved/integrated。"
     },
     {
       "id": "SH-CHAR-JOHA-V01",
@@ -462,7 +472,12 @@
         "reviewer": null,
         "review_date": null,
         "result": "pending"
-      }
+      },
+      "review_candidate_ids": [
+        "SH-COVER-001-V02",
+        "SH-COVER-001-V02-WEBP"
+      ],
+      "candidate_note": "原计划路径未写入；实际V02候选见关联记录，未approved/integrated。"
     },
     {
       "id": "SH-SCENE-001-V01",
@@ -503,7 +518,12 @@
         "reviewer": null,
         "review_date": null,
         "result": "pending"
-      }
+      },
+      "review_candidate_ids": [
+        "SH-SCENE-001-V02",
+        "SH-SCENE-001-V02-WEBP"
+      ],
+      "candidate_note": "原计划路径未写入；实际V02候选见关联记录，未approved/integrated。"
     },
     {
       "id": "SH-SCENE-002-V01",

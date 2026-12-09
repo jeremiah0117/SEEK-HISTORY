@@ -53,5 +53,9 @@
   "generated": [
     "SH-SCENE-001-V02"
   ],
-  "approval": "pending; GATE-PILOT remains blocked"
+  "approval": "pending; GATE-PILOT remains blocked",
+  "derived_this_run": [
+    "SH-SCENE-001-V02-WEBP"
+  ],
+  "generated_prompt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/camp-wide-v02-prompt.txt"
 }

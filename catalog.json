@@ -15,11 +15,13 @@
     "collaboration": "docs/plans/ai-collaboration.md",
     "historical_standard": "docs/standards/historical-integrity.md",
     "interactive_narrative_research": {
-      "status": "planned",
+      "status": "partial-audit-and-playable-slice",
       "source": "docs/plans/interactive-narrative/README.md",
       "html": "docs/plans/interactive-narrative/index.html",
       "cases": "docs/plans/interactive-narrative/cases.json",
-      "queue": "docs/plans/interactive-narrative/task-queue.json"
+      "queue": "docs/plans/interactive-narrative/task-queue.json",
+      "latest_research": "docs/plans/interactive-narrative/research-2026-12-09.md",
+      "source_audit": "docs/plans/interactive-narrative/source-audit-2026-12-09.json"
     }
   },
   "projects": [
@@ -208,16 +210,36 @@
             "verification": "projects/script-mystery/works/shittim/visual-v1/reader-verification.json",
             "collaboration_entry": "projects/script-mystery/works/shittim/design/collaboration/index.html",
             "collaboration_queue": "projects/script-mystery/works/shittim/design/collaboration/task-queue.json",
-            "collaboration_protocol": "projects/script-mystery/works/shittim/design/collaboration/handoff.md"
+            "collaboration_protocol": "projects/script-mystery/works/shittim/design/collaboration/handoff.md",
+            "browser_regression": {
+              "date": "2026-12-09",
+              "result": "pass",
+              "reference": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/test-report.md",
+              "art_review": "pending"
+            }
           },
           "interactive_pilot": {
-            "status": "draft-greybox-pending-review",
+            "status": "playable-slice-tested-pending-art-review",
             "plan": "docs/plans/interactive-narrative/README.md",
             "queue": "docs/plans/interactive-narrative/task-queue.json",
             "independent_of": "v8-visual-v1",
             "requires_visual_gate": "GATE-PILOT",
-            "entry": "projects/script-mystery/works/shittim/interactive-pilot/index.html",
-            "receipt": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/prototype-receipt.json"
+            "entry": "projects/script-mystery/works/shittim/interactive-pilot/v02-v04/index.html",
+            "receipt": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/v02-v04.json",
+            "version": "0.4.0-slice",
+            "internal_review_entry": "projects/script-mystery/works/shittim/interactive-pilot/v02-v04/review.html",
+            "legacy_v01": {
+              "status": "draft-greybox-pending-review",
+              "plan": "docs/plans/interactive-narrative/README.md",
+              "queue": "docs/plans/interactive-narrative/task-queue.json",
+              "independent_of": "v8-visual-v1",
+              "requires_visual_gate": "GATE-PILOT",
+              "entry": "projects/script-mystery/works/shittim/interactive-pilot/index.html",
+              "receipt": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/prototype-receipt.json"
+            },
+            "scope": "two public roles; one camp; 13 events; host-issued C1/C3/C4; optional hypotheses",
+            "report": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/delivery-report.md",
+            "test_report": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/test-report.md"
           }
         }
       ]

@@ -1,0 +1,200 @@
+{
+  "checked_at": "2026-12-09",
+  "scope": "README, repository tree, license file, package manifest if present, selected source lines 1–100. Not a full security audit or installed runtime test.",
+  "entries": [
+    {
+      "case_id": "AI-01",
+      "repository": "edmozley/sleuth",
+      "commit": "84c7728870dbc4cfb9ee818dba21909d1662def7",
+      "url": "https://github.com/edmozley/sleuth/tree/84c7728870dbc4cfb9ee818dba21909d1662def7",
+      "license": "GPL-2.0",
+      "license_path": "LICENSE",
+      "license_blob_sha": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+      "manifest_version": null,
+      "dependencies": null,
+      "code_sample": {
+        "path": "includes/Database.php",
+        "lines": "1-100",
+        "sha": "b51956f22e68c18aa7e638355ead39d589cf6cbe"
+      },
+      "files_reviewed": [
+        "LICENSE",
+        "README.md"
+      ],
+      "runtime_test": "not executed",
+      "copied_code": false,
+      "copied_assets": false,
+      "decision": "design reference only; not installed in this slice"
+    },
+    {
+      "case_id": "AI-02",
+      "repository": "benjaminbreen/MKULTRA",
+      "commit": "01b500812cdc612644a34614f871f41cb2bbc151",
+      "url": "https://github.com/benjaminbreen/MKULTRA/tree/01b500812cdc612644a34614f871f41cb2bbc151",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "license_blob_sha": "732b8126b5f618be027557df9db925810ecf6e2d",
+      "manifest_version": "0.0.0",
+      "dependencies": {
+        "react-dom": "^19.2.1",
+        "react": "^19.2.1",
+        "@google/genai": "^1.30.0"
+      },
+      "code_sample": {
+        "path": "context/GameContext.tsx",
+        "lines": "1-100",
+        "sha": "95c618d345bb51692881eee5c6540c787b8834c5"
+      },
+      "files_reviewed": [
+        "LICENSE",
+        "README.md",
+        "package.json"
+      ],
+      "runtime_test": "not executed",
+      "copied_code": false,
+      "copied_assets": false,
+      "decision": "design reference only; not installed in this slice"
+    },
+    {
+      "case_id": "AI-03",
+      "repository": "socekin/flimo_world",
+      "commit": "ecbf733ad376fe04e2e29a74e7737578ffa6684b",
+      "url": "https://github.com/socekin/flimo_world/tree/ecbf733ad376fe04e2e29a74e7737578ffa6684b",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_path": "LICENSE",
+      "license_blob_sha": "fbaf8cb45de3c3f67743f3ad302cabfc98adc8da",
+      "manifest_version": "0.0.0",
+      "dependencies": {
+        "react": "^19.1.1",
+        "react-dom": "^19.1.1",
+        "react-router-dom": "^7.9.4"
+      },
+      "code_sample": {
+        "path": "src/agent/orchestrator/StoryOrchestrator.js",
+        "lines": "1-100",
+        "sha": "1a29aa4cd71780cdcde1a2f51938716550207413"
+      },
+      "files_reviewed": [
+        "LICENSE",
+        "README.md",
+        "package.json"
+      ],
+      "runtime_test": "not executed",
+      "copied_code": false,
+      "copied_assets": false,
+      "decision": "design reference only; not installed in this slice"
+    },
+    {
+      "case_id": "TECH-01",
+      "repository": "inkle/ink",
+      "commit": "4011b8c0a01828c61dd2331613c1038a3a5f294b",
+      "url": "https://github.com/inkle/ink/tree/4011b8c0a01828c61dd2331613c1038a3a5f294b",
+      "license": "MIT",
+      "license_path": "LICENSE.txt",
+      "license_blob_sha": "25f347be37007f41e1003e4a0862b8ab83615c30",
+      "manifest_version": null,
+      "dependencies": null,
+      "code_sample": {
+        "path": "ink-engine-runtime/StoryState.cs",
+        "lines": "1-100",
+        "sha": "b505255ca0842d8f863684cbd6c3d9ba2fd79485"
+      },
+      "files_reviewed": [
+        "LICENSE.txt",
+        "README.md"
+      ],
+      "runtime_test": "not executed",
+      "copied_code": false,
+      "copied_assets": false,
+      "decision": "design reference only; not installed in this slice"
+    },
+    {
+      "case_id": "TECH-02",
+      "repository": "y-lohse/inkjs",
+      "commit": "827f5f53168b079a4e4f8641f0b07d50be588d39",
+      "url": "https://github.com/y-lohse/inkjs/tree/827f5f53168b079a4e4f8641f0b07d50be588d39",
+      "license": "MIT",
+      "license_path": "LICENSE.md",
+      "license_blob_sha": "f6d4f3e6b62e8533de735a4a7ba2a04e8443b6e8",
+      "manifest_version": "2.4.0",
+      "dependencies": null,
+      "code_sample": {
+        "path": "src/engine/StoryState.ts",
+        "lines": "1-100",
+        "sha": "aa48784e7b114f6bd75287c8ea040afd4fd6b7af"
+      },
+      "files_reviewed": [
+        "LICENSE.md",
+        "README.md",
+        "package.json"
+      ],
+      "runtime_test": "not executed",
+      "copied_code": false,
+      "copied_assets": false,
+      "decision": "design reference only; not installed in this slice"
+    },
+    {
+      "case_id": "TECH-03",
+      "repository": "phaserjs/phaser",
+      "commit": "ee4e8d6ad8e5e25f42c9fcca11b227051b5a421a",
+      "url": "https://github.com/phaserjs/phaser/tree/ee4e8d6ad8e5e25f42c9fcca11b227051b5a421a",
+      "license": "MIT",
+      "license_path": "LICENSE.md",
+      "license_blob_sha": "33aa21b2adf01a08ca6acb55ddaf8fd2dc4b3368",
+      "manifest_version": "4.3.0",
+      "dependencies": {
+        "eventemitter3": "^5.0.4"
+      },
+      "code_sample": {
+        "path": "src/scene/SceneManager.js",
+        "lines": "1-100",
+        "sha": "3c35dfd1ee747f77ca339bf1d3ec7ea5c506744c"
+      },
+      "files_reviewed": [
+        "LICENSE.md",
+        "README.md",
+        "package.json"
+      ],
+      "runtime_test": "not executed",
+      "copied_code": false,
+      "copied_assets": false,
+      "decision": "design reference only; not installed in this slice"
+    },
+    {
+      "case_id": "TECH-04",
+      "repository": "pixijs/pixijs",
+      "commit": "5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5",
+      "url": "https://github.com/pixijs/pixijs/tree/5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "license_blob_sha": "13f706e9d211dabcd69c80951b0f834f9c70f6c6",
+      "manifest_version": "8.23.0",
+      "dependencies": {
+        "@types/earcut": "^3.0.0",
+        "@webgpu/types": "^0.1.69",
+        "@xmldom/xmldom": "^0.8.15",
+        "colord": "^2.11.0",
+        "earcut": "^3.0.2",
+        "eventemitter3": "^5.0.1",
+        "gifuct-js": "^2.1.2",
+        "ismobilejs": "^1.1.1",
+        "parse-svg-path": "^0.2.0",
+        "tiny-lru": "^11.4.7"
+      },
+      "code_sample": {
+        "path": "src/app/Application.ts",
+        "lines": "1-100",
+        "sha": "2541bd78c53b9c95b27bf9156ab5c0f337d15d49"
+      },
+      "files_reviewed": [
+        "LICENSE",
+        "README.md",
+        "package.json"
+      ],
+      "runtime_test": "not executed",
+      "copied_code": false,
+      "copied_assets": false,
+      "decision": "design reference only; not installed in this slice"
+    }
+  ]
+}
