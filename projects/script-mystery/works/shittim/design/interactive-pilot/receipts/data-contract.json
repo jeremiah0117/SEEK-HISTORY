@@ -1,0 +1,138 @@
+{
+  "status": "partial",
+  "baseline": "8431e2add29aaa285241c7a7383f58d7f12bbf9c",
+  "source": {
+    "clueReader": "5958c1d0a21850b48dec351bbd814f8a2425a7c8",
+    "hostReader": "dfa1de4701c79f4a7830d525701709d5b73a88a2",
+    "originalClues": "582012dd834a96b964ed083a4ee98820563587a5",
+    "originalV8": "19d5e4f5f35e88bcfa8b80b67f0bae9b159d581e"
+  },
+  "roles": [
+    {
+      "id": "balaam",
+      "name": "巴兰",
+      "source": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-01-巴兰.html · 我的开场陈述",
+      "sha": "26f11db2e4d1d42bda9793935fde497e8d5cfcb6"
+    },
+    {
+      "id": "balak",
+      "name": "巴勒",
+      "source": "槐树下的 毒饵：什亭迷局/角色剧本-修订版8/角色剧本-02-巴勒.html · 我的开场陈述",
+      "sha": "6d232dab5e14afdd8304eee37073fb33a3663bec"
+    }
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "text": "以色列人出埃及，过红海",
+      "source": "V5 data-word-p=47",
+      "publicId": "mara"
+    },
+    {
+      "id": "E02",
+      "text": "玛拉的苦水变甜",
+      "source": "V5 data-word-p=48",
+      "publicId": "sea"
+    },
+    {
+      "id": "E03",
+      "text": "吗哪和鹌鹑",
+      "source": "V5 data-word-p=49",
+      "publicId": "camp"
+    },
+    {
+      "id": "E04",
+      "text": "磐石出水",
+      "source": "V5 data-word-p=50",
+      "publicId": "stone"
+    },
+    {
+      "id": "E05",
+      "text": "摩西上西奈山，领受法版",
+      "source": "V5 data-word-p=51",
+      "publicId": "bread"
+    },
+    {
+      "id": "E06",
+      "text": "山下百姓铸金牛犊",
+      "source": "V5 data-word-p=52",
+      "publicId": "tablets"
+    },
+    {
+      "id": "E07",
+      "text": "十二探子窥探迦南，百姓发怨言",
+      "source": "V5 data-word-p=53",
+      "publicId": "calf"
+    },
+    {
+      "id": "E08",
+      "text": "神宣判：二十岁以上的一代不得进迦南",
+      "source": "V5 data-word-p=54",
+      "publicId": "scouts"
+    },
+    {
+      "id": "E09",
+      "text": "旷野漂流三十八年",
+      "source": "V5 data-word-p=55",
+      "publicId": "decree"
+    },
+    {
+      "id": "E10",
+      "text": "击杀亚摩利王西宏、巴珊王噩",
+      "source": "V5 data-word-p=56",
+      "publicId": "years"
+    },
+    {
+      "id": "E11",
+      "text": "在什亭安营",
+      "source": "V5 data-word-p=57",
+      "publicId": "kings"
+    },
+    {
+      "id": "E12",
+      "text": "巴勒请巴兰咒诅以色列，咒诅都成了祝福",
+      "source": "V5 data-word-p=58",
+      "publicId": "blessing"
+    },
+    {
+      "id": "E13",
+      "text": "什亭的恶事与瘟疫",
+      "source": "V5 data-word-p=59",
+      "publicId": "plague"
+    }
+  ],
+  "clues": [
+    {
+      "id": "C1",
+      "source": "V5 clue-1",
+      "paragraphs": [
+        3,
+        4
+      ],
+      "phase": "act2-batch1",
+      "visibility": "after-host-confirmation"
+    },
+    {
+      "id": "C3",
+      "source": "V5 clue-3",
+      "paragraphs": [
+        12
+      ],
+      "phase": "act2-batch1",
+      "visibility": "after-host-confirmation"
+    },
+    {
+      "id": "C4",
+      "source": "V5 clue-4",
+      "paragraphs": [
+        15,
+        16,
+        17
+      ],
+      "phase": "act2-batch1",
+      "visibility": "after-host-confirmation"
+    }
+  ],
+  "hostSource": "V8 reader data-word-p 535,536,556,589,593; V5 data-word-p 1,45,47–59; only 1/3/4",
+  "limitations": "内部主持联调，客户端状态不可作为权限安全；源码审计未完成，禁止正式发行；未复制主持答案及其他线索。"
+}

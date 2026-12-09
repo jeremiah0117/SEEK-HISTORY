@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "work_id": "shittim",
-  "status": "planned",
+  "status": "partial-greybox-delivered",
   "baseline": "V8 / clues V5",
   "target_branch": "shittim-v8-visual-pilot",
   "existing_visual_queue": "projects/script-mystery/works/shittim/design/collaboration/task-queue.json",
@@ -22,7 +22,7 @@
         "确认现有阅读器与资产真实状态，不使用过期 README 统计"
       ],
       "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/baseline-report.md",
-      "status": "planned"
+      "status": "partial"
     },
     {
       "id": "NAR-02",
@@ -36,7 +36,7 @@
         "建立第三方组件台账和决策记录；只采用适配且获准的部分"
       ],
       "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/reference-audit.md",
-      "status": "planned"
+      "status": "partial"
     },
     {
       "id": "NAR-03",
@@ -51,7 +51,7 @@
         "构建验证：重复 ID、不可达、死锁、泄漏、无效跳转、保存迁移"
       ],
       "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/data-contract.json",
-      "status": "planned"
+      "status": "partial"
     },
     {
       "id": "NAR-04",
@@ -65,7 +65,7 @@
         "响应式热点、键盘操作、存档恢复、重置；灰盒明确标注，无虚构证据"
       ],
       "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/prototype-receipt.json",
-      "status": "planned"
+      "status": "draft-delivered-pending-dependency-review"
     },
     {
       "id": "NAR-05",
@@ -79,7 +79,7 @@
         "可选轻量视差、光影、音效，尊重 reduced-motion；缺失图用可识别的灰盒"
       ],
       "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/visual-receipt.json",
-      "status": "planned"
+      "status": "blocked-awaiting-approved-assets"
     },
     {
       "id": "NAR-06",

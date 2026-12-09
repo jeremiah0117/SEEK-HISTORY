@@ -211,11 +211,13 @@
             "collaboration_protocol": "projects/script-mystery/works/shittim/design/collaboration/handoff.md"
           },
           "interactive_pilot": {
-            "status": "planned",
+            "status": "draft-greybox-pending-review",
             "plan": "docs/plans/interactive-narrative/README.md",
             "queue": "docs/plans/interactive-narrative/task-queue.json",
             "independent_of": "v8-visual-v1",
-            "requires_visual_gate": "GATE-PILOT"
+            "requires_visual_gate": "GATE-PILOT",
+            "entry": "projects/script-mystery/works/shittim/interactive-pilot/index.html",
+            "receipt": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/prototype-receipt.json"
           }
         }
       ]

@@ -1,0 +1,102 @@
+{
+  "status": "delivered-draft",
+  "baseline": "8431e2add29aaa285241c7a7383f58d7f12bbf9c",
+  "entry": "projects/script-mystery/works/shittim/interactive-pilot/index.html",
+  "scope": "独立灰盒试验，未完成上游完整关卡；不改母本",
+  "tests": [
+    {
+      "name": "no role cannot collect",
+      "passed": true
+    },
+    {
+      "name": "select role",
+      "passed": true
+    },
+    {
+      "name": "cannot switch role mid-session",
+      "passed": true
+    },
+    {
+      "name": "13 unique events",
+      "passed": true
+    },
+    {
+      "name": "clues hidden before host",
+      "passed": true
+    },
+    {
+      "name": "unconfirmed cannot advance",
+      "passed": true
+    },
+    {
+      "name": "before unlock collect blocked",
+      "passed": true
+    },
+    {
+      "name": "move",
+      "passed": true
+    },
+    {
+      "name": "invalid shuffle rejected",
+      "passed": true
+    },
+    {
+      "name": "host confirms",
+      "passed": true
+    },
+    {
+      "name": "exact first batch",
+      "passed": true
+    },
+    {
+      "name": "clue2 blocked",
+      "passed": true
+    },
+    {
+      "name": "host card10 blocked",
+      "passed": true
+    },
+    {
+      "name": "finish before collecting blocked",
+      "passed": true
+    },
+    {
+      "name": "duplicate idempotent",
+      "passed": true
+    },
+    {
+      "name": "completion",
+      "passed": true
+    },
+    {
+      "name": "save restored",
+      "passed": true
+    },
+    {
+      "name": "invalid save rejected",
+      "passed": true
+    },
+    {
+      "name": "invalid finished state rejected",
+      "passed": true
+    },
+    {
+      "name": "reset",
+      "passed": true
+    },
+    {
+      "name": "second role",
+      "passed": true
+    }
+  ],
+  "executed": "实际运行 createEngine 对象上的断言；未在浏览器运行 DOM/CSS/localStorage",
+  "pending": [
+    "真实桌面及移动端浏览器",
+    "键盘焦点与无障碍",
+    "图片审批",
+    "NAR-02 完整许可/源码审计",
+    "真正的玩家包权限隔离",
+    "V8/V5 全量原文复验"
+  ],
+  "assets": "原创抽象SVG UI示意，非正式历史图；未修改资产台账"
+}
