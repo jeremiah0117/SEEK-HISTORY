@@ -29,3 +29,7 @@
 
 ## V8 视觉协作工作台（研发分支）
 - [长期协作入口](../../projects/script-mystery/works/shittim/design/collaboration/index.html)：按批次筛选、复制提示词、导入台账与回执、导出空白回执；[机器任务队列](../../projects/script-mystery/works/shittim/design/collaboration/task-queue.json) · [回填协议](../../projects/script-mystery/works/shittim/design/collaboration/handoff.md)。
+
+## 交互叙事研发研究（2026-12-09）
+- [研发路线与执行指令](interactive-narrative/README.md) · [完整离线阅读副本](interactive-narrative/index.html) · [案例库 JSON](interactive-narrative/cases.json) · [独立执行队列](interactive-narrative/task-queue.json)。
+- 用户认可方向；优先复用成熟组件与设计原则。V8/V5 冻结，现有视觉任务和审核不变；交互样板单独研发，尚未实施。

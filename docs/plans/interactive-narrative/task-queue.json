@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "work_id": "shittim",
+  "status": "planned",
+  "baseline": "V8 / clues V5",
+  "target_branch": "shittim-v8-visual-pilot",
+  "existing_visual_queue": "projects/script-mystery/works/shittim/design/collaboration/task-queue.json",
+  "visual_gate": "GATE-PILOT",
+  "rules": [
+    "不修改原始 V8/V5、不启动 V9",
+    "现有视觉任务队列优先；本队列独立",
+    "无审核不得接入正式图像",
+    "所有状态与回执以真实证据为准"
+  ],
+  "tasks": [
+    {
+      "id": "NAR-01",
+      "title": "基线与目录检查",
+      "depends": [],
+      "acceptance": [
+        "读取 AGENTS、catalog、V8/V5、visual-v1、现有协作队列与历史规范；记录 HEAD 和原件 blob SHA",
+        "确认现有阅读器与资产真实状态，不使用过期 README 统计"
+      ],
+      "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/baseline-report.md",
+      "status": "planned"
+    },
+    {
+      "id": "NAR-02",
+      "title": "案例拆解与许可审计",
+      "depends": [
+        "NAR-01"
+      ],
+      "acceptance": [
+        "实际试玩优先七例，逐项记录操作、场景截图出处（只保存有权的图）、失败与证据",
+        "审计 Sleuth/MKULTRA/Ink/inkjs 的固定 commit、LICENSE、依赖、入口、数据模型、测试；不盲目复制代码",
+        "建立第三方组件台账和决策记录；只采用适配且获准的部分"
+      ],
+      "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/reference-audit.md",
+      "status": "planned"
+    },
+    {
+      "id": "NAR-03",
+      "title": "叙事数据契约与安全边界",
+      "depends": [
+        "NAR-01",
+        "NAR-02"
+      ],
+      "acceptance": [
+        "将 V8/V5 可见内容映射到稳定 ID、来源段落、权限、条件、阶段；不增加线索或改原文",
+        "先使用确定性 JSON 状态机，评估 inkjs 只处理已授权的分支；秘密和真相与玩家包分离",
+        "构建验证：重复 ID、不可达、死锁、泄漏、无效跳转、保存迁移"
+      ],
+      "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/data-contract.json",
+      "status": "planned"
+    },
+    {
+      "id": "NAR-04",
+      "title": "独立交互样板（灰盒）",
+      "depends": [
+        "NAR-03"
+      ],
+      "acceptance": [
+        "独立目录 interactive-pilot/，不改 visual-v1 正文；先纯 DOM/SVG、本地 JS，无 CDN",
+        "一段已核对的场景、两个角色入口、已有线索、笔记、允许的下一步；数量以母本为准",
+        "响应式热点、键盘操作、存档恢复、重置；灰盒明确标注，无虚构证据"
+      ],
+      "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/prototype-receipt.json",
+      "status": "planned"
+    },
+    {
+      "id": "NAR-05",
+      "title": "审核后视觉接入",
+      "depends": [
+        "NAR-04"
+      ],
+      "acceptance": [
+        "必须通过现有 GATE-PILOT；读取 shared-assets/asset-catalog.json，引用 approved 实际路径",
+        "复用原海报与肖像，不重新随机生成；热点位置不能暗示未存在证据",
+        "可选轻量视差、光影、音效，尊重 reduced-motion；缺失图用可识别的灰盒"
+      ],
+      "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/visual-receipt.json",
+      "status": "planned"
+    },
+    {
+      "id": "NAR-06",
+      "title": "完整可玩纵切片验收",
+      "depends": [
+        "NAR-05"
+      ],
+      "acceptance": [
+        "真机浏览器测试桌面/移动、离线、键盘、打印阅读器回归、无控制台错误",
+        "验证可达性、证据权限、重复收集幂等、存档、无剧透数据进入玩家包；记录测试证据与问题",
+        "团队审核后再扩展其余章节；未审核不标 integrated"
+      ],
+      "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/qa-receipt.json",
+      "status": "planned"
+    },
+    {
+      "id": "NAR-07",
+      "title": "AI角色与主持人可选实验",
+      "depends": [
+        "NAR-06"
+      ],
+      "acceptance": [
+        "另立在线实验，默认关闭；角色知识白名单、结构化输出、提示注入测试、拒绝越权",
+        "LLM 只表达已批准事实，不能新增证据、改变真相或评分；失败回退确定性回答",
+        "服务端保存密钥，按角色与阶段授权，不把主持答案发送浏览器；成本与延迟记录"
+      ],
+      "receipt_path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/ai-runtime-evaluation.md",
+      "status": "planned"
+    }
+  ]
+}
