@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "recorded_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "status": "succeeded",
+  "title": "寻见 · 什亭迷局试玩",
+  "url": "https://seek-history-shittim-pilot.dyedrosemary5.chatgpt.site",
+  "audience": "owner-only",
+  "access_verified_on": "2026-12-10",
+  "access_evidence": {
+    "mode": "custom",
+    "owner_count": 1,
+    "other_users": 0,
+    "groups": 0,
+    "external_visitors": 0
+  },
+  "site": {
+    "project_id": "appgprj_6b19017ceba08191b29b2075aba4abde",
+    "version_id": "appgprj_6b19017ceba08191b29b2075aba4abde~appgver_afcac6b6412081918d98323d47cff5ed",
+    "deployment_id": "appgdep_6b19024401f48191894b5027f20b9020",
+    "source_commit": "72e47b3fa6bdc75715644188d9f7fa320abffa1b",
+    "published_at": "2026-12-09T15:24:58+08:00"
+  },
+  "canonical_source": {
+    "repository": "https://github.com/jeremiah0117/SEEK-HISTORY",
+    "branch": "shittim-interactive-v02-v04",
+    "commit": "242a2915bd0ec2b3ddf9ce3c09eca6ae2a9ac518",
+    "build": "npm run build:review",
+    "output": "dist-review"
+  },
+  "artifact": {
+    "files": 13,
+    "bytes": 1391899,
+    "exact_copy_of_review_build": true,
+    "review_images": 4,
+    "host_release_file_included": false,
+    "frozen_originals_included": false,
+    "private_role_cards_included": false,
+    "unissued_clue_text_included": false,
+    "host_answers_included": false
+  },
+  "validation": {
+    "native_publication": "save_version_and_deploy_private returned succeeded and the live URL; get_site reconfirmed the live URL and owner-only access",
+    "managed_preview": "2026-12-09 cloud browser actually opened the managed Sites preview; start -> choose Balaam -> original public opening -> camp scene -> locked host-release dialog -> return to camp",
+    "image": "Camp image decoded at 1672x941; poster and role selection rendered in the preview. Exact artifact copy preserves the four prior tested candidate images.",
+    "host_gate": "Before import: 0/3 clues, waiting-for-host state, disabled file chooser until host confirmation; no skip button",
+    "browser_logs": "Preview flow worked; the log query showed browser-extension metadata messaging errors. These were not attributed to application code.",
+    "deployed_origin_full_gameplay": "Not re-run at the deployed private origin; native publication verified. Prior local full-flow tests remain in browser-test-results.json."
+  },
+  "art_status": "review; private test publication is not formal historical/theological, rights or art approval",
+  "limits": [
+    "One camp, two roles, first-batch C1/C3/C4; not the complete V8 game",
+    "Stage file remains separately delivered by the host under the frozen rules",
+    "Private audience must be retained until an explicitly authorized and reviewed public release"
+  ],
+  "rebuild": "Open the canonical source commit, run npm run build:review, verify the 13-file allowlist and image hashes, update the existing Site source repository while preserving .openai/hosting.json and owner-only access, then use the supported save-and-deploy flow.",
+  "changed_files": [
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/private-site-deployment.json",
+    "catalog.json",
+    "README.md",
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/delivery-report.md"
+  ]
+}

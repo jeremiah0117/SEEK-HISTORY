@@ -1,0 +1,13 @@
+{
+  "result": "pass",
+  "base_commit": "b102ff60e3c102821287ff054d3d1f303d869926",
+  "frozen_originals": 22,
+  "unchanged_snapshot_files": 50,
+  "exact_public_openings": 2,
+  "exact_event_strips": 13,
+  "exact_clue_paragraphs": 6,
+  "checked_image_files": 10,
+  "distribution_allowlist": "pass",
+  "unissued_text_absent": "pass",
+  "original_reader_unchanged": true
+}

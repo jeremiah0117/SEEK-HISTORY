@@ -1,0 +1,406 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "b102ff60e3c102821287ff054d3d1f303d869926",
+  "branch": "shittim-interactive-v02-v04",
+  "files_count": 66,
+  "added": 53,
+  "modified": 13,
+  "deleted": 0,
+  "files": [
+    {
+      "status": "A",
+      "path": ".gitignore",
+      "bytes": 56,
+      "sha256": "056da92a6c99ece2ded68ed1c102932b06ec0d503a9e317213c09f4ad5531810"
+    },
+    {
+      "status": "M",
+      "path": "README.md",
+      "bytes": 3785,
+      "sha256": "794e00dc3162c89fbe1c6dcb845e85c46c92f92992d11dc861e69c01c399cb19"
+    },
+    {
+      "status": "A",
+      "path": "archive/shittim-v8/source-images/balaam-portrait-v02-source.png",
+      "bytes": 2908870,
+      "sha256": "7a946639a2749bc0a2b0d912aa56df59a2a545483af259a3763ea4d0f18138d2"
+    },
+    {
+      "status": "A",
+      "path": "archive/shittim-v8/source-images/balak-portrait-v02-source.png",
+      "bytes": 2794998,
+      "sha256": "9ea0b2a4d8a5abcee30f9b251a8563869c86da2aa637578eab95e6247d9cce5a"
+    },
+    {
+      "status": "M",
+      "path": "catalog.json",
+      "bytes": 12457,
+      "sha256": "31617b3e35ffc72316b732800b4c6a568a23be8317442d92a882c2a13b81badc"
+    },
+    {
+      "status": "M",
+      "path": "docs/plans/README.md",
+      "bytes": 4481,
+      "sha256": "6932285fb43664fa6f1af86ca8a55f4d60e9f88f74ddafc82aef0d2908cfc811"
+    },
+    {
+      "status": "M",
+      "path": "docs/plans/interactive-narrative/README.md",
+      "bytes": 8837,
+      "sha256": "eb8c9513ddf946c8ed88f0cfdbca7c1a7a9723c32575182fd3b5df9a72bf352e"
+    },
+    {
+      "status": "M",
+      "path": "docs/plans/interactive-narrative/cases.json",
+      "bytes": 21299,
+      "sha256": "ffeff0b3ebad2e6097a83d8ee947a63d515f4592fed7e937019b2f2cfa87f978"
+    },
+    {
+      "status": "M",
+      "path": "docs/plans/interactive-narrative/index.html",
+      "bytes": 17860,
+      "sha256": "6fb5aed15249fd26d37b887a6181214360f71b5dcd96a7aeae45163ac4cc60c2"
+    },
+    {
+      "status": "A",
+      "path": "docs/plans/interactive-narrative/research-2026-12-09.md",
+      "bytes": 8534,
+      "sha256": "cbf8b84f14b99040677344cb91b9d16c0c169f53d5a03e72de32a7fdbffe1ae3"
+    },
+    {
+      "status": "A",
+      "path": "docs/plans/interactive-narrative/source-audit-2026-12-09.json",
+      "bytes": 6756,
+      "sha256": "361aedfe544460b5050c351346e998592636407fd337bcb1ae179b9020f55388"
+    },
+    {
+      "status": "M",
+      "path": "docs/plans/interactive-narrative/task-queue.json",
+      "bytes": 5913,
+      "sha256": "1d888f613d75aeb9336d0b5ebe254710d129a7551d2caff5c85f4ef7ce69919c"
+    },
+    {
+      "status": "M",
+      "path": "index.html",
+      "bytes": 4824,
+      "sha256": "c650996749e41d47f5e230474a2d137bb7a789d116bab2e7d250c5710e9edd2b"
+    },
+    {
+      "status": "A",
+      "path": "package.json",
+      "bytes": 708,
+      "sha256": "a1a33fc1c87412ff382957d4c2453d4fada7d639d24b2aee0b303556337a3916"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "bytes": 3021136,
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp",
+      "bytes": 517078,
+      "sha256": "d4bb7662277d42829cfec2effe359e19fa77343599136cd61cd109a0ccefb998"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-wide-v02.png",
+      "bytes": 3420851,
+      "sha256": "b524c506e97924a7acdee23e243bf3468bc1ef58b91508fdf5331d57d5b9c82d"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-wide-v02.webp",
+      "bytes": 471086,
+      "sha256": "73c6c2b573973f2ee29d8ba8fc2d7fb5ec6aa17b0867ae4a87383ff2fddbfaa6"
+    },
+    {
+      "status": "M",
+      "path": "projects/script-mystery/works/shittim/design/collaboration/handoff.md",
+      "bytes": 6077,
+      "sha256": "851da257adae790f69dd9888810ab76704e110d6f6eb09ce7ba95bf72893c749"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-v02-v04.json",
+      "bytes": 15268,
+      "sha256": "f777949bb9ef67ac34c6ae9ef511f960efea23de41cf694c98a3f6087ab5267d"
+    },
+    {
+      "status": "M",
+      "path": "projects/script-mystery/works/shittim/design/collaboration/task-queue.json",
+      "bytes": 22395,
+      "sha256": "71b538aa5ce40e2c99983ce5676067f32c48be6c42c209e56f262e72681da329"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/receipts/v02-v04.json",
+      "bytes": 4715,
+      "sha256": "684cf97564c094b28b4d2ce8d68b8079e874e3f5458339666a5da8c907c85d9b"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/CHANGELOG.md",
+      "bytes": 1260,
+      "sha256": "b62e7583e54a207e6814797529ce02fdea9951ba885be748b60f37f100d7301e"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/architecture.md",
+      "bytes": 4069,
+      "sha256": "e3c64126e80796dd8b788b6735d291b73e078a30ab265079df3b733e28b6e456"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/asset-recovery.json",
+      "bytes": 2679,
+      "sha256": "0e39c935bfd4b47c4ccfa1efc0e0fd31895a039288296b455fd84d8d5dc1f2f3"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/baseline-hashes.json",
+      "bytes": 9682,
+      "sha256": "3ecf9af617a5c4972d3f49510cfc8f85e19725ee1a22090d7accb88fae3e3a0e"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/browser-test-results.json",
+      "bytes": 9898,
+      "sha256": "2e68ef7d54c67a5a14be248b6da57e5af9aa4c10bca702cddbb6a2f7a34fccdc"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/camp-wide-v02-prompt.txt",
+      "bytes": 2435,
+      "sha256": "cdfbdb60e4868e6af6b6162829c0ffdae958fe21c46eaac7190c4daae1e7699f"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/changed-files.json",
+      "note": "Inventory itself; self size/hash omitted to avoid recursion"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/delivery-report.md",
+      "bytes": 10860,
+      "sha256": "c73934eca8f887c243ab598d208651d146099cc0ca0f422c307342dbb46e9992"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/deployment.json",
+      "bytes": 1701,
+      "sha256": "1abfeb5524653662a59a72d6fdba90deed1db96f9ba42b6eec7e8a1376298cd8"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/host-release-act2-batch1.json",
+      "bytes": 2449,
+      "sha256": "df5d321bd9c724688d6a075842380b82216cc254b2c1b03824488d3445b1c111"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/index.html",
+      "bytes": 8038,
+      "sha256": "9b0ce7860e3cb428fd15ef8a13653ed6b508573dd56b7cc0ac5f43d26927e444"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/screenshots/review-1440-deduction.png",
+      "bytes": 470638,
+      "sha256": "c8c28b667b1820dba4a4ffb2cb772ccefafd888209987716b25831320b47ff0c"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/screenshots/review-1440-evidence.png",
+      "bytes": 390794,
+      "sha256": "ea2a036f723aa417564e0d16102113f7d3b9bb42ce900096afa29c468ad95cf8"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/screenshots/review-1440-roles.png",
+      "bytes": 547811,
+      "sha256": "e2266adc4cb00858e760aeabb80f405db36005d4304f605d4916d95049bf7777"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/screenshots/review-1440-scene.png",
+      "bytes": 2002298,
+      "sha256": "a967f7ee42ff30a3475d8ff547873d23e78eb4d520665ac0c622c61f47785249"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/screenshots/review-1440-title.png",
+      "bytes": 1134767,
+      "sha256": "0a27add5b75e00a0f4d15c2a60a41cb1d76f01e173ad57895e8dc12e4b9424c7"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/screenshots/review-390-scene.png",
+      "bytes": 244099,
+      "sha256": "c481487cdd0e98f1b5e7b7a4574d9fa7387a916c2fe3e7abe05a2775c7ed5b0b"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/screenshots/review-390-title.png",
+      "bytes": 447206,
+      "sha256": "22d5b61694fa7636774ba4106c278a34380a602d3b4c18092231b9aba90a5f3b"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/screenshots/review-768-scene.png",
+      "bytes": 719256,
+      "sha256": "0ee7f5986a750090645ba78ff34b5daada674ba3eb8b164f4147de0b15202e47"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/screenshots/review-768-title.png",
+      "bytes": 699134,
+      "sha256": "5bc914f22319c109a10c6ec010dfc6e9f9ea4f675bad086d28799119d3f53733"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/source-test-results.json",
+      "bytes": 368,
+      "sha256": "f47e72b41309ded76cbd1d3ce935d1f4630b0086b1406dc995221a2c5ea87730"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/test-report.md",
+      "bytes": 4070,
+      "sha256": "e100b88359c9af9d575118cf7162cc63c6781f0ad6176a5c0be63ee796542931"
+    },
+    {
+      "status": "M",
+      "path": "projects/script-mystery/works/shittim/design/visual-production-plan.md",
+      "bytes": 4171,
+      "sha256": "a33b9b8ae17345718a72ef20c6472fc0f3b26104d59b1ec90df95e3dfa359c79"
+    },
+    {
+      "status": "M",
+      "path": "projects/script-mystery/works/shittim/index.html",
+      "bytes": 12391,
+      "sha256": "b28c828c7f15e64d7b938f3a10f8b95b887b617f1b2f7dacfb556406a922d07f"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/v02-v04/README.md",
+      "bytes": 2516,
+      "sha256": "4028672152ec305490a299dfe048802df48e6355290a819f1aa1d25764691687"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/v02-v04/index.html",
+      "bytes": 1562,
+      "sha256": "3d3acd0ee18492161e795455cd562edafd4c4aed77cf0e52b3c9e2d5fb044a4d"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/v02-v04/js/access.js",
+      "bytes": 1899,
+      "sha256": "b71da8ad2c1f16dc59934bf1b2d27388d17247b2a11b2788589fd4ef4b3d38fb"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/v02-v04/js/app.js",
+      "bytes": 27168,
+      "sha256": "b9c1285c370a4206d054def282912cd196be3ad52fa50d4f17431ab340d5646a"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/v02-v04/js/data.js",
+      "bytes": 3077,
+      "sha256": "32229533e21563947934212dccc82adc768b8019d3c276908dc5f546e73d57da"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/v02-v04/js/engine.js",
+      "bytes": 4791,
+      "sha256": "05a28ac5dfdd43776bfc779db708f5a14f4c6cea7780d726fe5cf2ba746f710a"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/v02-v04/js/review-assets.js",
+      "bytes": 436,
+      "sha256": "25d2d4eff9eac379bacefb516e86b59269d4813c21cf36e1a454be1050817bf5"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/v02-v04/review.html",
+      "bytes": 1617,
+      "sha256": "e1d722c5713607d3a44ef11c84a0e1b0dbf00d312232e51d69c212169462c097"
+    },
+    {
+      "status": "A",
+      "path": "projects/script-mystery/works/shittim/interactive-pilot/v02-v04/styles.css",
+      "bytes": 15332,
+      "sha256": "78025b11fb5e0f588720531f424a4b16c3d8f18717005353129dc8dba17c1f59"
+    },
+    {
+      "status": "A",
+      "path": "scripts/build-slice.cjs",
+      "bytes": 3026,
+      "sha256": "f662296c42fa765db3b9416533da626651131f609febfff73b2b950ccad05bcd"
+    },
+    {
+      "status": "A",
+      "path": "scripts/serve-slice.cjs",
+      "bytes": 1274,
+      "sha256": "49fa3fb46e78751622f6aa93c48a7ce548c37c46c9e18f9876fac1a3137da460"
+    },
+    {
+      "status": "M",
+      "path": "shared-assets/asset-catalog.json",
+      "bytes": 61076,
+      "sha256": "8791999de2d507f080e84baf482b92c288782652454c1f47ae2fe2dce781a340"
+    },
+    {
+      "status": "A",
+      "path": "shared-assets/biblical-characters/balaam/shittim-era/avatar-v02.webp",
+      "bytes": 74690,
+      "sha256": "3431f4d2e36c265445843554c90021ca728096640ba30faf17187a958595883c"
+    },
+    {
+      "status": "A",
+      "path": "shared-assets/biblical-characters/balaam/shittim-era/portrait-v02.webp",
+      "bytes": 171916,
+      "sha256": "ed211fbbd9e6708e0ff384923339bb21b156df7b9285c11089656c5d54ade36a"
+    },
+    {
+      "status": "A",
+      "path": "shared-assets/biblical-characters/balak/shittim-era/avatar-v02.webp",
+      "bytes": 54952,
+      "sha256": "3b2d11ea0faf0d4382a410b4cc4efcb80aaa9a3d311c6e5a9542f9927236557f"
+    },
+    {
+      "status": "A",
+      "path": "shared-assets/biblical-characters/balak/shittim-era/portrait-v02.webp",
+      "bytes": 176024,
+      "sha256": "449209ffebb4d611e37c385d9f193eac953387e3849cde969a55aaa6d7ddcdbe"
+    },
+    {
+      "status": "A",
+      "path": "tests/browser-slice.py",
+      "bytes": 13646,
+      "sha256": "02ad3747d23bf9e3a669961b8b18af173818a2f0e6c876edbeb9484f3fafb6ba"
+    },
+    {
+      "status": "A",
+      "path": "tests/slice.test.cjs",
+      "bytes": 5078,
+      "sha256": "e11aed0b42b130be0efa86ee7331f166c8200f3b120717958a167989d21b15c6"
+    },
+    {
+      "status": "A",
+      "path": "tests/verify-slice-source.py",
+      "bytes": 3907,
+      "sha256": "8a1989d27f5b7b87367a52be13c8b99425492736b1b2903bd3ac2b2e0143ba17"
+    },
+    {
+      "status": "A",
+      "path": "vercel.json",
+      "bytes": 315,
+      "sha256": "2407ff0db9fc5ef9da2fc5a83554981e65a451f69b811e048227f85cc047deca"
+    }
+  ]
+}

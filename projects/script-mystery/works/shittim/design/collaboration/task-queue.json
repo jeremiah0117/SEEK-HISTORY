@@ -26,7 +26,13 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-BALAAM-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json",
+      "execution_status": "review",
+      "actual_asset_ids": [
+        "SH-CHAR-BALAAM-V02",
+        "SH-CHAR-BALAAM-V02-WEBP"
+      ],
+      "latest_receipt": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-v02-v04.json"
     },
     {
       "id": "SH-CHAR-BALAK-V01",
@@ -44,7 +50,13 @@
       "use": "角色首页及专用阅读器；中性无剧透肖像",
       "instruction": "统一半身构图、自然侧光、低饱和砂岩与墨绿；不得暗示阵营。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-CHAR-BALAK-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json",
+      "execution_status": "review",
+      "actual_asset_ids": [
+        "SH-CHAR-BALAK-V02",
+        "SH-CHAR-BALAK-V02-WEBP"
+      ],
+      "latest_receipt": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-v02-v04.json"
     },
     {
       "id": "SH-CHAR-JOHA-V01",
@@ -222,7 +234,13 @@
       "use": "作品首页主视觉；复用已认可原图，标题由 HTML 排版",
       "instruction": "优先找回已认可的高清油画质感主海报，禁止未获授权重画替代。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-COVER-001-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json",
+      "execution_status": "review",
+      "actual_asset_ids": [
+        "SH-COVER-001-V02",
+        "SH-COVER-001-V02-WEBP"
+      ],
+      "latest_receipt": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-v02-v04.json"
     },
     {
       "id": "SH-SCENE-001-V01",
@@ -240,7 +258,13 @@
       "use": "首页或已核对段落的氛围插图；不作为线索证据",
       "instruction": "先核对母本位置及历史来源，未确认细节省略。",
       "prompt_reference": "shared-assets/asset-catalog.json#SH-SCENE-001-V01",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot.json",
+      "execution_status": "review",
+      "actual_asset_ids": [
+        "SH-SCENE-001-V02",
+        "SH-SCENE-001-V02-WEBP"
+      ],
+      "latest_receipt": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-v02-v04.json"
     },
     {
       "id": "SH-SCENE-002-V01",
@@ -352,7 +376,13 @@
       "depends_on": [],
       "use": "后续肖像与场景统一油画质感、克制写实、细节丰富的风格基准",
       "instruction": "优先找回用户已认可的主海报高清原图，记录实际源文件路径、SHA-256、工具、提示词和用户美术认可依据；历史/权利审核独立。若找不到原图，报告 blocked，不随机重画。",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/style-reference.json",
+      "execution_status": "source-recovered-hash-verified",
+      "actual_asset_ids": [
+        "SH-COVER-001-V02",
+        "SH-COVER-001-V02-WEBP"
+      ],
+      "latest_receipt": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-v02-v04.json"
     },
     {
       "id": "GATE-PILOT",
@@ -370,7 +400,9 @@
       ],
       "use": "决定是否允许批量制作和正式网页接入",
       "instruction": "逐张检查真实文件、历史规范、来源权利及团队确认；记录审核人、日期和 pass/fail/pending，未全部通过不得改 approved/integrated。",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-review.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-review.json",
+      "execution_status": "pending",
+      "blocker": "Formal history, rights, art approval not granted; existing poster has historical flags requiring review."
     },
     {
       "id": "DERIVE-HERO",
@@ -413,7 +445,10 @@
       "depends_on": [],
       "use": "发现实际阅读与显示问题，允许与素材制作并行",
       "instruction": "完整克隆仓库，运行 visual-v1/verify_reader.py（如存在）及 --browser；桌面 1440×900、手机 390×844，断网打开首页、10角色、主持、线索，检查横向溢出、章节、字号、主题、翻阅、打印；图片放大须在真实审核图接入后复测。保存脱敏截图或测试日志，不把未执行写成 pass。",
-      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/browser-qa.json"
+      "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/browser-qa.json",
+      "execution_status": "passed-existing-reader-regression",
+      "latest_receipt": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/test-report.md",
+      "limits": "1366x900 and390x844; print-media simulation only; no approved-art integration."
     },
     {
       "id": "QA-INTEGRATED",
@@ -429,5 +464,6 @@
       "instruction": "接入后复跑原文、路径、断网、键盘、图片放大和打印检查，记录具体页面、截图和缺陷；由阅读器执行者负责，不要求美术 Agent 修改正文。",
       "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/integration-qa.json"
     }
-  ]
+  ],
+  "latest_execution": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-v02-v04.json"
 }

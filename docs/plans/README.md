@@ -24,12 +24,15 @@
 - [品牌历史考据总则](../standards/historical-integrity.md)
 - [什亭历史世界观](../../projects/script-mystery/works/shittim/design/history/world-bible.md) · [历史美术约束](../../projects/script-mystery/works/shittim/design/history/visual-constraints.md) · [来源登记册](../../projects/script-mystery/works/shittim/design/history/source-register.md) · [审核关卡](../../projects/script-mystery/works/shittim/design/history/review-gate.md) · [机器可读政策](../../projects/script-mystery/works/shittim/design/history/policy.json)
 
-## 当前实施边界
-已建共享库及规划文档、品牌/项目/作品导航、资产中心看板；首批17张全部待制作，先4张样板；没有正式图片，也没有完成视觉增强版角色阅读器或V9改稿。此前建议的33张总候选中另16张尚未立项。工作分支和审核后合并是后续生产规则；本次只提交方案归档，未改原文。原始图片参考未核实出处及许可。仓库公开，仍需团队自行决定保密权限。
+## 当前实施边界（2026-12-09 更新）
+
+已实现并测试 V0.2—V0.4 调查纵切片：两位角色、一个营地、13 张事件条和主持发放的第一批三线索。八个已有图像文件已找回，本轮生成营地原图及 WebP 派生；十文件均为 review，正式批准数为零。GATE-PILOT 未通过，完整 V8 游戏及 V9 改稿未实施。原母本、V0.1 与 visual-v1 保留。
+
+[完整交付报告](../../projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/delivery-report.md) · [运行截图](../../projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/index.html) · [案例与源码复核](interactive-narrative/research-2026-12-09.md)。
 
 ## V8 视觉协作工作台（研发分支）
 - [长期协作入口](../../projects/script-mystery/works/shittim/design/collaboration/index.html)：按批次筛选、复制提示词、导入台账与回执、导出空白回执；[机器任务队列](../../projects/script-mystery/works/shittim/design/collaboration/task-queue.json) · [回填协议](../../projects/script-mystery/works/shittim/design/collaboration/handoff.md)。
 
 ## 交互叙事研发研究（2026-12-09）
 - [研发路线与执行指令](interactive-narrative/README.md) · [完整离线阅读副本](interactive-narrative/index.html) · [案例库 JSON](interactive-narrative/cases.json) · [独立执行队列](interactive-narrative/task-queue.json)。
-- 用户认可方向；优先复用成熟组件与设计原则。V8/V5 冻结，现有视觉任务和审核不变；交互样板单独研发，尚未实施。
+- 用户认可方向；优先复用成熟组件与设计原则。V8/V5 冻结，现有视觉任务和审核不变；交互样板单独研发并经本地浏览器测试；正式美术接入和完整剧情仍待后续验收。

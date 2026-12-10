@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.0",
+  "batch": "pilot",
+  "target_branch": "shittim-v8-visual-pilot",
+  "source_branch": "shittim-interactive-v02-v04",
+  "base_commit": "b102ff60e3c102821287ff054d3d1f303d869926",
+  "delivery_commit": "ffb08fb79240fd5c6538854f67f185c9901a3854",
+  "pr_url": null,
+  "reported_at": "2026-12-09",
+  "producer": "GPT Work",
+  "items": [
+    {
+      "task_id": "SH-COVER-001-V01",
+      "result": "review",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.webp",
+      "source_file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "d4bb7662277d42829cfec2effe359e19fa77343599136cd61cd109a0ccefb998",
+      "bytes": 517078,
+      "width": 1086,
+      "height": 1448,
+      "format": "webp",
+      "creator_tool": "ChatGPT ImageGen (exact model revision unavailable)",
+      "model": null,
+      "created_at": null,
+      "compiled_prompt": null,
+      "reference_asset_ids": [
+        "SH-COVER-001-V02",
+        "SH-COVER-001-V02-WEBP"
+      ],
+      "source_locators": [],
+      "license_status": "pending",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      },
+      "art_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending",
+        "evidence": null
+      },
+      "rights_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending"
+      },
+      "tests": [
+        "File exists; dimensions and SHA-256 checked",
+        "Candidate displayed in isolated local review build"
+      ],
+      "evidence_paths": [
+        "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/asset-recovery.json",
+        "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/browser-test-results.json"
+      ],
+      "blocker": "Formal historical, rights and art review still pending.",
+      "notes": "用户已确认主海报及美术风格；历史、权利、剧透审核仍待完成。原图字节保留。 Crown, flags and tipped vessel visible; not acceptable as historical evidence. Original prompt unavailable, not reconstructed as fact.",
+      "asset_id": "SH-COVER-001-V02-WEBP"
+    },
+    {
+      "task_id": "SH-CHAR-BALAAM-V01",
+      "result": "review",
+      "file_path": "shared-assets/biblical-characters/balaam/shittim-era/portrait-v02.webp",
+      "source_file_path": "archive/shittim-v8/source-images/balaam-portrait-v02-source.png",
+      "sha256": "ed211fbbd9e6708e0ff384923339bb21b156df7b9285c11089656c5d54ade36a",
+      "bytes": 171916,
+      "width": 900,
+      "height": 1200,
+      "format": "webp",
+      "creator_tool": "ChatGPT ImageGen (exact model revision unavailable)",
+      "model": null,
+      "created_at": null,
+      "compiled_prompt": null,
+      "reference_asset_ids": [
+        "SH-CHAR-BALAAM-V02",
+        "SH-CHAR-BALAAM-V02-WEBP"
+      ],
+      "source_locators": [],
+      "license_status": "pending",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      },
+      "art_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending",
+        "evidence": null
+      },
+      "rights_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending"
+      },
+      "tests": [
+        "File exists; dimensions and SHA-256 checked",
+        "Candidate displayed in isolated local review build"
+      ],
+      "evidence_paths": [
+        "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/asset-recovery.json",
+        "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/browser-test-results.json"
+      ],
+      "blocker": "Formal historical, rights and art review still pending.",
+      "notes": "上一轮历史初检未见明显禁用饰物，偏摄影质感，需与用户锁定的半写实油画风格再次比对。 Both portraits visually inspected: identity differentiation and painterly consistency still require art review.",
+      "asset_id": "SH-CHAR-BALAAM-V02-WEBP"
+    },
+    {
+      "task_id": "SH-CHAR-BALAK-V01",
+      "result": "review",
+      "file_path": "shared-assets/biblical-characters/balak/shittim-era/portrait-v02.webp",
+      "source_file_path": "archive/shittim-v8/source-images/balak-portrait-v02-source.png",
+      "sha256": "449209ffebb4d611e37c385d9f193eac953387e3849cde969a55aaa6d7ddcdbe",
+      "bytes": 176024,
+      "width": 900,
+      "height": 1200,
+      "format": "webp",
+      "creator_tool": "ChatGPT ImageGen (exact model revision unavailable)",
+      "model": null,
+      "created_at": null,
+      "compiled_prompt": null,
+      "reference_asset_ids": [
+        "SH-CHAR-BALAK-V02",
+        "SH-CHAR-BALAK-V02-WEBP"
+      ],
+      "source_locators": [],
+      "license_status": "pending",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "result": "pending",
+        "source_ids": [],
+        "source_locators": [],
+        "supported_elements": [],
+        "analogy_limits": [
+          "区域性艺术演绎，非考古复原；未进行独立历史复核"
+        ],
+        "fiction_uncertainties": [
+          "容貌、衣饰、营地布局、光线为F/U"
+        ],
+        "compiled_prompt": null,
+        "anachronism_check": "pending",
+        "spoiler_check": "pending",
+        "reviewer": null,
+        "review_date": null
+      },
+      "art_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending",
+        "evidence": null
+      },
+      "rights_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending"
+      },
+      "tests": [
+        "File exists; dimensions and SHA-256 checked",
+        "Candidate displayed in isolated local review build"
+      ],
+      "evidence_paths": [
+        "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/asset-recovery.json",
+        "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/browser-test-results.json"
+      ],
+      "blocker": "Formal historical, rights and art review still pending.",
+      "notes": "初检未见王冠、首饰、文字或新线索；暖金光及绘画质感较贴近主海报，但与巴兰V02相貌及构图过于接近，服装品质未明显传达王者身份；最终角色身份辨识及历史权利审核待完成。 Both portraits visually inspected: identity differentiation and painterly consistency still require art review.",
+      "asset_id": "SH-CHAR-BALAK-V02-WEBP"
+    },
+    {
+      "task_id": "SH-SCENE-001-V01",
+      "result": "review",
+      "file_path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-wide-v02.webp",
+      "source_file_path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-wide-v02.png",
+      "sha256": "73c6c2b573973f2ee29d8ba8fc2d7fb5ec6aa17b0867ae4a87383ff2fddbfaa6",
+      "bytes": 471086,
+      "width": 1672,
+      "height": 941,
+      "format": "webp",
+      "creator_tool": "image_gen.imagegen (built-in)",
+      "model": null,
+      "created_at": "2026-12-09",
+      "compiled_prompt": "以民数记22—25章的叙事背景为准；以青铜时代晚期南黎凡特及约旦河东的物质文化作为宽泛视觉参照，不固定出埃及年份。按所绘角色/场景实际地域选择材料；历史类比不等于现场证据。采用保守、克制、天然织物及简单器型；不能验证的细节简化并登记为F/U。保持原文和剧情不变，不增加证据，不以图像暗示秘密。所绘为艺术演绎，不是考古复原。\nUse case: historical-scene. Asset: a single standalone landscape illustration for a historical narrative game, a wide Shittim camp environment. Render one 16:9 landscape image, ideally 2048 by 1152 or larger. ONE SCENE ONLY, edge-to-edge finished illustration. No contact sheet, no poster, no layout, no labels, no UI.\nFine detailed oil painting with subtle visible brush texture, rich small details, natural warm side light and soft cool shadows, restrained historical epic mood. Painterly faces are not needed; no foreground named characters. Do not make a photograph or plastic 3D render. Deep wilderness green, sandstone, warm bronze light, muted parchment beige. Sunset light softly skims a quiet arid valley. Sparse broad-canopied thorn-tree silhouettes frame the left foreground, irregular stones and dry grasses along the bottom, a clear meandering earth path into the middle distance, small conservative low woven-fabric tents on simple wood poles and ropes, a few distant indistinct clothed adult silhouettes for scale, regional distant hills under a luminous dusty sky. Foreground, middle-ground, background clearly layered. Camp should feel inhabited and calm but uncertain. No theatrical crime props. Camp extent and arrangement are artistic and nonspecific. Do not imply an exact site, topographic map or population. Keep center and lower third readable for future UI overlay, but do not draw UI. No tabernacle, no temple, no altar, no idols, no flags, no emblems, no poison cup, no coins. Avoid grand modern camping tents; use humble cloth and rope construction.\n无现代物件、现代制服、现代国界、现代文字或乱码铭文、欧洲中世纪王冠/盔甲/城堡、罗马古典宫殿、近现代民族服饰模板、后世宗教符号、虚构剧情证据、性化、血腥、奇幻魔法特效、文字水印；非大祭司不使用大祭司专属礼服组合；不描绘神的具体人形；不擅自添加确定的巴力毗珥神像。",
+      "reference_asset_ids": [
+        "SH-SCENE-001-V02",
+        "SH-SCENE-001-V02-WEBP"
+      ],
+      "source_locators": [
+        "民25:1; 民33:48–49",
+        "design/history/visual-constraints.md"
+      ],
+      "license_status": "pending",
+      "historical_review": {
+        "standard_version": "SH-HIST-V1.0",
+        "source_ids": [
+          "R04",
+          "R12"
+        ],
+        "source_locators": [
+          "民25:1; 民33:48–49",
+          "design/history/visual-constraints.md"
+        ],
+        "supported_elements": [
+          "什亭营地叙事背景（S）"
+        ],
+        "analogy_limits": [
+          "河谷、树种、服装、帐棚、布局均F/U，非现场或考古证据"
+        ],
+        "fiction_uncertainties": [
+          "植被密度、帐篷结构、树种、器皿形状需专家复核"
+        ],
+        "compiled_prompt": "以民数记22—25章的叙事背景为准；以青铜时代晚期南黎凡特及约旦河东的物质文化作为宽泛视觉参照，不固定出埃及年份。按所绘角色/场景实际地域选择材料；历史类比不等于现场证据。采用保守、克制、天然织物及简单器型；不能验证的细节简化并登记为F/U。保持原文和剧情不变，不增加证据，不以图像暗示秘密。所绘为艺术演绎，不是考古复原。\nUse case: historical-scene. Asset: a single standalone landscape illustration for a historical narrative game, a wide Shittim camp environment. Render one 16:9 landscape image, ideally 2048 by 1152 or larger. ONE SCENE ONLY, edge-to-edge finished illustration. No contact sheet, no poster, no layout, no labels, no UI.\nFine detailed oil painting with subtle visible brush texture, rich small details, natural warm side light and soft cool shadows, restrained historical epic mood. Painterly faces are not needed; no foreground named characters. Do not make a photograph or plastic 3D render. Deep wilderness green, sandstone, warm bronze light, muted parchment beige. Sunset light softly skims a quiet arid valley. Sparse broad-canopied thorn-tree silhouettes frame the left foreground, irregular stones and dry grasses along the bottom, a clear meandering earth path into the middle distance, small conservative low woven-fabric tents on simple wood poles and ropes, a few distant indistinct clothed adult silhouettes for scale, regional distant hills under a luminous dusty sky. Foreground, middle-ground, background clearly layered. Camp should feel inhabited and calm but uncertain. No theatrical crime props. Camp extent and arrangement are artistic and nonspecific. Do not imply an exact site, topographic map or population. Keep center and lower third readable for future UI overlay, but do not draw UI. No tabernacle, no temple, no altar, no idols, no flags, no emblems, no poison cup, no coins. Avoid grand modern camping tents; use humble cloth and rope construction.\n无现代物件、现代制服、现代国界、现代文字或乱码铭文、欧洲中世纪王冠/盔甲/城堡、罗马古典宫殿、近现代民族服饰模板、后世宗教符号、虚构剧情证据、性化、血腥、奇幻魔法特效、文字水印；非大祭司不使用大祭司专属礼服组合；不描绘神的具体人形；不擅自添加确定的巴力毗珥神像。",
+        "anachronism_check": "agent-screened; no obvious modern objects, flags, crown, temple or script visible; specialist pending",
+        "spoiler_check": "agent-screened; no evidence assigned to pictured objects",
+        "reviewer": null,
+        "review_date": null,
+        "result": "pending"
+      },
+      "art_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending",
+        "evidence": null
+      },
+      "rights_review": {
+        "reviewer": null,
+        "date": null,
+        "result": "pending"
+      },
+      "tests": [
+        "File exists; dimensions and SHA-256 checked",
+        "Candidate displayed in isolated local review build"
+      ],
+      "evidence_paths": [
+        "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/asset-recovery.json",
+        "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/browser-test-results.json"
+      ],
+      "blocker": "Formal historical, rights and art review still pending.",
+      "notes": "New standalone camp illustration; source PNG preserved. Runtime WebP encoding retains original dimensions. Actual 1672x941, WebP 471086 bytes exceeds planned 250 KB budget; kept detail without upscaling, optimization exception pending review.",
+      "asset_id": "SH-SCENE-001-V02-WEBP"
+    }
+  ]
+}

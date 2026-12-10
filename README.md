@@ -4,6 +4,12 @@
 
 SEEK-HISTORY 是品牌；剧本杀是旗下一个项目；《槐树下的毒饵：什亭迷局》是该项目第一部研发作品。后续可继续建立其他剧本和独立项目。
 
+## 本轮交互研发 · 2026-12-09
+
+[交付报告](projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/delivery-report.md) · [运行截图与入口](projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/index.html) · [试玩说明](projects/script-mystery/works/shittim/interactive-pilot/v02-v04/README.md) · [Draft PR #4](https://github.com/jeremiah0117/SEEK-HISTORY/pull/4)。
+
+研发分支 `shittim-interactive-v02-v04` 已实现并测试一个营地、两位角色、13 张排序条和主持发放的三线索。正式美术仍待审核，完整 V8 游戏尚未完成。需要本轮成果请下载该研发分支，main 不包含本次升级。
+
 ## 本地浏览与同步
 
 - [打开品牌 HTML 入口（下载后本地双击 index.html）](index.html)
@@ -27,7 +33,7 @@ git clone https://github.com/jeremiah0117/SEEK-HISTORY.git
 ## 品牌共享美术资产
 
 - [数字美术资产中心](shared-assets/index.html) · [资产生产标准](shared-assets/production-standard.md) · [统一资产台账](shared-assets/asset-catalog.json)
-- [什亭迷局 V8 视觉增强执行方案](projects/script-mystery/works/shittim/design/visual-production-plan.md)：首批17张计划，先制作4张样板；尚无正式图像入库，原文保持不变。
+- [什亭迷局 V8 视觉增强执行方案](projects/script-mystery/works/shittim/design/visual-production-plan.md)：首批17张计划，先制作4张样板；已有十个候选原图/派生文件入库，正式批准数为零；原文保持不变。
 
 ## 品牌项目
 
@@ -49,3 +55,9 @@ git clone https://github.com/jeremiah0117/SEEK-HISTORY.git
 ## 权限与保密
 
 当前仓库为公开仓库，含完整剧透和未发行研发内容。建议仓库所有者改为私有并按团队授权；公开分享与玩家发行包应另行管理。本文未授予额外版权许可。
+
+## 私密试玩已上线
+
+[打开《什亭迷局》含图测试版](https://seek-history-shittim-pilot.dyedrosemary5.chatgpt.site)。仅当前所有者账号可访问，包含主海报、巴兰/巴勒肖像及营地宽景候选。正式美术仍待审核；主持按原规则另行发放阶段文件。网站未包含原件、角色秘密、未发放线索正文或答案。
+
+部署于 2026-12-09，2026-12-10 复核仍为 owner-only。详见 [部署回执](projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/private-site-deployment.json)。本次没有修改游戏代码或合并 main。

@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "work_id": "shittim",
+  "version": "0.4.0-slice",
+  "executed_at": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "status": "playable-slice-tested; formal-art-gate-pending",
+  "branch": "shittim-interactive-v02-v04",
+  "base_branch": "shittim-v8-visual-pilot",
+  "base_commit": "b102ff60e3c102821287ff054d3d1f303d869926",
+  "tested_local_commit": "ffb08fb79240fd5c6538854f67f185c9901a3854",
+  "remote_implementation_commit": "bdd437de6dc754acd0c4beb545b7e98f4f534ae7",
+  "implementation_tree": "7cde0b35d882f1e568e3a7685759694922561992",
+  "pull_request": "https://github.com/jeremiah0117/SEEK-HISTORY/pull/4",
+  "draft": true,
+  "merged": false,
+  "complete_v04_game": false,
+  "scope": {
+    "scenes": 1,
+    "roles": [
+      "balaam",
+      "balak"
+    ],
+    "event_strips": 13,
+    "clues": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "stage": "act2-batch1; host-confirmed release only",
+    "runtime_external_dependencies": 0
+  },
+  "features": [
+    "cinematic internal art-review start screen",
+    "separate schematic player start screen",
+    "role-specific public opening",
+    "normalized scene hotspots and keyboard alternatives",
+    "original public statements",
+    "host-file integrity validation before receiving clue text",
+    "idempotent collection",
+    "evidence re-reading",
+    "public character relations",
+    "timeline reordering without correct order in player package",
+    "player hypotheses/questions/notes",
+    "schema-2 save/restore/export/import/reset",
+    "reduced motion, text sizing, optional generated wind audio"
+  ],
+  "freeze": {
+    "result": "pass",
+    "base_commit": "b102ff60e3c102821287ff054d3d1f303d869926",
+    "frozen_originals": 22,
+    "unchanged_snapshot_files": 50,
+    "exact_public_openings": 2,
+    "exact_event_strips": 13,
+    "exact_clue_paragraphs": 6,
+    "checked_image_files": 10,
+    "distribution_allowlist": "pass",
+    "unissued_text_absent": "pass",
+    "original_reader_unchanged": true
+  },
+  "tests": {
+    "node_cases": 10,
+    "node_result": "pass",
+    "browser_scenarios": 7,
+    "browser_result": "pass",
+    "browser": "Chromium 158.0.8127.0",
+    "screenshots": 9,
+    "original_reader": "verify_reader.py --browser: 13 pages, desktop/mobile, offline and print-media checks passed",
+    "physical_mobile_safari_firefox": "not executed",
+    "production_gameplay": "not executed"
+  },
+  "art": {
+    "recovered_files": 8,
+    "new_generated_originals": 1,
+    "new_derived_files": 1,
+    "real_files": 10,
+    "status": "review",
+    "formal_historical_rights_art_approval": "pending",
+    "pilot_receipt": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-v02-v04.json"
+  },
+  "references": {
+    "played": "Greyhaven first clue only",
+    "pinned_repositories": 7,
+    "audit": "docs/plans/interactive-narrative/source-audit-2026-12-09.json",
+    "research": "docs/plans/interactive-narrative/research-2026-12-09.md"
+  },
+  "evidence_paths": [
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/delivery-report.md",
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/architecture.md",
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/test-report.md",
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/browser-test-results.json",
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/source-test-results.json",
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/asset-recovery.json",
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/deployment.json",
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/changed-files.json",
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/CHANGELOG.md",
+    "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/index.html"
+  ],
+  "blockers": [
+    "GATE-PILOT requires actual historical/theological, rights and art approval; not granted by this agent",
+    "Original poster/portrait exact prompts and model revisions not recovered",
+    "Camp WebP exceeds planned 250 KB budget; deviation pending",
+    "Online branch preview requires Vercel authorized account login; game UI not reached"
+  ],
+  "next": [
+    "Resolve Pilot review issues with recorded reviewer evidence",
+    "Verify protected preview after authorized login",
+    "Expand later scenes and roles only after applicable gates; retain frozen narrative and host release conditions",
+    "Extract common modules only after another work validates reuse"
+  ],
+  "ai_runtime": "deferred; no model calls or secrets in offline core"
+}

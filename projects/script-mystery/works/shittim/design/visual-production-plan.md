@@ -39,3 +39,8 @@ V8 完整剧本、10份角色 HTML/Word、V5 线索卡为只读母本。保留�
 ## 生产前历史约束（必读）
 
 [历史世界观](history/world-bible.md) · [视觉约束](history/visual-constraints.md) · [来源登记册](history/source-register.md) · [审核规程](history/review-gate.md) · [机器可读政策](history/policy.json)。SH-HIST-V1.0 优先于美术偏好；每次生成均附完整历史提示与来源记录，未通过不批准。此规则不改变V8内容。
+
+
+## 2026-12-09执行增量
+
+Pilot四项已有真实V02候选；见 design/collaboration/receipts/pilot-v02-v04.json。历史/版权/美术仍未批准，禁止批量生产与正式接入。

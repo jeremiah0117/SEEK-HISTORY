@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "recorded_at": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "branch": "shittim-interactive-v02-v04",
+  "implementation_commit": "bdd437de6dc754acd0c4beb545b7e98f4f534ae7",
+  "mechanism": "Existing Vercel GitHub integration triggered automatically by the branch update; no new project/account authorization or protection change",
+  "build_command": "npm run build",
+  "output_directory": "dist",
+  "mode": "player-development; no unapproved art, host files or unissued clue text",
+  "provider_status_evidence": "https://github.com/jeremiah0117/SEEK-HISTORY/pull/4#issuecomment-7540700402",
+  "projects": [
+    {
+      "name": "seek-history",
+      "provider_status": "Ready",
+      "url": "https://seek-history-git-shittim-interactive-v02-v04-jeremiahstudio.vercel.app",
+      "dashboard_url": "https://vercel.com/jeremiahstudio/seek-history/Ek5A6BqZWgCRy27ko6dKiWDN2vGW",
+      "browser_observation": "Cloud browser navigated to URL and redirected to Vercel authentication. Game not reached.",
+      "online_gameplay_test": "not executed; authentication required"
+    },
+    {
+      "name": "seek-history-st",
+      "provider_status": "Ready",
+      "url": "https://seek-history-st-git-shittim-interactive-v02-v04-jeremiahstudio.vercel.app",
+      "dashboard_url": "https://vercel.com/jeremiahstudio/seek-history-st/CpAKHcGzQBWhovGAHifZJ8HBWsJo",
+      "online_gameplay_test": "not executed"
+    }
+  ],
+  "production_published": false,
+  "protection_disabled": false,
+  "note": "Status describes the implementation commit. Later documentation commits may trigger a fresh deployment; use the PR status for its current result. Ready is not an observed gameplay pass."
+}
