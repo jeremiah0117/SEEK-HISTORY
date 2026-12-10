@@ -219,7 +219,7 @@
             }
           },
           "interactive_pilot": {
-            "status": "playable-slice-tested-pending-art-review",
+            "status": "playable-slice-private-test-published-pending-art-review",
             "plan": "docs/plans/interactive-narrative/README.md",
             "queue": "docs/plans/interactive-narrative/task-queue.json",
             "independent_of": "v8-visual-v1",
@@ -239,7 +239,16 @@
             },
             "scope": "two public roles; one camp; 13 events; host-issued C1/C3/C4; optional hypotheses",
             "report": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/delivery-report.md",
-            "test_report": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/test-report.md"
+            "test_report": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/test-report.md",
+            "private_test_site": {
+              "url": "https://seek-history-shittim-pilot.dyedrosemary5.chatgpt.site",
+              "audience": "owner-only",
+              "status": "published",
+              "project_id": "appgprj_6b19017ceba08191b29b2075aba4abde",
+              "version_id": "appgprj_6b19017ceba08191b29b2075aba4abde~appgver_afcac6b6412081918d98323d47cff5ed",
+              "receipt": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/private-site-deployment.json",
+              "source_commit": "242a2915bd0ec2b3ddf9ce3c09eca6ae2a9ac518"
+            }
           }
         }
       ]

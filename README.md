@@ -55,3 +55,9 @@ git clone https://github.com/jeremiah0117/SEEK-HISTORY.git
 ## 权限与保密
 
 当前仓库为公开仓库，含完整剧透和未发行研发内容。建议仓库所有者改为私有并按团队授权；公开分享与玩家发行包应另行管理。本文未授予额外版权许可。
+
+## 私密试玩已上线
+
+[打开《什亭迷局》含图测试版](https://seek-history-shittim-pilot.dyedrosemary5.chatgpt.site)。仅当前所有者账号可访问，包含主海报、巴兰/巴勒肖像及营地宽景候选。正式美术仍待审核；主持按原规则另行发放阶段文件。网站未包含原件、角色秘密、未发放线索正文或答案。
+
+部署于 2026-12-09，2026-12-10 复核仍为 owner-only。详见 [部署回执](projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/private-site-deployment.json)。本次没有修改游戏代码或合并 main。
