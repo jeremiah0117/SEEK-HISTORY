@@ -463,6 +463,20 @@
       "use": "验证真实素材在首页、角色阅读器、移动端、打印中显示正常",
       "instruction": "接入后复跑原文、路径、断网、键盘、图片放大和打印检查，记录具体页面、截图和缺陷；由阅读器执行者负责，不要求美术 Agent 修改正文。",
       "receipt_path": "projects/script-mystery/works/shittim/design/collaboration/receipts/integration-qa.json"
+    },
+    {
+      "id": "SH-V05-P0-CINEMATIC",
+      "priority": "P0",
+      "execution_status": "review",
+      "actual_artifacts": [
+        "projects/script-mystery/works/shittim/interactive-pilot/v05-cinematic",
+        "projects/script-mystery/works/shittim/design/interactive-pilot/v05-cinematic"
+      ],
+      "validation": "rules, frozen sources, five-viewport offline browser journeys passed",
+      "depends_on": [
+        "GATE-PILOT for formal release"
+      ],
+      "latest_receipt": "projects/script-mystery/works/shittim/design/interactive-pilot/v05-cinematic/delivery-report.md"
     }
   ],
   "latest_execution": "projects/script-mystery/works/shittim/design/collaboration/receipts/pilot-v02-v04.json"

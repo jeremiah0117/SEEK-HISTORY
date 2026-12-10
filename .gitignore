@@ -4,3 +4,7 @@ node_modules/
 __pycache__/
 .vercel/
 
+
+dist-v05/
+dist-v05-review/
+node_modules/

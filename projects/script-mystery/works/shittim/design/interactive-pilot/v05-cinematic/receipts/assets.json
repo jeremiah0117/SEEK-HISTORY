@@ -1,0 +1,354 @@
+[
+  {
+    "id": "V05-A04-PNG",
+    "status": "review",
+    "file_path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-path-v01.png",
+    "width": 1672,
+    "height": 941,
+    "format": "png",
+    "bytes": 3112362,
+    "sha256": "c891bb01d960926699531f0bebd42aa5c05108c40f58210642c70d2fa95abffd",
+    "tool": "image_gen.imagegen",
+    "model": null,
+    "date": "2026-12-10",
+    "prompt": "Use case: historical-scene. Generate ONE 16:9 finely painted classical oil cinematic background for an internal game review, high detail, no text. Reference image is STYLE ONLY: retain rich refined brushwork, amber side light, dark woodland browns and muted green shadows; do NOT copy its people, crown, flags, vessel or lettering. Subject: neutral mid-distance view along a rough earth camp path, plain woven tents, wooden poles and ropes, sparse plants, distant dry hills; no people, no special objects. Foreground shadow, clear spatial depth, natural restrained light. Narrative anchor Numbers 22–25, broad Late Bronze Age southern Levant / Transjordan visual analogy, no fixed Exodus date. Artistic F/U environment, not archaeological reconstruction; conservative simple materials, uncertain detail omitted, no new evidence or secrets. Follow supplied project SH-HIST-V1.0 conservative tent guidelines; no claims of exact camp layout. No modern objects, inscriptions, text, medieval crowns/armor/castles, Roman palaces, modern ethnic costume, later religious symbols, evidence props, sexualization, gore, magic, watermark, deity figures or cult statues.",
+    "reference": {
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764"
+    },
+    "source": "built-in image generation",
+    "rights_review": "pending",
+    "visual_review": "pending",
+    "historical_review": {
+      "standard_version": "SH-HIST-V1.0",
+      "source_ids": [
+        "project-world-bible",
+        "project-visual-constraints"
+      ],
+      "source_locators": [
+        "design/history/world-bible.md",
+        "design/history/visual-constraints.md"
+      ],
+      "supported_elements": "conservative materials and neutral atmosphere only",
+      "fiction_uncertainties": "F/U: layout, fabric construction, vegetation, light and surface details; not archaeological reconstruction",
+      "anachronism_check": "initial visual inspection: no visible text, weapons, religious symbols or evidence props",
+      "spoiler_check": "atmosphere only; no new evidence",
+      "reviewer": null,
+      "review_date": null,
+      "result": "pending"
+    },
+    "budget_deviation": "none",
+    "native_source_dimensions": [
+      1672,
+      941
+    ]
+  },
+  {
+    "id": "V05-A04-WEBP",
+    "status": "review",
+    "file_path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-camp-path-v01.webp",
+    "width": 1600,
+    "height": 900,
+    "format": "webp",
+    "bytes": 308050,
+    "sha256": "c559b8d464686bc60eb09bd665a8185abce6aa7ed86dd40519f8fd4874c14676",
+    "tool": "image_gen.imagegen",
+    "model": null,
+    "date": "2026-12-10",
+    "prompt": "Use case: historical-scene. Generate ONE 16:9 finely painted classical oil cinematic background for an internal game review, high detail, no text. Reference image is STYLE ONLY: retain rich refined brushwork, amber side light, dark woodland browns and muted green shadows; do NOT copy its people, crown, flags, vessel or lettering. Subject: neutral mid-distance view along a rough earth camp path, plain woven tents, wooden poles and ropes, sparse plants, distant dry hills; no people, no special objects. Foreground shadow, clear spatial depth, natural restrained light. Narrative anchor Numbers 22–25, broad Late Bronze Age southern Levant / Transjordan visual analogy, no fixed Exodus date. Artistic F/U environment, not archaeological reconstruction; conservative simple materials, uncertain detail omitted, no new evidence or secrets. Follow supplied project SH-HIST-V1.0 conservative tent guidelines; no claims of exact camp layout. No modern objects, inscriptions, text, medieval crowns/armor/castles, Roman palaces, modern ethnic costume, later religious symbols, evidence props, sexualization, gore, magic, watermark, deity figures or cult statues.",
+    "reference": {
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764"
+    },
+    "source": "built-in image generation",
+    "rights_review": "pending",
+    "visual_review": "pending",
+    "historical_review": {
+      "standard_version": "SH-HIST-V1.0",
+      "source_ids": [
+        "project-world-bible",
+        "project-visual-constraints"
+      ],
+      "source_locators": [
+        "design/history/world-bible.md",
+        "design/history/visual-constraints.md"
+      ],
+      "supported_elements": "conservative materials and neutral atmosphere only",
+      "fiction_uncertainties": "F/U: layout, fabric construction, vegetation, light and surface details; not archaeological reconstruction",
+      "anachronism_check": "initial visual inspection: no visible text, weapons, religious symbols or evidence props",
+      "spoiler_check": "atmosphere only; no new evidence",
+      "reviewer": null,
+      "review_date": null,
+      "result": "pending"
+    },
+    "budget_deviation": "Detail retained; exceeds 250KB target",
+    "native_source_dimensions": [
+      1672,
+      941
+    ]
+  },
+  {
+    "id": "V05-A05-PNG",
+    "status": "review",
+    "file_path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-dialogue-tent-v01.png",
+    "width": 1672,
+    "height": 941,
+    "format": "png",
+    "bytes": 2874199,
+    "sha256": "1f4ad3d9e3c6ecfb9d683fac857bca6df309de0039223e139f83dcd0cf57008f",
+    "tool": "image_gen.imagegen",
+    "model": null,
+    "date": "2026-12-10",
+    "prompt": "Use case: historical-scene. Generate ONE 16:9 finely painted classical oil cinematic background for an internal game review, high detail, no text. Reference image is STYLE ONLY: retain rich refined brushwork, amber side light, dark woodland browns and muted green shadows; do NOT copy its people, crown, flags, vessel or lettering. Subject: INTERIOR of a plain woven camp tent, medium-wide neutral dialogue backdrop, coarse cloth canopy, wooden poles and ropes, soft warm daylight filtered through fabric, simple floor seating with unpatterned woven mats, clean open foreground and deep quiet shadows. No people, no vessels or papers or special objects. Match the exterior reference palette, grounded physical lighting. Single interior, no split views. Foreground shadow, clear spatial depth, natural restrained light. Narrative anchor Numbers 22–25, broad Late Bronze Age southern Levant / Transjordan visual analogy, no fixed Exodus date. Artistic F/U environment, not archaeological reconstruction; conservative simple materials, uncertain detail omitted, no new evidence or secrets. Follow supplied project SH-HIST-V1.0 conservative tent guidelines; no claims of exact camp layout. No modern objects, inscriptions, text, medieval crowns/armor/castles, Roman palaces, modern ethnic costume, later religious symbols, evidence props, sexualization, gore, magic, watermark, deity figures or cult statues.",
+    "reference": {
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764"
+    },
+    "source": "built-in image generation",
+    "rights_review": "pending",
+    "visual_review": "pending",
+    "historical_review": {
+      "standard_version": "SH-HIST-V1.0",
+      "source_ids": [
+        "project-world-bible",
+        "project-visual-constraints"
+      ],
+      "source_locators": [
+        "design/history/world-bible.md",
+        "design/history/visual-constraints.md"
+      ],
+      "supported_elements": "conservative materials and neutral atmosphere only",
+      "fiction_uncertainties": "F/U: layout, fabric construction, vegetation, light and surface details; not archaeological reconstruction",
+      "anachronism_check": "initial visual inspection: no visible text, weapons, religious symbols or evidence props",
+      "spoiler_check": "atmosphere only; no new evidence",
+      "reviewer": null,
+      "review_date": null,
+      "result": "pending"
+    },
+    "budget_deviation": "none",
+    "native_source_dimensions": [
+      1672,
+      941
+    ]
+  },
+  {
+    "id": "V05-A05-WEBP",
+    "status": "review",
+    "file_path": "projects/script-mystery/works/shittim/assets/images/scenes/shittim-dialogue-tent-v01.webp",
+    "width": 1600,
+    "height": 900,
+    "format": "webp",
+    "bytes": 227174,
+    "sha256": "c3574f58075a69739a919308a8b21f87aaac3356f7a78d52cd45c124ec2d6d1a",
+    "tool": "image_gen.imagegen",
+    "model": null,
+    "date": "2026-12-10",
+    "prompt": "Use case: historical-scene. Generate ONE 16:9 finely painted classical oil cinematic background for an internal game review, high detail, no text. Reference image is STYLE ONLY: retain rich refined brushwork, amber side light, dark woodland browns and muted green shadows; do NOT copy its people, crown, flags, vessel or lettering. Subject: INTERIOR of a plain woven camp tent, medium-wide neutral dialogue backdrop, coarse cloth canopy, wooden poles and ropes, soft warm daylight filtered through fabric, simple floor seating with unpatterned woven mats, clean open foreground and deep quiet shadows. No people, no vessels or papers or special objects. Match the exterior reference palette, grounded physical lighting. Single interior, no split views. Foreground shadow, clear spatial depth, natural restrained light. Narrative anchor Numbers 22–25, broad Late Bronze Age southern Levant / Transjordan visual analogy, no fixed Exodus date. Artistic F/U environment, not archaeological reconstruction; conservative simple materials, uncertain detail omitted, no new evidence or secrets. Follow supplied project SH-HIST-V1.0 conservative tent guidelines; no claims of exact camp layout. No modern objects, inscriptions, text, medieval crowns/armor/castles, Roman palaces, modern ethnic costume, later religious symbols, evidence props, sexualization, gore, magic, watermark, deity figures or cult statues.",
+    "reference": {
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764"
+    },
+    "source": "built-in image generation",
+    "rights_review": "pending",
+    "visual_review": "pending",
+    "historical_review": {
+      "standard_version": "SH-HIST-V1.0",
+      "source_ids": [
+        "project-world-bible",
+        "project-visual-constraints"
+      ],
+      "source_locators": [
+        "design/history/world-bible.md",
+        "design/history/visual-constraints.md"
+      ],
+      "supported_elements": "conservative materials and neutral atmosphere only",
+      "fiction_uncertainties": "F/U: layout, fabric construction, vegetation, light and surface details; not archaeological reconstruction",
+      "anachronism_check": "initial visual inspection: no visible text, weapons, religious symbols or evidence props",
+      "spoiler_check": "atmosphere only; no new evidence",
+      "reviewer": null,
+      "review_date": null,
+      "result": "pending"
+    },
+    "budget_deviation": "none",
+    "native_source_dimensions": [
+      1672,
+      941
+    ]
+  },
+  {
+    "id": "V05-A06-PNG",
+    "status": "review",
+    "file_path": "projects/script-mystery/works/shittim/assets/images/textures/shittim-archive-surface-v01.png",
+    "width": 1672,
+    "height": 941,
+    "format": "png",
+    "bytes": 2625286,
+    "sha256": "154fc04d3815c502748a9a50cf6ce0b0e1a03df7bb5bdeb2fab14a0a3308b78d",
+    "tool": "image_gen.imagegen",
+    "model": null,
+    "date": "2026-12-10",
+    "prompt": "Use case: historical-scene. Generate ONE 16:9 finely painted classical oil cinematic background for an internal game review, high detail, no text. Reference image is STYLE ONLY: retain rich refined brushwork, amber side light, dark woodland browns and muted green shadows; do NOT copy its people, crown, flags, vessel or lettering. Subject: a close view of a PLAIN rough wooden surface with small unpatterned natural woven cloth at its edges, neutral archive interface atmosphere, empty central area, gentle side light, dark vignette edges. No objects, papers, letters, seals, vessels, poison or symbolic marks. Material texture only; this is a modern UI atmosphere painted in the game's style, NOT an ancient evidence item. Muted brown and dark green shadows, restrained golden light. Foreground shadow, clear spatial depth, natural restrained light. Narrative anchor Numbers 22–25, broad Late Bronze Age southern Levant / Transjordan visual analogy, no fixed Exodus date. Artistic F/U environment, not archaeological reconstruction; conservative simple materials, uncertain detail omitted, no new evidence or secrets. Follow supplied project SH-HIST-V1.0 conservative tent guidelines; no claims of exact camp layout. No modern objects, inscriptions, text, medieval crowns/armor/castles, Roman palaces, modern ethnic costume, later religious symbols, evidence props, sexualization, gore, magic, watermark, deity figures or cult statues.",
+    "reference": {
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764"
+    },
+    "source": "built-in image generation",
+    "rights_review": "pending",
+    "visual_review": "pending",
+    "historical_review": {
+      "standard_version": "SH-HIST-V1.0",
+      "source_ids": [
+        "project-world-bible",
+        "project-visual-constraints"
+      ],
+      "source_locators": [
+        "design/history/world-bible.md",
+        "design/history/visual-constraints.md"
+      ],
+      "supported_elements": "conservative materials and neutral atmosphere only",
+      "fiction_uncertainties": "F/U: layout, fabric construction, vegetation, light and surface details; not archaeological reconstruction",
+      "anachronism_check": "initial visual inspection: no visible text, weapons, religious symbols or evidence props",
+      "spoiler_check": "atmosphere only; no new evidence",
+      "reviewer": null,
+      "review_date": null,
+      "result": "pending"
+    },
+    "budget_deviation": "none",
+    "native_source_dimensions": [
+      1672,
+      941
+    ]
+  },
+  {
+    "id": "V05-A06-WEBP",
+    "status": "review",
+    "file_path": "projects/script-mystery/works/shittim/assets/images/textures/shittim-archive-surface-v01.webp",
+    "width": 1600,
+    "height": 900,
+    "format": "webp",
+    "bytes": 172064,
+    "sha256": "3391dbd57de3e33b24a87cda0907e8a061aabae2a83d66d761de4690af20c627",
+    "tool": "image_gen.imagegen",
+    "model": null,
+    "date": "2026-12-10",
+    "prompt": "Use case: historical-scene. Generate ONE 16:9 finely painted classical oil cinematic background for an internal game review, high detail, no text. Reference image is STYLE ONLY: retain rich refined brushwork, amber side light, dark woodland browns and muted green shadows; do NOT copy its people, crown, flags, vessel or lettering. Subject: a close view of a PLAIN rough wooden surface with small unpatterned natural woven cloth at its edges, neutral archive interface atmosphere, empty central area, gentle side light, dark vignette edges. No objects, papers, letters, seals, vessels, poison or symbolic marks. Material texture only; this is a modern UI atmosphere painted in the game's style, NOT an ancient evidence item. Muted brown and dark green shadows, restrained golden light. Foreground shadow, clear spatial depth, natural restrained light. Narrative anchor Numbers 22–25, broad Late Bronze Age southern Levant / Transjordan visual analogy, no fixed Exodus date. Artistic F/U environment, not archaeological reconstruction; conservative simple materials, uncertain detail omitted, no new evidence or secrets. Follow supplied project SH-HIST-V1.0 conservative tent guidelines; no claims of exact camp layout. No modern objects, inscriptions, text, medieval crowns/armor/castles, Roman palaces, modern ethnic costume, later religious symbols, evidence props, sexualization, gore, magic, watermark, deity figures or cult statues.",
+    "reference": {
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764"
+    },
+    "source": "built-in image generation",
+    "rights_review": "pending",
+    "visual_review": "pending",
+    "historical_review": {
+      "standard_version": "SH-HIST-V1.0",
+      "source_ids": [
+        "project-world-bible",
+        "project-visual-constraints"
+      ],
+      "source_locators": [
+        "design/history/world-bible.md",
+        "design/history/visual-constraints.md"
+      ],
+      "supported_elements": "conservative materials and neutral atmosphere only",
+      "fiction_uncertainties": "F/U: layout, fabric construction, vegetation, light and surface details; not archaeological reconstruction",
+      "anachronism_check": "initial visual inspection: no visible text, weapons, religious symbols or evidence props",
+      "spoiler_check": "atmosphere only; no new evidence",
+      "reviewer": null,
+      "review_date": null,
+      "result": "pending"
+    },
+    "budget_deviation": "none",
+    "native_source_dimensions": [
+      1672,
+      941
+    ]
+  },
+  {
+    "id": "V05-A02-PNG",
+    "status": "review",
+    "file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-wide-v01.png",
+    "width": 1672,
+    "height": 941,
+    "format": "png",
+    "bytes": 2966485,
+    "sha256": "7f6b7d23519e1de8a2f77f0c01c903e9f9bd82844f752188d4dfbb5cc1c43808",
+    "tool": "repository reuse / sharp encoding",
+    "model": null,
+    "date": "2026-12-10",
+    "prompt": null,
+    "reference": {
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764"
+    },
+    "source": "shittim-interactive-prototype / original Git blob 33e501734455cbdb44bc47a0e1089f261096cbfa",
+    "rights_review": "pending",
+    "visual_review": "pending",
+    "historical_review": {
+      "standard_version": "SH-HIST-V1.0",
+      "source_ids": [
+        "project-world-bible",
+        "project-visual-constraints"
+      ],
+      "source_locators": [
+        "design/history/world-bible.md",
+        "design/history/visual-constraints.md"
+      ],
+      "supported_elements": "conservative materials and neutral atmosphere only",
+      "fiction_uncertainties": "F/U: layout, fabric construction, vegetation, light and surface details; not archaeological reconstruction",
+      "anachronism_check": "known crown and banner concerns retained for specialist review",
+      "spoiler_check": "atmosphere only; no new evidence",
+      "reviewer": null,
+      "review_date": null,
+      "result": "pending"
+    },
+    "budget_deviation": "none",
+    "native_source_dimensions": [
+      1672,
+      941
+    ]
+  },
+  {
+    "id": "V05-A02-WEBP",
+    "status": "review",
+    "file_path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-wide-v01.webp",
+    "width": 1600,
+    "height": 900,
+    "format": "webp",
+    "bytes": 285434,
+    "sha256": "e4a17f1c483c4160a1c229cb692e4845255e61b3b29dea4b36852012a92ea148",
+    "tool": "repository reuse / sharp encoding",
+    "model": null,
+    "date": "2026-12-10",
+    "prompt": null,
+    "reference": {
+      "path": "projects/script-mystery/works/shittim/assets/images/covers/shittim-main-poster-v02.png",
+      "sha256": "6ffd5aabbdce3a27c0fcc4d396bc434c7e9467636b28bc0073344079eaccf764"
+    },
+    "source": "shittim-interactive-prototype / original Git blob 33e501734455cbdb44bc47a0e1089f261096cbfa",
+    "rights_review": "pending",
+    "visual_review": "pending",
+    "historical_review": {
+      "standard_version": "SH-HIST-V1.0",
+      "source_ids": [
+        "project-world-bible",
+        "project-visual-constraints"
+      ],
+      "source_locators": [
+        "design/history/world-bible.md",
+        "design/history/visual-constraints.md"
+      ],
+      "supported_elements": "conservative materials and neutral atmosphere only",
+      "fiction_uncertainties": "F/U: layout, fabric construction, vegetation, light and surface details; not archaeological reconstruction",
+      "anachronism_check": "known crown and banner concerns retained for specialist review",
+      "spoiler_check": "atmosphere only; no new evidence",
+      "reviewer": null,
+      "review_date": null,
+      "result": "pending"
+    },
+    "budget_deviation": "Detail retained; exceeds 250KB target",
+    "native_source_dimensions": [
+      1672,
+      941
+    ]
+  }
+]

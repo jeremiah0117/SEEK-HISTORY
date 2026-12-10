@@ -11,7 +11,19 @@
     "test": "node --test tests/slice.test.cjs",
     "test:source": "python3 tests/verify-slice-source.py",
     "test:browser": "python3 tests/browser-slice.py",
-    "check:reader": "python3 projects/script-mystery/works/shittim/visual-v1/verify_reader.py"
+    "check:reader": "python3 projects/script-mystery/works/shittim/visual-v1/verify_reader.py",
+    "build:v05": "node scripts/build-v05.cjs",
+    "build:v05:review": "node scripts/build-v05.cjs --review",
+    "preview:v05": "node scripts/serve-v05.cjs",
+    "preview:v05:review": "node scripts/serve-v05.cjs --review",
+    "test:v05": "node --test tests/v05.test.cjs",
+    "test:v05:boundary": "node --test tests/v05-boundary.test.cjs",
+    "test:v05:browser": "node tests/v05-browser.cjs"
   },
-  "engines": {"node": ">=20"}
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
 }

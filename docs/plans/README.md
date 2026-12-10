@@ -36,3 +36,5 @@
 ## 交互叙事研发研究（2026-12-09）
 - [研发路线与执行指令](interactive-narrative/README.md) · [完整离线阅读副本](interactive-narrative/index.html) · [案例库 JSON](interactive-narrative/cases.json) · [独立执行队列](interactive-narrative/task-queue.json)。
 - 用户认可方向；优先复用成熟组件与设计原则。V8/V5 冻结，现有视觉任务和审核不变；交互样板单独研发并经本地浏览器测试；正式美术接入和完整剧情仍待后续验收。
+
+- [V0.5 真实交付报告](../../projects/script-mystery/works/shittim/design/interactive-pilot/v05-cinematic/delivery-report.md)

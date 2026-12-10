@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-10",
+  "site": {
+    "project_id": "appgprj_6b19017ceba08191b29b2075aba4abde",
+    "url": "https://seek-history-shittim-pilot.dyedrosemary5.chatgpt.site",
+    "audience": "owner-only; get_site verified",
+    "deployment_id": "appgdep_6b1a9978d8fc81918be55125c970d796",
+    "source_commit": "61878dd0968265758d5239e59f994a127975ba6f",
+    "status": "succeeded",
+    "browser_verification": "In-app browser reached login-required page. Owner-only access policy verified through get_site; authenticated hosted interactions not tested.",
+    "rollback_source": "72e47b3fa6bdc75715644188d9f7fa320abffa1b"
+  },
+  "vercel": {
+    "mode": "player-safe",
+    "status": "safe Preview configured; awaiting branch commit",
+    "dashboard_configuration": "not verified; no changes to domains, protection or project bindings"
+  }
+}

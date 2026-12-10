@@ -1,0 +1,26 @@
+name: Shittim V0.5
+on:
+  push:
+    branches: [shittim-v05-cinematic]
+  pull_request:
+    branches: [shittim-interactive-v02-v04]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm test && npm run test:source && npm run check:reader
+      - run: npm run build && npm run build:review && npm run build:v05 && npm run build:v05:review
+      - run: npm run test:v05 && npm run test:v05:boundary && npm run test:v05:browser
+      # Candidate art screenshots stay in the runner; never upload public artifacts.

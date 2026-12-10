@@ -1,0 +1,25 @@
+{
+  "mapping": {
+    "poster": "SH-COVER-001-V02-WEBP",
+    "balaam": "SH-CHAR-BALAAM-V02-WEBP",
+    "balak": "SH-CHAR-BALAK-V02-WEBP",
+    "camp": "SH-SCENE-001-V02-WEBP",
+    "path": "V05-A04-WEBP",
+    "tent": "V05-A05-WEBP",
+    "archive": "V05-A06-WEBP",
+    "hero": "V05-A02-WEBP"
+  },
+  "p0_new": [
+    "V05-A04",
+    "V05-A05",
+    "V05-A06"
+  ],
+  "reuse": [
+    "V05-A01",
+    "V05-A02",
+    "V05-A03",
+    "V05-A07",
+    "V05-A08"
+  ],
+  "p2": "blocked by pending GATE-PILOT"
+}
