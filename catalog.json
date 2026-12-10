@@ -249,6 +249,13 @@
               "receipt": "projects/script-mystery/works/shittim/design/interactive-pilot/v02-v04/private-site-deployment.json",
               "source_commit": "242a2915bd0ec2b3ddf9ce3c09eca6ae2a9ac518"
             }
+          },
+          "cinematic_v05": {
+            "version": "0.5.0-slice",
+            "entry": "projects/script-mystery/works/shittim/interactive-pilot/v05-cinematic/index.html",
+            "internal_review_entry": "projects/script-mystery/works/shittim/interactive-pilot/v05-cinematic/review.html",
+            "report": "projects/script-mystery/works/shittim/design/interactive-pilot/v05-cinematic/delivery-report.md",
+            "status": "implemented-technically-tested-art-review-pending"
           }
         }
       ]

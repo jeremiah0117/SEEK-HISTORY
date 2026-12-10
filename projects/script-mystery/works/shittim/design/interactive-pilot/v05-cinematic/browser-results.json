@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-10",
+  "browser": "145.0.7632.6",
+  "results": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "result": "pass",
+      "checks": [
+        "offline",
+        "images decode",
+        "no overflow",
+        "both-role coverage",
+        "timeline",
+        "tampered grant rejection",
+        "host grant",
+        "idempotent collection",
+        "hypothesis",
+        "notes",
+        "save restore",
+        "finish"
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "result": "pass",
+      "checks": [
+        "offline",
+        "images decode",
+        "no overflow",
+        "both-role coverage",
+        "timeline",
+        "tampered grant rejection",
+        "host grant",
+        "idempotent collection",
+        "hypothesis",
+        "notes",
+        "save restore",
+        "finish"
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "result": "pass",
+      "checks": [
+        "offline",
+        "images decode",
+        "no overflow",
+        "both-role coverage",
+        "timeline",
+        "tampered grant rejection",
+        "host grant",
+        "idempotent collection",
+        "hypothesis",
+        "notes",
+        "save restore",
+        "finish"
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "result": "pass",
+      "checks": [
+        "offline",
+        "images decode",
+        "no overflow",
+        "both-role coverage",
+        "timeline",
+        "tampered grant rejection",
+        "host grant",
+        "idempotent collection",
+        "hypothesis",
+        "notes",
+        "save restore",
+        "finish"
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "result": "pass",
+      "checks": [
+        "offline",
+        "images decode",
+        "no overflow",
+        "both-role coverage",
+        "timeline",
+        "tampered grant rejection",
+        "host grant",
+        "idempotent collection",
+        "hypothesis",
+        "notes",
+        "save restore",
+        "finish"
+      ],
+      "errors": []
+    }
+  ]
+}

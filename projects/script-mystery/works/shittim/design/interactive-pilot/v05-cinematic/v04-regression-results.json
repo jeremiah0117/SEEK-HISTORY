@@ -1,0 +1,307 @@
+{
+  "result": "pass",
+  "tested_at": "2026-12-10",
+  "browser": "Chromium 145.0.7632.6",
+  "execution_environment": "Windows local development executor; Python 3.13.14; Chromium 145",
+  "source_commit": "4e15a58fc5d38f8b2ab029715261c704843d5ffb",
+  "worktree_modified": true,
+  "source_sha256": {
+    "projects\\script-mystery\\works\\shittim\\interactive-pilot\\v02-v04\\index.html": "3d1587323ea7fde2a6591f033b584d68f0200d534a19e10863c152e080ec54e0",
+    "projects\\script-mystery\\works\\shittim\\interactive-pilot\\v02-v04\\README.md": "a107206eee3b1a52c97280cfbeaad7d0cc903054b4b0c3e29fa795ad7725937f",
+    "projects\\script-mystery\\works\\shittim\\interactive-pilot\\v02-v04\\review.html": "96cb5730908df95ee2294681d9fd2c7e5d89dca7c84a6ee0d4bdeda36576e7c9",
+    "projects\\script-mystery\\works\\shittim\\interactive-pilot\\v02-v04\\styles.css": "c2f1f3fc3731d7b373048b44272df2dc0a9d323c932efd2af7b1f8d725746eb0",
+    "projects\\script-mystery\\works\\shittim\\interactive-pilot\\v02-v04\\js\\access.js": "9e1d386f2fd04a56ca5642182ad89d805699c218d2820ad55aa75f7f42707446",
+    "projects\\script-mystery\\works\\shittim\\interactive-pilot\\v02-v04\\js\\app.js": "fab1303996fb52d1b009410908c28556e6aaafd2c89470f207ac19707cd5cb7f",
+    "projects\\script-mystery\\works\\shittim\\interactive-pilot\\v02-v04\\js\\data.js": "c6fd1d50d910884c6bedb53b1ef054850923e844b12f324ff5d4152c354e9908",
+    "projects\\script-mystery\\works\\shittim\\interactive-pilot\\v02-v04\\js\\engine.js": "ed3ea3f1685f3316f9569d296a53872409fbb05cb9621eff85c1ee9b86fc575e",
+    "projects\\script-mystery\\works\\shittim\\interactive-pilot\\v02-v04\\js\\review-assets.js": "8123b84773495649c3e4628833269edff5236cc1a187426ca15df076b624339c"
+  },
+  "results": [
+    {
+      "mode": "review",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "role": "巴兰",
+      "transport": "file:// offline=True",
+      "result": "pass",
+      "console_errors": [],
+      "external_requests": [],
+      "checks": [
+        "title",
+        "role",
+        "public statements",
+        "normalized hotspots",
+        "keyboard activation",
+        "13-event reorder",
+        "pregrant lock",
+        "bad host-file rejected",
+        "verified host-file imported",
+        "exact clue text",
+        "idempotent collection",
+        "public relationships",
+        "player hypotheses",
+        "questions",
+        "notes escaped",
+        "navigation",
+        "slice completion",
+        "save export/reload/import",
+        "bad save rejected",
+        "reset",
+        "large text",
+        "reduced motion",
+        "audio toggle",
+        "no overflow",
+        "images decoded"
+      ]
+    },
+    {
+      "mode": "review",
+      "viewport": [
+        768,
+        1024
+      ],
+      "role": "巴勒",
+      "transport": "file:// offline=True",
+      "result": "pass",
+      "console_errors": [],
+      "external_requests": [],
+      "checks": [
+        "title",
+        "role",
+        "public statements",
+        "normalized hotspots",
+        "keyboard activation",
+        "13-event reorder",
+        "pregrant lock",
+        "bad host-file rejected",
+        "verified host-file imported",
+        "exact clue text",
+        "idempotent collection",
+        "public relationships",
+        "player hypotheses",
+        "questions",
+        "notes escaped",
+        "navigation",
+        "slice completion",
+        "save export/reload/import",
+        "bad save rejected",
+        "reset",
+        "large text",
+        "reduced motion",
+        "audio toggle",
+        "no overflow",
+        "images decoded"
+      ]
+    },
+    {
+      "mode": "review",
+      "viewport": [
+        390,
+        844
+      ],
+      "role": "巴兰",
+      "transport": "file:// offline=True",
+      "result": "pass",
+      "console_errors": [],
+      "external_requests": [],
+      "checks": [
+        "title",
+        "role",
+        "public statements",
+        "normalized hotspots",
+        "keyboard activation",
+        "13-event reorder",
+        "pregrant lock",
+        "bad host-file rejected",
+        "verified host-file imported",
+        "exact clue text",
+        "idempotent collection",
+        "public relationships",
+        "player hypotheses",
+        "questions",
+        "notes escaped",
+        "navigation",
+        "slice completion",
+        "save export/reload/import",
+        "bad save rejected",
+        "reset",
+        "large text",
+        "reduced motion",
+        "audio toggle",
+        "no overflow",
+        "images decoded"
+      ]
+    },
+    {
+      "mode": "player",
+      "viewport": [
+        390,
+        844
+      ],
+      "role": "巴勒",
+      "transport": "file:// offline=True",
+      "result": "pass",
+      "console_errors": [],
+      "external_requests": [],
+      "checks": [
+        "title",
+        "role",
+        "public statements",
+        "normalized hotspots",
+        "keyboard activation",
+        "13-event reorder",
+        "pregrant lock",
+        "bad host-file rejected",
+        "verified host-file imported",
+        "exact clue text",
+        "idempotent collection",
+        "public relationships",
+        "player hypotheses",
+        "questions",
+        "notes escaped",
+        "navigation",
+        "slice completion",
+        "save export/reload/import",
+        "bad save rejected",
+        "reset",
+        "large text",
+        "reduced motion",
+        "audio toggle",
+        "no overflow",
+        "images decoded"
+      ]
+    },
+    {
+      "result": "pass",
+      "checks": [
+        "corrupt persisted grant rejected without overwriting original storage"
+      ]
+    },
+    {
+      "result": "pass",
+      "checks": [
+        "storage-write failure visible; app remains usable"
+      ]
+    },
+    {
+      "transport": "HTTP",
+      "result": "pass",
+      "checks": [
+        "public root loads",
+        "no missing HTTP resources",
+        "private and review paths return 404"
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "projects\\script-mystery\\works\\shittim\\design\\interactive-pilot\\v02-v04\\screenshots\\review-1440-title.png",
+      "page": "review-1440-title",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "sha256": "bf429b2f1ea9645660322bf678cb237a7f6a49c30ffb54c523a65540e3bddc7d",
+      "kind": "actual Chromium screenshot",
+      "art_status": "review; internal only"
+    },
+    {
+      "file": "projects\\script-mystery\\works\\shittim\\design\\interactive-pilot\\v02-v04\\screenshots\\review-1440-roles.png",
+      "page": "review-1440-roles",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "sha256": "c57f6d205184c79a3ae21ee276d63e8f466c3300e00ea3c62e0561a718bf99b8",
+      "kind": "actual Chromium screenshot",
+      "art_status": "review; internal only"
+    },
+    {
+      "file": "projects\\script-mystery\\works\\shittim\\design\\interactive-pilot\\v02-v04\\screenshots\\review-1440-scene.png",
+      "page": "review-1440-scene",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "sha256": "acb49775aa9dfd10937bf7805322fd5f8437445fce856f8bccccd1616b765820",
+      "kind": "actual Chromium screenshot",
+      "art_status": "review; internal only"
+    },
+    {
+      "file": "projects\\script-mystery\\works\\shittim\\design\\interactive-pilot\\v02-v04\\screenshots\\review-1440-evidence.png",
+      "page": "review-1440-evidence",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "sha256": "bed083da71b84d0c90962ea8e7e9af8188e6e7b90a98834d93fdf751f08e9a92",
+      "kind": "actual Chromium screenshot",
+      "art_status": "review; internal only"
+    },
+    {
+      "file": "projects\\script-mystery\\works\\shittim\\design\\interactive-pilot\\v02-v04\\screenshots\\review-1440-deduction.png",
+      "page": "review-1440-deduction",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "sha256": "e169470e48f4867e448d374e8348d65b1df8db2b95a3d7831f16b5719865b38a",
+      "kind": "actual Chromium screenshot",
+      "art_status": "review; internal only"
+    },
+    {
+      "file": "projects\\script-mystery\\works\\shittim\\design\\interactive-pilot\\v02-v04\\screenshots\\review-768-title.png",
+      "page": "review-768-title",
+      "viewport": [
+        768,
+        1024
+      ],
+      "sha256": "b1afa2941bfc63f69eb1f371945a77afea406698b9f65e50a943a117bee3a39b",
+      "kind": "actual Chromium screenshot",
+      "art_status": "review; internal only"
+    },
+    {
+      "file": "projects\\script-mystery\\works\\shittim\\design\\interactive-pilot\\v02-v04\\screenshots\\review-768-scene.png",
+      "page": "review-768-scene",
+      "viewport": [
+        768,
+        1024
+      ],
+      "sha256": "872a480c17b305b67c60f292c46ccb23c3a46de8523647d9d123d21f12e06d52",
+      "kind": "actual Chromium screenshot",
+      "art_status": "review; internal only"
+    },
+    {
+      "file": "projects\\script-mystery\\works\\shittim\\design\\interactive-pilot\\v02-v04\\screenshots\\review-390-title.png",
+      "page": "review-390-title",
+      "viewport": [
+        390,
+        844
+      ],
+      "sha256": "7aedd719883034c135c61f1f8c0dc9e55dc7994bec819c2cfeacfdc78b3e9246",
+      "kind": "actual Chromium screenshot",
+      "art_status": "review; internal only"
+    },
+    {
+      "file": "projects\\script-mystery\\works\\shittim\\design\\interactive-pilot\\v02-v04\\screenshots\\review-390-scene.png",
+      "page": "review-390-scene",
+      "viewport": [
+        390,
+        844
+      ],
+      "sha256": "9c0e9d2dae69942dec2bc9ff5ca84a1e62fc4f74bcc26625bd87b5bb0e972062",
+      "kind": "actual Chromium screenshot",
+      "art_status": "review; internal only"
+    }
+  ],
+  "not_tested": [
+    "Safari",
+    "Firefox",
+    "physical phones",
+    "screen reader speech output",
+    "networked multiplayer/host identity",
+    "full V8 playthrough beyond first batch"
+  ]
+}
