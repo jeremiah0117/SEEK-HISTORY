@@ -12,7 +12,12 @@
   },
   "vercel": {
     "mode": "player-safe",
-    "status": "safe Preview configured; awaiting branch commit",
-    "dashboard_configuration": "not verified; no changes to domains, protection or project bindings"
+    "status": "Both configured projects reported success for 7e48d0bd",
+    "dashboard_configuration": "not verified; no changes to domains, protection or project bindings",
+    "urls": [
+      "https://seek-history-git-shittim-v05-cinematic-jeremiahstudio.vercel.app",
+      "https://seek-history-st-git-shittim-v05-cinematic-jeremiahstudio.vercel.app"
+    ],
+    "browser_verification": "not authenticated; no claim of hosted interaction test"
   }
 }

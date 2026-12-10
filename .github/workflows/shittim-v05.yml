@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,7 +20,7 @@ jobs:
           python-version: '3.13'
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - run: npm test && npm run test:source && npm run check:reader
       - run: npm run build && npm run build:review && npm run build:v05 && npm run build:v05:review
+      - run: npm test && npm run test:source && npm run check:reader
       - run: npm run test:v05 && npm run test:v05:boundary && npm run test:v05:browser
       # Candidate art screenshots stay in the runner; never upload public artifacts.
