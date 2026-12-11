@@ -1,0 +1,389 @@
+{
+  "version": "0.2",
+  "records": [
+    {
+      "id": "ART-0001",
+      "book_ids": [
+        "GEN"
+      ],
+      "related_slots": [
+        "GEN-SCN-002"
+      ],
+      "title": "Adam and Eve",
+      "artist": "Albrecht Dürer",
+      "institution": "The Met",
+      "source_url": "https://www.metmuseum.org/art/collection/search/336222",
+      "rights_note": "Public Domain（页面标记）",
+      "scripture_and_review_note": "创2–3；古典艺术诠释",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0002",
+      "book_ids": [
+        "GEN"
+      ],
+      "related_slots": [
+        "GEN-SCN-003"
+      ],
+      "title": "The Entry of the Animals into Noah’s Ark",
+      "artist": "Jan Brueghel the Elder",
+      "institution": "Getty",
+      "source_url": "https://www.getty.edu/art/collection/object/103RJT",
+      "rights_note": "馆方开放下载政策；使用前复核单件",
+      "scripture_and_review_note": "创6–9",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0003",
+      "book_ids": [
+        "GEN"
+      ],
+      "related_slots": [
+        "GEN-REF-004"
+      ],
+      "title": "Isaac Blessing Jacob",
+      "artist": "Gerbrand van den Eeckhout",
+      "institution": "The Met",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436266",
+      "rights_note": "Public Domain（页面标记）",
+      "scripture_and_review_note": "创27；补充资源",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0004",
+      "book_ids": [
+        "EXO"
+      ],
+      "related_slots": [
+        "EXO-HERO-001"
+      ],
+      "title": "Moses Closing the Red Sea",
+      "artist": "Augustin Hirschvogel",
+      "institution": "NGA",
+      "source_url": "https://www.nga.gov/artworks/39339-moses-closing-red-sea",
+      "rights_note": "Public Domain（页面标记）",
+      "scripture_and_review_note": "出14；与主图方向相关",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0005",
+      "book_ids": [
+        "EXO"
+      ],
+      "related_slots": [
+        "EXO-REF-002"
+      ],
+      "title": "The Gathering of Manna",
+      "artist": "Aurelio Lomi",
+      "institution": "The Met",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436902",
+      "rights_note": "需复核单件图像授权",
+      "scripture_and_review_note": "出16",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0006",
+      "book_ids": [
+        "JOS"
+      ],
+      "related_slots": [
+        "JOS-REF-001"
+      ],
+      "title": "Joshua before the Lord",
+      "artist": "French 13th Century",
+      "institution": "NGA",
+      "source_url": "https://www.nga.gov/artworks/33262-joshua-lord",
+      "rights_note": "Public Domain（页面标记）",
+      "scripture_and_review_note": "约书亚记；手稿具体经文待核",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0007",
+      "book_ids": [
+        "1SA"
+      ],
+      "related_slots": [
+        "1SA-SCN-003"
+      ],
+      "title": "David and Goliath",
+      "artist": "Rembrandt van Rijn",
+      "institution": "NGA",
+      "source_url": "https://www.nga.gov/artworks/33859-david-and-goliath",
+      "rights_note": "待复核单件",
+      "scripture_and_review_note": "撒上17",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0008",
+      "book_ids": [
+        "EST"
+      ],
+      "related_slots": [
+        "EST-REF-001"
+      ],
+      "title": "Esther Denouncing Haman",
+      "artist": "After Edward Frederick Brewtnall",
+      "institution": "The Met",
+      "source_url": "https://www.metmuseum.org/art/collection/search/642919",
+      "rights_note": "待复核单件",
+      "scripture_and_review_note": "斯7",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0009",
+      "book_ids": [
+        "JOB"
+      ],
+      "related_slots": [
+        "JOB-SCN-001"
+      ],
+      "title": "Job Reproved by His Friends",
+      "artist": "James Barry",
+      "institution": "The Met",
+      "source_url": "https://www.metmuseum.org/art/collection/search/697203",
+      "rights_note": "Public Domain（页面标记）",
+      "scripture_and_review_note": "伯4–31；具体场景待细分",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0010",
+      "book_ids": [
+        "JOB"
+      ],
+      "related_slots": [
+        "JOB-REF-002"
+      ],
+      "title": "Job and His Daughters",
+      "artist": "William Blake",
+      "institution": "The Met",
+      "source_url": "https://www.metmuseum.org/art/collection/search/383469",
+      "rights_note": "Public Domain（页面标记）",
+      "scripture_and_review_note": "伯42:13–15",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0011",
+      "book_ids": [
+        "JER",
+        "LAM"
+      ],
+      "related_slots": [
+        "JER-HERO-001",
+        "LAM-HERO-001"
+      ],
+      "title": "Jeremiah Lamenting the Destruction of Jerusalem",
+      "artist": "Rembrandt van Rijn",
+      "institution": "Rijksmuseum",
+      "source_url": "https://www.rijksmuseum.nl/en/collection/object/Jeremiah-Lamenting-the-Destruction-of-Jerusalem--8e1adedeb8e339890121dc4228dce95d",
+      "rights_note": "待复核单件",
+      "scripture_and_review_note": "耶39、52；哀歌主题关联，非作者归属证据",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0012",
+      "book_ids": [
+        "DAN"
+      ],
+      "related_slots": [
+        "DAN-HERO-001"
+      ],
+      "title": "Daniel in the Lions’ Den",
+      "artist": "Peter Paul Rubens",
+      "institution": "NGA",
+      "source_url": "https://www.nga.gov/artworks/50298-daniel-lions-den",
+      "rights_note": "待复核单件",
+      "scripture_and_review_note": "但6",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0013",
+      "book_ids": [
+        "JON"
+      ],
+      "related_slots": [
+        "JON-SCN-002"
+      ],
+      "title": "Jonah and the Whale",
+      "artist": "Luca Ciamberlano",
+      "institution": "The Met",
+      "source_url": "https://www.metmuseum.org/art/collection/search/912949",
+      "rights_note": "Public Domain（页面标记）",
+      "scripture_and_review_note": "拿1–2；经文称大鱼",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0014",
+      "book_ids": [
+        "MAT"
+      ],
+      "related_slots": [
+        "MAT-REF-001"
+      ],
+      "title": "The Calling of Saint Matthew",
+      "artist": "Giovanni Battista Caracciolo",
+      "institution": "The Met",
+      "source_url": "https://www.metmuseum.org/art/collection/search/712946",
+      "rights_note": "待复核单件",
+      "scripture_and_review_note": "太9:9–13",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0015",
+      "book_ids": [
+        "LUK"
+      ],
+      "related_slots": [
+        "LUK-SCN-001"
+      ],
+      "title": "The Annunciation",
+      "artist": "Jan van Eyck",
+      "institution": "NGA",
+      "source_url": "https://www.nga.gov/artworks/46-annunciation",
+      "rights_note": "待复核单件",
+      "scripture_and_review_note": "路1:26–38；建筑为艺术诠释",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0016",
+      "book_ids": [
+        "ACT"
+      ],
+      "related_slots": [
+        "ACT-SCN-002"
+      ],
+      "title": "The Conversion of Saint Paul",
+      "artist": "Jacopo Tintoretto",
+      "institution": "NGA",
+      "source_url": "https://www.nga.gov/artworks/46142-conversion-saint-paul",
+      "rights_note": "待复核单件",
+      "scripture_and_review_note": "徒9；艺术添加须标注",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0017",
+      "book_ids": [
+        "ACT",
+        "ROM"
+      ],
+      "related_slots": [
+        "ACT-REF-001",
+        "ROM-REF-001"
+      ],
+      "title": "Self-portrait as the Apostle Paul",
+      "artist": "Rembrandt van Rijn",
+      "institution": "Rijksmuseum",
+      "source_url": "https://www.rijksmuseum.nl/en/collection/object/Self-portrait-as-the-Apostle-Paul--4faa97ed774e6e3f81b76cf3aed6226d",
+      "rights_note": "待复核单件",
+      "scripture_and_review_note": "保罗主题；非真实肖像",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0018",
+      "book_ids": [
+        "REV"
+      ],
+      "related_slots": [
+        "REV-SCN-003"
+      ],
+      "title": "The Four Horsemen, from The Apocalypse",
+      "artist": "Albrecht Dürer",
+      "institution": "The Met",
+      "source_url": "https://www.metmuseum.org/art/collection/search/336215",
+      "rights_note": "待复核单件",
+      "scripture_and_review_note": "启6:1–8",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0019",
+      "book_ids": [
+        "REV"
+      ],
+      "related_slots": [
+        "REV-REF-001"
+      ],
+      "title": "Saint John Before God and the Elders",
+      "artist": "Albrecht Dürer",
+      "institution": "The Met",
+      "source_url": "https://www.metmuseum.org/art/collection/search/397056",
+      "rights_note": "Public Domain（页面标记）",
+      "scripture_and_review_note": "启4–5主题；具体段落复核",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "id": "ART-0020",
+      "book_ids": [
+        "REV"
+      ],
+      "related_slots": [
+        "REV-REF-002"
+      ],
+      "title": "Saint John on Patmos",
+      "artist": "馆方页面待细查",
+      "institution": "Getty",
+      "source_url": "https://www.getty.edu/art/collection/object/105TWS",
+      "rights_note": "待复核单件",
+      "scripture_and_review_note": "启1:9；传统艺术主题",
+      "download_status": "link_only",
+      "selection_status": "candidate",
+      "verified_scope": "official page search result; final rights and image review pending",
+      "checked_date": "2026-12-11"
+    }
+  ]
+}

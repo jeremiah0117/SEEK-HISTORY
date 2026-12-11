@@ -1,0 +1,66 @@
+{
+  "version": "0.2",
+  "note": "REF 为补充参考槽位，不计入270个正式规划槽位；保留旧编号，待复核关联。",
+  "records": [
+    {
+      "id": "GEN-REF-004",
+      "asset_id": "ART-0003",
+      "status": "supplemental_reference_pending_review",
+      "note": "创27；补充资源"
+    },
+    {
+      "id": "EXO-REF-002",
+      "asset_id": "ART-0005",
+      "status": "supplemental_reference_pending_review",
+      "note": "出16"
+    },
+    {
+      "id": "JOS-REF-001",
+      "asset_id": "ART-0006",
+      "status": "supplemental_reference_pending_review",
+      "note": "约书亚记；手稿具体经文待核"
+    },
+    {
+      "id": "EST-REF-001",
+      "asset_id": "ART-0008",
+      "status": "supplemental_reference_pending_review",
+      "note": "斯7"
+    },
+    {
+      "id": "JOB-REF-002",
+      "asset_id": "ART-0010",
+      "status": "supplemental_reference_pending_review",
+      "note": "伯42:13–15"
+    },
+    {
+      "id": "MAT-REF-001",
+      "asset_id": "ART-0014",
+      "status": "supplemental_reference_pending_review",
+      "note": "太9:9–13"
+    },
+    {
+      "id": "ACT-REF-001",
+      "asset_id": "ART-0017",
+      "status": "supplemental_reference_pending_review",
+      "note": "保罗主题；非真实肖像"
+    },
+    {
+      "id": "ROM-REF-001",
+      "asset_id": "ART-0017",
+      "status": "supplemental_reference_pending_review",
+      "note": "保罗主题；非真实肖像"
+    },
+    {
+      "id": "REV-REF-001",
+      "asset_id": "ART-0019",
+      "status": "supplemental_reference_pending_review",
+      "note": "启4–5主题；具体段落复核"
+    },
+    {
+      "id": "REV-REF-002",
+      "asset_id": "ART-0020",
+      "status": "supplemental_reference_pending_review",
+      "note": "启1:9；传统艺术主题"
+    }
+  ]
+}
