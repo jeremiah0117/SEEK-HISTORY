@@ -34,6 +34,7 @@ git clone https://github.com/jeremiah0117/SEEK-HISTORY.git
 | 项目 | 作品 | 状态 |
 |---|---|---|
 | [剧本杀](projects/script-mystery/index.html) | [槐树下的毒饵：什亭迷局](projects/script-mystery/works/shittim/index.html) | 第一部研发作品；V8 基线，V9 方案 |
+| [BIBLE ATLAS · 圣经视觉图谱](projects/bible-atlas/index.html) | [独立项目策划](projects/bible-atlas/README.md) | V0.2 规划；66卷、270个视觉槽位、20个艺术链接候选 |
 
 剧本杀项目创作理念：以圣经为根基，以故事为载体，以游戏为方法，以思考为目的。
 

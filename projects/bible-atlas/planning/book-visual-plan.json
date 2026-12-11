@@ -1,0 +1,2286 @@
+{
+  "version": "0.2",
+  "status": "draft",
+  "books": [
+    {
+      "book_number": 1,
+      "book_id": "GEN",
+      "title_zh": "创世记",
+      "title_en": "Genesis",
+      "testament": "OT",
+      "theme": "创造、堕落、盟约",
+      "hero": {
+        "id": "GEN-HERO-001",
+        "concept": "星空下的亚伯拉罕与远方营地（15:1–6）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "GEN-SCN-001",
+          "concept": "创造（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "GEN-SCN-002",
+          "concept": "伊甸园（2–3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "GEN-SCN-003",
+          "concept": "方舟（6–9）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "GEN-SCN-004",
+          "concept": "约瑟（37–50）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 2,
+      "book_id": "EXO",
+      "title_zh": "出埃及记",
+      "title_en": "Exodus",
+      "testament": "OT",
+      "theme": "拯救、盟约、同在",
+      "hero": {
+        "id": "EXO-HERO-001",
+        "concept": "海中通路与行进的人群（14）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "EXO-SCN-001",
+          "concept": "燃烧荆棘（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "EXO-SCN-002",
+          "concept": "逾越节（12）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "EXO-SCN-003",
+          "concept": "西奈山（19–20）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "EXO-SCN-004",
+          "concept": "会幕（40）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 3,
+      "book_id": "LEV",
+      "title_zh": "利未记",
+      "title_en": "Leviticus",
+      "testament": "OT",
+      "theme": "圣洁、敬拜、赎罪",
+      "hero": {
+        "id": "LEV-HERO-001",
+        "concept": "会幕庭院与祭司（8–9）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "LEV-SCN-001",
+          "concept": "献祭器物（1–7）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "LEV-SCN-002",
+          "concept": "赎罪日（16）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "LEV-SCN-003",
+          "concept": "节期（23）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 4,
+      "book_id": "NUM",
+      "title_zh": "民数记",
+      "title_en": "Numbers",
+      "testament": "OT",
+      "theme": "旷野旅程、悖逆、信实",
+      "hero": {
+        "id": "NUM-HERO-001",
+        "concept": "旷野中以会幕为中心的营地（2）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "NUM-SCN-001",
+          "concept": "探子（13–14）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "NUM-SCN-002",
+          "concept": "铜蛇（21）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "NUM-SCN-003",
+          "concept": "巴兰（22–24）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "NUM-SCN-004",
+          "concept": "什亭（25）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 5,
+      "book_id": "DEU",
+      "title_zh": "申命记",
+      "title_en": "Deuteronomy",
+      "testament": "OT",
+      "theme": "重申盟约、爱与顺服",
+      "hero": {
+        "id": "DEU-HERO-001",
+        "concept": "摩西在摩押平原向众民讲话（1:1–5）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "DEU-SCN-001",
+          "concept": "示玛（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "DEU-SCN-002",
+          "concept": "祝福与咒诅（28）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "DEU-SCN-003",
+          "concept": "尼波山（34）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 6,
+      "book_id": "JOS",
+      "title_zh": "约书亚记",
+      "title_en": "Joshua",
+      "testament": "OT",
+      "theme": "进入应许之地、盟约",
+      "hero": {
+        "id": "JOS-HERO-001",
+        "concept": "约旦河边的行进队伍（3–4）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "JOS-SCN-001",
+          "concept": "耶利哥（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JOS-SCN-002",
+          "concept": "分地（13–21）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JOS-SCN-003",
+          "concept": "示剑立约（24）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 7,
+      "book_id": "JDG",
+      "title_zh": "士师记",
+      "title_en": "Judges",
+      "testament": "OT",
+      "theme": "循环悖逆、拯救、混乱",
+      "hero": {
+        "id": "JDG-HERO-001",
+        "concept": "破晓时山谷中散布的城邑（主题意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "JDG-SCN-001",
+          "concept": "底波拉（4–5）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JDG-SCN-002",
+          "concept": "基甸（7）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JDG-SCN-003",
+          "concept": "参孙（13–16）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 8,
+      "book_id": "RUT",
+      "title_zh": "路得记",
+      "title_en": "Ruth",
+      "testament": "OT",
+      "theme": "忠诚、慈爱、救赎",
+      "hero": {
+        "id": "RUT-HERO-001",
+        "concept": "路得在伯利恒田野拾穗（2）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "RUT-SCN-001",
+          "concept": "同行归乡（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "RUT-SCN-002",
+          "concept": "禾场（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "RUT-SCN-003",
+          "concept": "城门（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 9,
+      "book_id": "1SA",
+      "title_zh": "撒母耳记上",
+      "title_en": "1 Samuel",
+      "testament": "OT",
+      "theme": "王权、顺服、拣选",
+      "hero": {
+        "id": "1SA-HERO-001",
+        "concept": "撒母耳膏立少年大卫（16）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "1SA-SCN-001",
+          "concept": "哈拿祷告（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1SA-SCN-002",
+          "concept": "撒母耳蒙召（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1SA-SCN-003",
+          "concept": "大卫与歌利亚（17）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 10,
+      "book_id": "2SA",
+      "title_zh": "撒母耳记下",
+      "title_en": "2 Samuel",
+      "testament": "OT",
+      "theme": "大卫王朝、盟约、罪与后果",
+      "hero": {
+        "id": "2SA-HERO-001",
+        "concept": "大卫面对耶路撒冷城景（5–7，主题构图）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "2SA-SCN-001",
+          "concept": "约柜进城（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2SA-SCN-002",
+          "concept": "拿单责备（12）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2SA-SCN-003",
+          "concept": "押沙龙事件（15–18）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 11,
+      "book_id": "1KI",
+      "title_zh": "列王纪上",
+      "title_en": "1 Kings",
+      "testament": "OT",
+      "theme": "圣殿、王国分裂、先知",
+      "hero": {
+        "id": "1KI-HERO-001",
+        "concept": "所罗门献殿（8）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "1KI-SCN-001",
+          "concept": "求智慧（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1KI-SCN-002",
+          "concept": "王国分裂（12）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1KI-SCN-003",
+          "concept": "迦密山（18）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 12,
+      "book_id": "2KI",
+      "title_zh": "列王纪下",
+      "title_en": "2 Kings",
+      "testament": "OT",
+      "theme": "先知、王国衰落、被掳",
+      "hero": {
+        "id": "2KI-HERO-001",
+        "concept": "耶路撒冷失守后的城景（25）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "2KI-SCN-001",
+          "concept": "以利亚升天（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2KI-SCN-002",
+          "concept": "乃缦（5）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2KI-SCN-003",
+          "concept": "约西亚改革（22–23）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 13,
+      "book_id": "1CH",
+      "title_zh": "历代志上",
+      "title_en": "1 Chronicles",
+      "testament": "OT",
+      "theme": "族谱、王权、敬拜",
+      "hero": {
+        "id": "1CH-HERO-001",
+        "concept": "约柜前的敬拜队伍（15–16）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "1CH-SCN-001",
+          "concept": "族谱图（1–9）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1CH-SCN-002",
+          "concept": "大卫预备圣殿（22）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1CH-SCN-003",
+          "concept": "祭司班次（24）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 14,
+      "book_id": "2CH",
+      "title_zh": "历代志下",
+      "title_en": "2 Chronicles",
+      "testament": "OT",
+      "theme": "圣殿、改革、复兴",
+      "hero": {
+        "id": "2CH-HERO-001",
+        "concept": "圣殿中的献殿祈祷（6–7）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "2CH-SCN-001",
+          "concept": "约沙法（20）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2CH-SCN-002",
+          "concept": "希西家改革（29–31）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2CH-SCN-003",
+          "concept": "古列诏令（36）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 15,
+      "book_id": "EZR",
+      "title_zh": "以斯拉记",
+      "title_en": "Ezra",
+      "testament": "OT",
+      "theme": "归回、重建、律法",
+      "hero": {
+        "id": "EZR-HERO-001",
+        "concept": "重建圣殿的工地（3–6）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "EZR-SCN-001",
+          "concept": "归回队伍（1–2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "EZR-SCN-002",
+          "concept": "圣殿落成（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "EZR-SCN-003",
+          "concept": "以斯拉祷告（9）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 16,
+      "book_id": "NEH",
+      "title_zh": "尼希米记",
+      "title_en": "Nehemiah",
+      "testament": "OT",
+      "theme": "重建、共同体、更新",
+      "hero": {
+        "id": "NEH-HERO-001",
+        "concept": "耶路撒冷城墙修建现场（3–4）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "NEH-SCN-001",
+          "concept": "夜察城墙（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "NEH-SCN-002",
+          "concept": "宣读律法（8）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "NEH-SCN-003",
+          "concept": "献城墙（12）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 17,
+      "book_id": "EST",
+      "title_zh": "以斯帖记",
+      "title_en": "Esther",
+      "testament": "OT",
+      "theme": "勇气、拯救、逆转",
+      "hero": {
+        "id": "EST-HERO-001",
+        "concept": "以斯帖进入王的内院（5）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "EST-SCN-001",
+          "concept": "王后受立（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "EST-SCN-002",
+          "concept": "筵席（7）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "EST-SCN-003",
+          "concept": "普珥节（9）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 18,
+      "book_id": "JOB",
+      "title_zh": "约伯记",
+      "title_en": "Job",
+      "testament": "OT",
+      "theme": "苦难、信靠、人的有限",
+      "hero": {
+        "id": "JOB-HERO-001",
+        "concept": "约伯与辽阔风暴天空（38–42，主题构图）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "JOB-SCN-001",
+          "concept": "约伯与友人（2–3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JOB-SCN-002",
+          "concept": "辩论（4–31）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JOB-SCN-003",
+          "concept": "旋风中的回应（38–41）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 19,
+      "book_id": "PSA",
+      "title_zh": "诗篇",
+      "title_en": "Psalms",
+      "testament": "OT",
+      "theme": "敬拜、哀歌、信靠、赞美",
+      "hero": {
+        "id": "PSA-HERO-001",
+        "concept": "群山、牧场、琴与晨光（23；121，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "PSA-SCN-001",
+          "concept": "牧者（23）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "PSA-SCN-002",
+          "concept": "悔罪（51）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "PSA-SCN-003",
+          "concept": "天地颂赞（148）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 20,
+      "book_id": "PRO",
+      "title_zh": "箴言",
+      "title_en": "Proverbs",
+      "testament": "OT",
+      "theme": "智慧、敬畏、生活实践",
+      "hero": {
+        "id": "PRO-HERO-001",
+        "concept": "通往城门的两条道路（1–9，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "PRO-SCN-001",
+          "concept": "智慧呼唤（8）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "PRO-SCN-002",
+          "concept": "勤劳（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "PRO-SCN-003",
+          "concept": "才德妇人（31）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 21,
+      "book_id": "ECC",
+      "title_zh": "传道书",
+      "title_en": "Ecclesiastes",
+      "testament": "OT",
+      "theme": "人生有限、时间、敬畏",
+      "hero": {
+        "id": "ECC-HERO-001",
+        "concept": "日光下的劳作与流转季节（1；3，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "ECC-SCN-001",
+          "concept": "日光之下（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ECC-SCN-002",
+          "concept": "凡事有定期（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ECC-SCN-003",
+          "concept": "记念造物主（12）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 22,
+      "book_id": "SNG",
+      "title_zh": "雅歌",
+      "title_en": "Song of Songs",
+      "testament": "OT",
+      "theme": "爱情、渴慕、彼此委身",
+      "hero": {
+        "id": "SNG-HERO-001",
+        "concept": "春日花园与远处伴侣（2；4，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "SNG-SCN-001",
+          "concept": "春天邀请（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "SNG-SCN-002",
+          "concept": "园中意象（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "SNG-SCN-003",
+          "concept": "爱如烈焰（8）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 23,
+      "book_id": "ISA",
+      "title_zh": "以赛亚书",
+      "title_en": "Isaiah",
+      "testament": "OT",
+      "theme": "圣洁、审判、安慰、盼望",
+      "hero": {
+        "id": "ISA-HERO-001",
+        "concept": "旷野开道路与远方锡安（40，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "ISA-SCN-001",
+          "concept": "蒙召异象（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ISA-SCN-002",
+          "concept": "和平景象（11）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ISA-SCN-003",
+          "concept": "受苦仆人（52:13–53:12）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 24,
+      "book_id": "JER",
+      "title_zh": "耶利米书",
+      "title_en": "Jeremiah",
+      "testament": "OT",
+      "theme": "警告、审判、新约",
+      "hero": {
+        "id": "JER-HERO-001",
+        "concept": "先知远望受难的耶路撒冷（主题构图）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "JER-SCN-001",
+          "concept": "窑匠（18）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JER-SCN-002",
+          "concept": "新约意象（31）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JER-SCN-003",
+          "concept": "购地（32）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 25,
+      "book_id": "LAM",
+      "title_zh": "耶利米哀歌",
+      "title_en": "Lamentations",
+      "testament": "OT",
+      "theme": "哀痛、审判、盼望",
+      "hero": {
+        "id": "LAM-HERO-001",
+        "concept": "荒凉城门与清晨微光（1；3，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "LAM-SCN-001",
+          "concept": "孤城（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "LAM-SCN-002",
+          "concept": "痛悔（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "LAM-SCN-003",
+          "concept": "每日新恩（3:21–24）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 26,
+      "book_id": "EZK",
+      "title_zh": "以西结书",
+      "title_en": "Ezekiel",
+      "testament": "OT",
+      "theme": "荣耀、审判、复兴",
+      "hero": {
+        "id": "EZK-HERO-001",
+        "concept": "枯骨谷的异象（37:1–14）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "EZK-SCN-001",
+          "concept": "四活物（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "EZK-SCN-002",
+          "concept": "守望者（33）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "EZK-SCN-003",
+          "concept": "圣殿与生命河（40–48）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 27,
+      "book_id": "DAN",
+      "title_zh": "但以理书",
+      "title_en": "Daniel",
+      "testament": "OT",
+      "theme": "忠诚、神的主权、国度",
+      "hero": {
+        "id": "DAN-HERO-001",
+        "concept": "狮子坑中的但以理（6）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "DAN-SCN-001",
+          "concept": "金像之梦（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "DAN-SCN-002",
+          "concept": "火窑（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "DAN-SCN-003",
+          "concept": "四兽异象（7）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 28,
+      "book_id": "HOS",
+      "title_zh": "何西阿书",
+      "title_en": "Hosea",
+      "testament": "OT",
+      "theme": "背约与慈爱、归回",
+      "hero": {
+        "id": "HOS-HERO-001",
+        "concept": "荒地边重现生机的葡萄园（2，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "HOS-SCN-001",
+          "concept": "婚姻叙事（1–3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "HOS-SCN-002",
+          "concept": "晨露（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "HOS-SCN-003",
+          "concept": "医治背道（14）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 29,
+      "book_id": "JOL",
+      "title_zh": "约珥书",
+      "title_en": "Joel",
+      "testament": "OT",
+      "theme": "灾难、悔改、圣灵应许",
+      "hero": {
+        "id": "JOL-HERO-001",
+        "concept": "蝗灾后的田地与祷告群体（1–2）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "JOL-SCN-001",
+          "concept": "蝗灾（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JOL-SCN-002",
+          "concept": "禁食召集（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JOL-SCN-003",
+          "concept": "圣灵浇灌意象（2:28–32）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 30,
+      "book_id": "AMO",
+      "title_zh": "阿摩司书",
+      "title_en": "Amos",
+      "testament": "OT",
+      "theme": "公义、审判、复兴",
+      "hero": {
+        "id": "AMO-HERO-001",
+        "concept": "城门旁的不义与如水公义（5，主题构图）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "AMO-SCN-001",
+          "concept": "牧人（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "AMO-SCN-002",
+          "concept": "准绳（7）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "AMO-SCN-003",
+          "concept": "夏果筐（8）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 31,
+      "book_id": "OBA",
+      "title_zh": "俄巴底亚书",
+      "title_en": "Obadiah",
+      "testament": "OT",
+      "theme": "骄傲、审判、锡安",
+      "hero": {
+        "id": "OBA-HERO-001",
+        "concept": "高耸岩城与远方锡安（1:3–4；17，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "OBA-SCN-001",
+          "concept": "岩穴（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "OBA-SCN-002",
+          "concept": "灾难旁观（11–14）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "OBA-SCN-003",
+          "concept": "锡安（17–21）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 32,
+      "book_id": "JON",
+      "title_zh": "约拿书",
+      "title_en": "Jonah",
+      "testament": "OT",
+      "theme": "怜悯、悔改、使命",
+      "hero": {
+        "id": "JON-HERO-001",
+        "concept": "约拿望向尼尼微城（3–4，主题构图）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "JON-SCN-001",
+          "concept": "海上风暴（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JON-SCN-002",
+          "concept": "大鱼与祷告（1–2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JON-SCN-003",
+          "concept": "蓖麻（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 33,
+      "book_id": "MIC",
+      "title_zh": "弥迦书",
+      "title_en": "Micah",
+      "testament": "OT",
+      "theme": "公义、怜悯、和平",
+      "hero": {
+        "id": "MIC-HERO-001",
+        "concept": "刀剑转为农具的田野（4:1–4）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "MIC-SCN-001",
+          "concept": "城邑警告（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "MIC-SCN-002",
+          "concept": "伯利恒（5）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "MIC-SCN-003",
+          "concept": "行公义（6:8，意象）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 34,
+      "book_id": "NAM",
+      "title_zh": "那鸿书",
+      "title_en": "Nahum",
+      "testament": "OT",
+      "theme": "审判强暴、安慰",
+      "hero": {
+        "id": "NAM-HERO-001",
+        "concept": "阴云下的尼尼微城（2–3，主题构图）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "NAM-SCN-001",
+          "concept": "山间报信者（1:15）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "NAM-SCN-002",
+          "concept": "城墙危机（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "NAM-SCN-003",
+          "concept": "强城倾覆（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 35,
+      "book_id": "HAB",
+      "title_zh": "哈巴谷书",
+      "title_en": "Habakkuk",
+      "testament": "OT",
+      "theme": "疑问、信心、等候",
+      "hero": {
+        "id": "HAB-HERO-001",
+        "concept": "守望台上望向地平线（2:1）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "HAB-SCN-001",
+          "concept": "先知呼求（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "HAB-SCN-002",
+          "concept": "守望（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "HAB-SCN-003",
+          "concept": "无花果不发旺（3:17–19）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 36,
+      "book_id": "ZEP",
+      "title_zh": "西番雅书",
+      "title_en": "Zephaniah",
+      "testament": "OT",
+      "theme": "审判、谦卑、复兴",
+      "hero": {
+        "id": "ZEP-HERO-001",
+        "concept": "风暴散去后归聚的城邑（3，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "ZEP-SCN-001",
+          "concept": "耶和华的日子（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ZEP-SCN-002",
+          "concept": "寻求谦卑（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ZEP-SCN-003",
+          "concept": "锡安喜乐（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 37,
+      "book_id": "HAG",
+      "title_zh": "哈该书",
+      "title_en": "Haggai",
+      "testament": "OT",
+      "theme": "重建圣殿、优先次序",
+      "hero": {
+        "id": "HAG-HERO-001",
+        "concept": "重新开工的圣殿（1–2）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "HAG-SCN-001",
+          "concept": "荒废殿宇（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "HAG-SCN-002",
+          "concept": "鼓励重建（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "HAG-SCN-003",
+          "concept": "印戒意象（2:23）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 38,
+      "book_id": "ZEC",
+      "title_zh": "撒迦利亚书",
+      "title_en": "Zechariah",
+      "testament": "OT",
+      "theme": "归回、异象、盼望",
+      "hero": {
+        "id": "ZEC-HERO-001",
+        "concept": "金灯台与两棵橄榄树（4）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "ZEC-SCN-001",
+          "concept": "夜间骑马异象（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ZEC-SCN-002",
+          "concept": "大祭司约书亚（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ZEC-SCN-003",
+          "concept": "谦和君王（9:9）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 39,
+      "book_id": "MAL",
+      "title_zh": "玛拉基书",
+      "title_en": "Malachi",
+      "testament": "OT",
+      "theme": "盟约忠诚、敬拜、盼望",
+      "hero": {
+        "id": "MAL-HERO-001",
+        "concept": "炼银炉与黎明（3–4，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "MAL-SCN-001",
+          "concept": "祭坛警告（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "MAL-SCN-002",
+          "concept": "炼净（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "MAL-SCN-003",
+          "concept": "公义日头（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 40,
+      "book_id": "MAT",
+      "title_zh": "马太福音",
+      "title_en": "Matthew",
+      "testament": "NT",
+      "theme": "天国、弥赛亚、门徒使命",
+      "hero": {
+        "id": "MAT-HERO-001",
+        "concept": "山上教导众人（5–7）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "MAT-SCN-001",
+          "concept": "博士来访（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "MAT-SCN-002",
+          "concept": "彼得认信（16）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "MAT-SCN-003",
+          "concept": "大使命（28）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 41,
+      "book_id": "MRK",
+      "title_zh": "马可福音",
+      "title_en": "Mark",
+      "testament": "NT",
+      "theme": "服事、权柄、受苦",
+      "hero": {
+        "id": "MRK-HERO-001",
+        "concept": "风浪中船上的耶稣与门徒（4:35–41）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "MRK-SCN-001",
+          "concept": "医治瘫子（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "MRK-SCN-002",
+          "concept": "喂饱五千（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "MRK-SCN-003",
+          "concept": "十字架与空墓（15–16）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 42,
+      "book_id": "LUK",
+      "title_zh": "路加福音",
+      "title_en": "Luke",
+      "testament": "NT",
+      "theme": "救恩、怜悯、被忽略者",
+      "hero": {
+        "id": "LUK-HERO-001",
+        "concept": "父亲迎接归来的儿子（15:11–32，比喻）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "LUK-SCN-001",
+          "concept": "天使报信（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "LUK-SCN-002",
+          "concept": "好撒玛利亚人（10）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "LUK-SCN-003",
+          "concept": "以马忤斯（24）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 43,
+      "book_id": "JHN",
+      "title_zh": "约翰福音",
+      "title_en": "John",
+      "testament": "NT",
+      "theme": "道成肉身、生命、信",
+      "hero": {
+        "id": "JHN-HERO-001",
+        "concept": "清晨湖边的复活主与门徒（21）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "JHN-SCN-001",
+          "concept": "迦拿婚宴（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JHN-SCN-002",
+          "concept": "撒玛利亚妇人（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JHN-SCN-003",
+          "concept": "拉撒路（11）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JHN-SCN-004",
+          "concept": "空墓（20）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 44,
+      "book_id": "ACT",
+      "title_zh": "使徒行传",
+      "title_en": "Acts",
+      "testament": "NT",
+      "theme": "圣灵、见证、宣教",
+      "hero": {
+        "id": "ACT-HERO-001",
+        "concept": "地中海航路与使徒旅程（13–28，主题构图）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "ACT-SCN-001",
+          "concept": "五旬节（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ACT-SCN-002",
+          "concept": "扫罗蒙召（9）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ACT-SCN-003",
+          "concept": "耶路撒冷会议（15）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ACT-SCN-004",
+          "concept": "海难（27）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 45,
+      "book_id": "ROM",
+      "title_zh": "罗马书",
+      "title_en": "Romans",
+      "testament": "NT",
+      "theme": "福音、称义、恩典、新生命",
+      "hero": {
+        "id": "ROM-HERO-001",
+        "concept": "由黑暗走向晨光的道路（5–8，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "ROM-SCN-001",
+          "concept": "信心与亚伯拉罕（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ROM-SCN-002",
+          "concept": "新生命（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "ROM-SCN-003",
+          "concept": "橄榄树（11）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 46,
+      "book_id": "1CO",
+      "title_zh": "哥林多前书",
+      "title_en": "1 Corinthians",
+      "testament": "NT",
+      "theme": "教会合一、爱、复活",
+      "hero": {
+        "id": "1CO-HERO-001",
+        "concept": "同桌相聚的不同肢体（10–12，主题构图）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "1CO-SCN-001",
+          "concept": "建造根基（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1CO-SCN-002",
+          "concept": "爱的意象（13）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1CO-SCN-003",
+          "concept": "种子与复活（15）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 47,
+      "book_id": "2CO",
+      "title_zh": "哥林多后书",
+      "title_en": "2 Corinthians",
+      "testament": "NT",
+      "theme": "软弱中的能力、和好、慷慨",
+      "hero": {
+        "id": "2CO-HERO-001",
+        "concept": "瓦器中的微光（4:7，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "2CO-SCN-001",
+          "concept": "安慰（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2CO-SCN-002",
+          "concept": "和好（5）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2CO-SCN-003",
+          "concept": "慷慨分享（8–9）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 48,
+      "book_id": "GAL",
+      "title_zh": "加拉太书",
+      "title_en": "Galatians",
+      "testament": "NT",
+      "theme": "恩典、信心、自由",
+      "hero": {
+        "id": "GAL-HERO-001",
+        "concept": "敞开的门与果树（5，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "GAL-SCN-001",
+          "concept": "亚伯拉罕应许（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "GAL-SCN-002",
+          "concept": "自由（5）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "GAL-SCN-003",
+          "concept": "圣灵果子（5:22–23）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 49,
+      "book_id": "EPH",
+      "title_zh": "以弗所书",
+      "title_en": "Ephesians",
+      "testament": "NT",
+      "theme": "在基督里的合一、新生命",
+      "hero": {
+        "id": "EPH-HERO-001",
+        "concept": "不同石块共同筑成房屋（2:19–22，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "EPH-SCN-001",
+          "concept": "拆毁隔墙（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "EPH-SCN-002",
+          "concept": "一个身体（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "EPH-SCN-003",
+          "concept": "全副军装（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 50,
+      "book_id": "PHP",
+      "title_zh": "腓立比书",
+      "title_en": "Philippians",
+      "testament": "NT",
+      "theme": "喜乐、谦卑、奔跑",
+      "hero": {
+        "id": "PHP-HERO-001",
+        "concept": "幽暗牢房中的灯与书信（1，艺术重构）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "PHP-SCN-001",
+          "concept": "谦卑服事（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "PHP-SCN-002",
+          "concept": "奔向标竿（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "PHP-SCN-003",
+          "concept": "知足（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 51,
+      "book_id": "COL",
+      "title_zh": "歌罗西书",
+      "title_en": "Colossians",
+      "testament": "NT",
+      "theme": "基督的至高、更新",
+      "hero": {
+        "id": "COL-HERO-001",
+        "concept": "宇宙星辰与稳固中心（1:15–20，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "COL-SCN-001",
+          "concept": "扎根建造（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "COL-SCN-002",
+          "concept": "脱旧穿新（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "COL-SCN-003",
+          "concept": "书信传递（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 52,
+      "book_id": "1TH",
+      "title_zh": "帖撒罗尼迦前书",
+      "title_en": "1 Thessalonians",
+      "testament": "NT",
+      "theme": "信望爱、圣洁、盼望",
+      "hero": {
+        "id": "1TH-HERO-001",
+        "concept": "守望黎明的群体（4–5，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "1TH-SCN-001",
+          "concept": "信心劳苦（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1TH-SCN-002",
+          "concept": "彼此劝慰（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1TH-SCN-003",
+          "concept": "警醒（5）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 53,
+      "book_id": "2TH",
+      "title_zh": "帖撒罗尼迦后书",
+      "title_en": "2 Thessalonians",
+      "testament": "NT",
+      "theme": "忍耐、辨别、忠诚工作",
+      "hero": {
+        "id": "2TH-HERO-001",
+        "concept": "风暴中稳固的灯塔式意象（1–3，非历史场景）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "2TH-SCN-001",
+          "concept": "患难忍耐（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2TH-SCN-002",
+          "concept": "辨别信息（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2TH-SCN-003",
+          "concept": "安静做工（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 54,
+      "book_id": "1TI",
+      "title_zh": "提摩太前书",
+      "title_en": "1 Timothy",
+      "testament": "NT",
+      "theme": "教会秩序、敬虔、托付",
+      "hero": {
+        "id": "1TI-HERO-001",
+        "concept": "长者与年轻同工研读经卷（4，主题构图）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "1TI-SCN-001",
+          "concept": "祷告（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1TI-SCN-002",
+          "concept": "监督与执事（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1TI-SCN-003",
+          "concept": "敬虔知足（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 55,
+      "book_id": "2TI",
+      "title_zh": "提摩太后书",
+      "title_en": "2 Timothy",
+      "testament": "NT",
+      "theme": "持守真道、传承、忍耐",
+      "hero": {
+        "id": "2TI-HERO-001",
+        "concept": "手中将要交接的卷轴（2:2，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "2TI-SCN-001",
+          "concept": "挑旺恩赐（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2TI-SCN-002",
+          "concept": "农夫与士兵（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2TI-SCN-003",
+          "concept": "跑完路程（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 56,
+      "book_id": "TIT",
+      "title_zh": "提多书",
+      "title_en": "Titus",
+      "testament": "NT",
+      "theme": "教会治理、健全教导、善行",
+      "hero": {
+        "id": "TIT-HERO-001",
+        "concept": "克里特岛家庭聚会（1–2，艺术重构）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "TIT-SCN-001",
+          "concept": "设立长老（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "TIT-SCN-002",
+          "concept": "不同世代（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "TIT-SCN-003",
+          "concept": "善行（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 57,
+      "book_id": "PHM",
+      "title_zh": "腓利门书",
+      "title_en": "Philemon",
+      "testament": "NT",
+      "theme": "接纳、和解、弟兄关系",
+      "hero": {
+        "id": "PHM-HERO-001",
+        "concept": "归来者与主人之间的书信（8–21，艺术重构）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "PHM-SCN-001",
+          "concept": "为阿尼西母代求（10–12）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "PHM-SCN-002",
+          "concept": "如同弟兄（16）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "PHM-SCN-003",
+          "concept": "接纳与偿还（17–19）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 58,
+      "book_id": "HEB",
+      "title_zh": "希伯来书",
+      "title_en": "Hebrews",
+      "testament": "NT",
+      "theme": "基督的超越、信心、坚忍",
+      "hero": {
+        "id": "HEB-HERO-001",
+        "concept": "幔子与通向光明的道路（10:19–22，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "HEB-SCN-001",
+          "concept": "大祭司（4–5）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "HEB-SCN-002",
+          "concept": "信心见证（11）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "HEB-SCN-003",
+          "concept": "奔跑（12）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 59,
+      "book_id": "JAS",
+      "title_zh": "雅各书",
+      "title_en": "James",
+      "testament": "NT",
+      "theme": "信心实践、智慧、言语",
+      "hero": {
+        "id": "JAS-HERO-001",
+        "concept": "施助者为贫乏者递上食物（2，主题构图）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "JAS-SCN-001",
+          "concept": "试炼（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JAS-SCN-002",
+          "concept": "信心行动（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JAS-SCN-003",
+          "concept": "舌头与火（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 60,
+      "book_id": "1PE",
+      "title_zh": "彼得前书",
+      "title_en": "1 Peter",
+      "testament": "NT",
+      "theme": "受苦中的盼望、圣洁",
+      "hero": {
+        "id": "1PE-HERO-001",
+        "concept": "活石组成的房屋（2:4–5，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "1PE-SCN-001",
+          "concept": "活泼盼望（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1PE-SCN-002",
+          "concept": "寄居者（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1PE-SCN-003",
+          "concept": "牧养（5）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 61,
+      "book_id": "2PE",
+      "title_zh": "彼得后书",
+      "title_en": "2 Peter",
+      "testament": "NT",
+      "theme": "成长、辨别、应许",
+      "hero": {
+        "id": "2PE-HERO-001",
+        "concept": "晨星升起（1:19，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "2PE-SCN-001",
+          "concept": "美德阶梯（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2PE-SCN-002",
+          "concept": "辨别假教导（2）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2PE-SCN-003",
+          "concept": "新天新地（3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 62,
+      "book_id": "1JN",
+      "title_zh": "约翰一书",
+      "title_en": "1 John",
+      "testament": "NT",
+      "theme": "光、爱、生命、确据",
+      "hero": {
+        "id": "1JN-HERO-001",
+        "concept": "黑暗中彼此相爱的共同体（1；4，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "1JN-SCN-001",
+          "concept": "行在光中（1）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1JN-SCN-002",
+          "concept": "彼此相爱（3–4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "1JN-SCN-003",
+          "concept": "生命确据（5）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 63,
+      "book_id": "2JN",
+      "title_zh": "约翰二书",
+      "title_en": "2 John",
+      "testament": "NT",
+      "theme": "真理、爱、辨别",
+      "hero": {
+        "id": "2JN-HERO-001",
+        "concept": "门口的书信与两人交谈（4–11，艺术重构）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "2JN-SCN-001",
+          "concept": "行在真理中（4）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2JN-SCN-002",
+          "concept": "彼此相爱（5–6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "2JN-SCN-003",
+          "concept": "辨别教导（7–11）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 64,
+      "book_id": "3JN",
+      "title_zh": "约翰三书",
+      "title_en": "3 John",
+      "testament": "NT",
+      "theme": "接待、忠诚、同工",
+      "hero": {
+        "id": "3JN-HERO-001",
+        "concept": "旅人受到家庭接待（5–8，艺术重构）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "3JN-SCN-001",
+          "concept": "该犹接待（5–8）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "3JN-SCN-002",
+          "concept": "丢特腓拒绝（9–10）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "3JN-SCN-003",
+          "concept": "低米丢见证（12）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 65,
+      "book_id": "JUD",
+      "title_zh": "犹大书",
+      "title_en": "Jude",
+      "testament": "NT",
+      "theme": "持守信仰、辨别、怜悯",
+      "hero": {
+        "id": "JUD-HERO-001",
+        "concept": "暴风中的坚固根基（20–23，意象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "JUD-SCN-001",
+          "concept": "无水云彩（12）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JUD-SCN-002",
+          "concept": "守在爱中（20–21）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "JUD-SCN-003",
+          "concept": "怜悯挽救（22–23）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    },
+    {
+      "book_number": 66,
+      "book_id": "REV",
+      "title_zh": "启示录",
+      "title_en": "Revelation",
+      "testament": "NT",
+      "theme": "见证、审判、得胜、更新",
+      "hero": {
+        "id": "REV-HERO-001",
+        "concept": "新耶路撒冷与生命河（21–22，异象）",
+        "status": "planned",
+        "source_strategy": "reuse_or_generate_after_review"
+      },
+      "scenes": [
+        {
+          "id": "REV-SCN-001",
+          "concept": "七教会（1–3）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "REV-SCN-002",
+          "concept": "宝座与羔羊（4–5）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "REV-SCN-003",
+          "concept": "四骑士（6）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        },
+        {
+          "id": "REV-SCN-004",
+          "concept": "新创造（21–22）",
+          "status": "planned",
+          "source_strategy": "link_first"
+        }
+      ]
+    }
+  ]
+}

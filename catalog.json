@@ -195,6 +195,26 @@
           }
         }
       ]
+    },
+    {
+      "id": "bible-atlas",
+      "name": "BIBLE ATLAS · 圣经视觉图谱",
+      "status": "planning",
+      "entry": "projects/bible-atlas/index.html",
+      "readme": "projects/bible-atlas/README.md",
+      "agent_instructions": "projects/bible-atlas/AGENTS.md",
+      "version": "0.2",
+      "works": [],
+      "planning": {
+        "book_count": 66,
+        "hero_slots": 66,
+        "scene_slots": 204,
+        "external_candidates": 20,
+        "download_policy": "link_only",
+        "visual_plan": "projects/bible-atlas/planning/book-visual-plan.json",
+        "external_index": "projects/bible-atlas/external-library/external-art-index.json",
+        "roadmap": "projects/bible-atlas/ROADMAP.md"
+      }
     }
   ],
   "shared_assets": {
