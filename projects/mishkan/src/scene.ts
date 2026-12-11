@@ -992,6 +992,9 @@ async function loadCc0EnvironmentRocks(
 
   report(61, "载入 CC0 扫描岩石实例…");
   try {
+    // These assets load in parallel with the shell and Ark: each caller must
+    // await registration, not rely on another import winning the race.
+    await import("@babylonjs/loaders/glTF");
     const imported = await SceneLoader.ImportMeshAsync("", "./assets/models/", "rock_09.glb", scene);
     const source = imported.meshes.find((mesh): mesh is Mesh => mesh instanceof Mesh && mesh.getTotalVertices() > 0);
     if (!source) throw new Error("CC0 岩石缺少有效网格");
@@ -1099,12 +1102,13 @@ export async function createWorld(canvas: HTMLCanvasElement, initialProfile: Ren
     assetProgress = Math.max(assetProgress, progress);
     report(assetProgress, status);
   };
-  const [, , authoredArkReady] = await Promise.all([
+  const [, authoredRocksReady, authoredArkReady] = await Promise.all([
     loadAuthoredTabernacleShell(scene, materials, build, assetReport),
     loadCc0EnvironmentRocks(scene, initialProfile, build, assetReport),
     loadAuthoredArk(scene, build, assetReport),
   ]);
   canvas.dataset.arkAsset = authoredArkReady ? "authored-ready" : "procedural-fallback";
+  canvas.dataset.rockAsset = authoredRocksReady ? "authored-ready" : "procedural-fallback";
   report(61, "布置院外人物、牛羊与飞鸟…");
   const campLife = await createCampLife(scene, initialProfile.level, build.shadowCasters);
   const walk = createWalk(scene, canvas);

@@ -128,4 +128,5 @@ test("manual quality selection takes control from the automatic profile and surv
   await expect(page.locator("#loading-screen")).toBeHidden({ timeout: 35_000 });
   await expect(canvas).toHaveAttribute("data-quality-mode", "manual");
   await expect(canvas).toHaveAttribute("data-quality-level", next);
+  if (next !== "mobile") await expect(canvas).toHaveAttribute("data-rock-asset", "authored-ready");
 });
