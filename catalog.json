@@ -195,6 +195,24 @@
           }
         }
       ]
+    },
+    {
+      "id": "mishkan",
+      "name": "会幕互动展览",
+      "status": "technical-preview",
+      "entry": "projects/mishkan/README.md",
+      "runtime_entry": "projects/mishkan/index.html",
+      "runtime_requires": "Node 24 build and HTTP(S) hosting",
+      "deployment": "projects/mishkan/docs/DEPLOYMENT.md",
+      "historical_policy": "docs/standards/historical-integrity.md",
+      "evidence_register": "projects/mishkan/src/domain/reconstruction.json",
+      "evidence_mapping": {
+        "t1": "S Scripture",
+        "t2": "I Interpretation; H comparanda separately sourced",
+        "t3": "F design or provisional engineering assumptions"
+      },
+      "visibility": "public-educational-preview",
+      "commercial_release": false
     }
   ],
   "shared_assets": {

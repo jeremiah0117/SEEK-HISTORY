@@ -17,6 +17,8 @@
           <span><b>会幕</b><small>MISHKAN</small></span>
         </button>
         <div class="top-actions">
+          <button id="btn-directory" class="visitor-action" type="button" aria-label="打开参观目录" aria-haspopup="dialog" aria-controls="directory-dialog"><span>目录</span><kbd>M</kbd></button>
+          <button id="btn-focus" class="visitor-action" type="button" aria-label="专注观看" aria-pressed="false"><span>专注</span><kbd>H</kbd></button>
           <button id="btn-cutaway" type="button" aria-pressed="false"><span>剖面</span><kbd>C</kbd></button>
           <button id="btn-time" type="button" aria-pressed="false"><span>黄昏</span><kbd>T</kbd></button>
           <button id="btn-compass" type="button" aria-pressed="true" aria-controls="compass-widget"><i aria-hidden="true">N</i><span>指南针</span><kbd>G</kbd></button>
@@ -24,6 +26,7 @@
           <button id="btn-info" class="icon-button" type="button" aria-label="打开说明">i</button>
         </div>
       </header>
+      <button id="btn-restore-ui" class="restore-ui" type="button" hidden aria-label="恢复参观界面">显示界面 <kbd>H / Esc</kbd></button>
 
       <section class="hero-copy" id="hero-copy">
         <p class="eyebrow"><span></span> EXODUS 25–40</p>
@@ -55,6 +58,13 @@
           <span><small>馆藏工艺对照</small><strong id="exhibit-comparison-title"></strong><em>查看原图 ↗</em></span>
         </button>
         <div class="exhibit-bottom">
+          <div class="exhibit-details" role="group" aria-label="约柜观察角度">
+            <button type="button" data-ark-detail="overall" aria-pressed="true">整体</button>
+            <button type="button" data-ark-detail="mercy" aria-pressed="false">施恩座与双翼</button>
+            <button type="button" data-ark-detail="rings" aria-pressed="false">环与杠</button>
+            <button type="button" data-ark-detail="lion" aria-pressed="false">狮面（设计）</button>
+          </div>
+          <p id="exhibit-detail-caption" class="exhibit-detail-caption" aria-live="polite">柜体长宽高为 5:3:3（出 25:10）；肘的米制换算为工程暂定。</p>
           <p class="exhibit-context" id="exhibit-context">狮面基路伯依本项目设计图复原</p>
           <p class="exhibit-controls">拖动旋转 · 滚轮或双指缩放</p>
           <div><button id="btn-exhibit-reset" type="button">复位</button><button id="btn-exhibit-evidence" type="button">图像与依据</button><button id="btn-exhibit-return" type="button">返回参观</button></div>
@@ -127,11 +137,33 @@
         <dl>
           <div><dt>步行</dt><dd>WASD 移动，拖动画面转向。触屏用左下摇杆移动。幔前可进入约柜数字展柜。</dd></div>
           <div><dt>观察</dt><dd>拖动旋转，滚轮或双指缩放。打开资料后可查看完整原图与来源。</dd></div>
-          <div><dt>快捷键</dt><dd>N/P 切站 · C 剖面 · T 昼夜 · G 指南针 · Esc 退出</dd></div>
+          <div><dt>快捷键</dt><dd>M 参观目录 · H 专注观看 · N/P 切站 · C 剖面 · T 昼夜 · G 指南针 · Esc 恢复界面 / 退出</dd></div>
           <div><dt>方位</dt><dd>+X 为东、院门向东；−X 为西、至圣所在西端</dd></div>
           <div><dt>渲染</dt><dd>Babylon.js · PBR · HDRI · 级联阴影 · SSAO</dd></div>
         </dl>
         <p class="credits">环境光与材质 · Poly Haven（CC0）<br />现代西奈费兰谷地形 · Mapzen Terrain Tiles / USGS<br />实时引擎 · Babylon.js（Apache-2.0）</p>
+      </dialog>
+
+      <dialog id="directory-dialog" class="directory-dialog" aria-labelledby="directory-title" aria-describedby="directory-description">
+        <div class="directory-heading">
+          <div><p class="eyebrow"><span></span> EXPLORE THE TABERNACLE</p><h2 id="directory-title">选择下一处发现</h2></div>
+          <button id="btn-close-directory" class="directory-close" type="button" aria-label="关闭参观目录" autofocus>×</button>
+        </div>
+        <p id="directory-description">按顺序参观，或选择任一站细看。每站均可打开经文、图像与复原说明。</p>
+        <div class="directory-progress"><span id="visit-progress" aria-live="polite">本次已看 0 / 12</span><span id="directory-current">全景观察</span><progress id="visit-meter" max="12" value="0" aria-label="本次参观进度"></progress></div>
+        <section class="orientation-map" aria-label="会幕空间关系示意，北在上，西在左，东在右">
+          <div class="map-north">北 ↑</div>
+          <div class="map-axis"><span>西</span><span>由东面院门进入，向西参观 ←</span><span>东</span></div>
+          <div class="map-zones">
+            <button type="button" data-map-station="ark"><small>西端</small><strong>至圣所</strong><span>约柜 · 数字展柜</span></button>
+            <button type="button" data-map-station="menorah"><small>幔子以东</small><strong>圣所</strong><span>灯台 · 饼桌 · 香坛</span></button>
+            <button type="button" data-map-station="altar"><small>帐幕之外</small><strong>外院</strong><span>铜祭坛 · 洗濯盆</span></button>
+            <button type="button" data-map-station="gate"><small>东面</small><strong>院门</strong><span>参观起点 ←</span></button>
+          </div>
+          <p>空间关系示意，非按比例平面图。院门朝东（出 27:13–16）；西侧后部见出 26:22。现代参观路径不代表古代礼仪通行权限。</p>
+        </section>
+        <div id="directory-stations" class="directory-stations"></div>
+        <p class="directory-evidence">经文明示 T1 · 解释性复原 T2 · 艺术设计 T3。狮面约柜为用户指定的 T3 设计；馆藏类比不等同于会幕原物。</p>
       </dialog>
 
       <dialog id="source-dialog" class="source-dialog">

@@ -1,0 +1,53 @@
+{
+  "retrieved_on": "2026-12-01",
+  "retrieval_method": "GitHub connector fetching commit-pinned raw source",
+  "repository": "https://github.com/playcanvas/engine",
+  "commit": "3077c94ae933630739f514d009efd64c1743c885",
+  "commit_date": "2026-11-30T02:16:23Z",
+  "upstream_revision_label": "2.25.0-beta.18",
+  "code_license": "MIT",
+  "license_file": "LICENSE",
+  "files": [
+    {
+      "path": "example.mjs",
+      "upstream_path": "examples/src/examples/gaussian-splatting/first-person/example.mjs",
+      "source_url": "https://raw.githubusercontent.com/playcanvas/engine/3077c94ae933630739f514d009efd64c1743c885/examples/src/examples/gaussian-splatting/first-person/example.mjs",
+      "bytes": 6974,
+      "sha256": "a2df5db39449a3e211126142de816dbf6d39cac1b7d526fc7c0d670d31c18bc5"
+    },
+    {
+      "path": "LICENSE",
+      "upstream_path": "LICENSE",
+      "source_url": "https://raw.githubusercontent.com/playcanvas/engine/3077c94ae933630739f514d009efd64c1743c885/LICENSE",
+      "bytes": 1064,
+      "sha256": "42fa51ddd556be151a29f381fb97ee975825dcc454e805ea3ea9c079cca04d34"
+    }
+  ],
+  "purpose": "Reference snapshot for first-person control and matched visual/collision geometry. Candidate for adaptation to the existing Babylon.js project.",
+  "asset_credit": {
+    "title": "Sunnyvale Heritage Park Museum",
+    "author": "zeitgeistarchivescans",
+    "source": "https://superspl.at/scene/d5d397aa",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "external_dependencies": [
+    "playcanvas package",
+    "playcanvas/scripts/esm/first-person-controller.mjs",
+    "examples/context supplied by upstream examples browser",
+    "Ammo glue/WASM/fallback at ./assets/wasm/ammo",
+    "Draco glue/WASM/fallback at ./assets/wasm/draco",
+    "https://code.playcanvas.com/examples_data/example_sunnyvale/sunnyvale.sog",
+    "https://code.playcanvas.com/examples_data/example_sunnyvale/sunnyvale.glb"
+  ],
+  "asset_files_downloaded": false,
+  "runtime_integrated": false,
+  "runtime_tested": false,
+  "standalone_html": false,
+  "local_file_protocol_verified": false,
+  "recommended_reuse": [
+    "Keep visual Splat and hidden collision mesh under the same transform.",
+    "Reuse a supported character controller and constrain camera pixel ratio.",
+    "Keep per-example asset credits separate from engine code licensing."
+  ]
+}

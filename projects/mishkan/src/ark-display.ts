@@ -1,12 +1,13 @@
 import {
   ArcRotateCamera, Color3, Color4, CubeTexture, DynamicTexture, InstancedMesh,
-  Material, MeshBuilder, PBRMaterial, Scene, StandardMaterial, Vector3,
+  Material, MeshBuilder, PBRMaterial, PointerEventTypes, Scene, StandardMaterial, Vector3,
 } from "@babylonjs/core";
 import { SANCTUARY } from "./domain/geometry-contract";
 
 // Default world layers use the low 28 bits. The same exhibit meshes can be
 // inspected independently without copying, moving or scaling the reconstruction.
 const EXHIBIT_LAYER = 0x10000000;
+export type ArkView = "overall" | "mercy" | "rings" | "lion";
 
 function makeStudioFloor(scene: Scene) {
   const floor = MeshBuilder.CreateGround("exhibit-contact-shadow", { width: 1.95, height: 2.65 }, scene);
@@ -40,14 +41,56 @@ function makeStudioFloor(scene: Scene) {
 export function createArkDisplay(scene: Scene, camera: ArcRotateCamera) {
   let lightbox: CubeTexture | undefined;
   let restore: (() => void) | undefined;
-  const frame = () => {
+  let transition: { elapsed: number; target: Vector3; from: Vector3; alpha: number; beta: number; radius: number; startAlpha: number; startBeta: number; startRadius: number } | undefined;
+  const clearInertia = () => {
+    camera.inertialAlphaOffset = camera.inertialBetaOffset = camera.inertialRadiusOffset = 0;
+    camera.inertialPanningX = camera.inertialPanningY = 0;
+  };
+  scene.onPointerObservable.add(info => {
+    if (info.type === PointerEventTypes.POINTERDOWN || info.type === PointerEventTypes.POINTERWHEEL) transition = undefined;
+  });
+  scene.onBeforeRenderObservable.add(() => {
+    if (!transition || !restore) return;
+    transition.elapsed += Math.min(.05, scene.getEngine().getDeltaTime() / 1000);
+    const t = Math.min(1, transition.elapsed / .48);
+    const eased = t * t * (3 - 2 * t);
+    camera.setTarget(Vector3.Lerp(transition.from, transition.target, eased));
+    camera.alpha = transition.startAlpha + (transition.alpha - transition.startAlpha) * eased;
+    camera.beta = transition.startBeta + (transition.beta - transition.startBeta) * eased;
+    camera.radius = transition.startRadius + (transition.radius - transition.startRadius) * eased;
+    clearInertia();
+    if (t === 1) transition = undefined;
+  });
+  const frame = (view: ArkView = "overall", animate = false) => {
     // Reserve room around both ends of the poles even on a portrait phone.
     const aspect = scene.getEngine().getAspectRatio(camera);
-    camera.setTarget(new Vector3(SANCTUARY.arkCenterX, .66, 0));
-    camera.alpha = .42;
-    camera.beta = 1.28;
-    camera.radius = Math.max(3.15, 2.95 / aspect);
-    camera.inertialAlphaOffset = camera.inertialBetaOffset = camera.inertialRadiusOffset = 0;
+    let target = new Vector3(SANCTUARY.arkCenterX, .66, 0);
+    let alpha = .42, beta = 1.28, radius = Math.max(3.15, 2.95 / aspect);
+    if (view === "mercy") {
+      target.y = .96; beta = .72; radius = Math.max(2.05, 1.7 / aspect);
+    } else if (view === "rings" || view === "lion") {
+      // Resolve actual transformed model bounds so the camera follows the GLB,
+      // without changing its historical placement or scaling its geometry.
+      const prefix = view === "rings" ? "Ark_Ring_" : "Lion_";
+      const subjects = scene.meshes.filter(mesh => mesh.name.startsWith(prefix) && mesh.getTotalVertices() > 0);
+      for (const mesh of subjects) mesh.computeWorldMatrix(true);
+      subjects.sort((a, b) => b.getBoundingInfo().boundingBox.centerWorld.x - a.getBoundingInfo().boundingBox.centerWorld.x
+        || b.getBoundingInfo().boundingBox.centerWorld.z - a.getBoundingInfo().boundingBox.centerWorld.z);
+      if (subjects[0]) target = subjects[0].getBoundingInfo().boundingBox.centerWorld.clone();
+      else target.y = view === "rings" ? .23 : 1;
+      alpha = view === "rings" ? .5 : -.5;
+      beta = view === "rings" ? 1.15 : 1.32;
+      radius = Math.max(view === "rings" ? 1.05 : 1.15, .85 / aspect);
+    }
+    clearInertia();
+    if (animate && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const delta = Math.atan2(Math.sin(alpha - camera.alpha), Math.cos(alpha - camera.alpha));
+      transition = { elapsed: 0, target, from: camera.target.clone(), alpha: camera.alpha + delta, beta, radius,
+        startAlpha: camera.alpha, startBeta: camera.beta, startRadius: camera.radius };
+    } else {
+      transition = undefined;
+      camera.setTarget(target); camera.alpha = alpha; camera.beta = beta; camera.radius = radius;
+    }
   };
   return {
     enter() {
@@ -95,6 +138,7 @@ export function createArkDisplay(scene: Scene, camera: ArcRotateCamera) {
       camera.wheelPrecision = 60;
       frame();
     },
-    exit() { restore?.(); restore = undefined; },
+    focus(view: ArkView) { if (restore) frame(view, true); },
+    exit() { transition = undefined; restore?.(); restore = undefined; },
   };
 }

@@ -23,15 +23,22 @@
 
 ## 史料与馆藏图像
 
-`evidence/` 内图片由 `npm run assets:fetch-evidence` 拉取并转换为 WebP。完整机器可读记录位于 `evidence/manifest.json`。
+2026-12-11 已逐项复核下列馆藏记录及公开使用说明。`evidence/manifest.json` 是图像下载与权利元数据的唯一清单；`npm run assets:fetch-evidence` 按清单刷新网络图片，保留已复核信息和用户设计图。技术处理为等比缩放与 WebP 转换，未以生成模型重绘。
 
-- `sinai-geography.webp` — NASA Earth Observatory / USGS，西南西奈 Landsat 8 地貌影像；NASA image-use guidelines
-- `new-kingdom-basin.webp` — The Met 16.10.436，新王国铜或铜合金盆；Public Domain / Open Access
-- `painted-linen.webp` — The Met 07.230.23，新王国彩绘亚麻布；Public Domain / Open Access
-- `iron-age-horned-altars.webp` — Susan Ackerman / ASOR PID000023，以革伦四角石坛；CC BY-ND 4.0
-- `arch-titus-menorah.webp` — Sommer and Behles / Princeton x1984-38，约 1860 年代提多拱门蛋白照片；Public Domain
-- `egyptian-pectoral.webp` — The Met 16.1.3a, b，中王国金与宝石胸饰；Public Domain / Open Access
-- `south-arabian-incense.webp` — The Met 49.71.2，西南阿拉伯铜香炉；Public Domain / Open Access
-- `painted-wood-box.webp` — The Met 86.1 / 67.80，新王国彩绘木制沙布提箱；Public Domain / Open Access
+| 本地文件 | 来源、作者与日期 | 使用依据 |
+|---|---|---|
+| `sinai-geography.webp` | [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/dry-country-of-turquoise-148048/)，Lauren Dauphin；Landsat 数据 USGS；2021-03-11 | [NASA 图像使用规则](https://www.nasa.gov/nasa-brand-center/images-and-media/)，不暗示机构背书 |
+| `new-kingdom-basin.webp` | [The Met 16.10.436](https://www.metmuseum.org/art/collection/search/544807)，青铜或铜合金盆，约前 1550–1458 年 | Public Domain / [The Met Open Access](https://www.metmuseum.org/hubs/open-access) |
+| `painted-linen.webp` | [The Met 07.230.23](https://www.metmuseum.org/art/collection/search/549474)，新王国亚麻彩绘布，约前 1473–1458 年 | Public Domain / The Met Open Access |
+| `timna-dyed-textile.webp` | [Sukenik et al. 2017, Fig. 2](https://doi.org/10.1371/journal.pone.0179014.g002)，IAA 2014–9255；照片 Clara Amit / Israel Antiquities Authority | © 2017 Sukenik et al.，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；等比缩放、WebP 转换 |
+| `iron-age-horned-altars.webp` | [ASOR PID000023](https://www.asor.org/resources/photo-collection/pid000023/)，Susan Ackerman，2015 年 7 月；现代重构石坛记录 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；等比缩放、WebP 转换；仅限非商业使用，图像依此许可提供 |
+| `arch-titus-menorah.webp` | [Princeton x1984-38](https://artmuseum.princeton.edu/art/collections/objects/15989)，Sommer and Behles，约 1860 年代蛋白照片 | 馆藏页标明 Public Domain 并提供下载 |
+| `egyptian-pectoral.webp` | [The Met 16.1.3a, b](https://www.metmuseum.org/art/collection/search/544232)，约前 1887–1878 年 | Public Domain / The Met Open Access |
+| `south-arabian-incense.webp` | [The Met 49.71.2](https://www.metmuseum.org/art/collection/search/324075)，西南阿拉伯铜香炉，约前一千纪中叶 | Public Domain / The Met Open Access |
+| `painted-wood-box.webp` | [The Met 86.1.14 及相关俑](https://www.metmuseum.org/art/collection/search/590952)，约前 1290–1224 年；左侧为木箱，其余为沙布提俑 | Public Domain / The Met Open Access |
+| `winged-sphinx.webp` | [The Met 61.197.3](https://www.metmuseum.org/art/collection/search/325346)，前 9–8 世纪翼狮身人面家具板 | Public Domain / The Met Open Access；保留为研究类比，非当前狮面造型蓝本 |
+| `user-ark-lion-reference.png` | 用户指定的现代设计图 | 用户已确认可用于本项目公开展示；非开放素材许可，不据此授权第三方转载 |
 
-这些图片是地貌、工艺实物或后世图像参照，不是已经发现的摩西时代会幕原物照片。页面必须同时显示年代、关系与限制，不能脱离说明单独把类比图片称作“会幕原图”。
+**ASOR 修订：** 旧记录中的 CC BY-ND 4.0 本次未获原页支持。当前条目和照片库总页页脚均链接 CC BY-NC-SA 4.0。本轮按该许可用于非商业教育原型；不能把该照片随项目概括为 CC0、可商业复用或无限制使用。若后续商业化，应另获许可或替换该图。这里的许可仅作用于相应图像，不改变整个代码库的许可。
+
+这些图片是地貌、工艺实物、后世图像或现代重构参照，不是已发现的摩西时代会幕原物照片。年代、关系与限制需随图展示；染织物残片的保存色与金属腐蚀外观不能直接当作新制会幕器物的原始外观。

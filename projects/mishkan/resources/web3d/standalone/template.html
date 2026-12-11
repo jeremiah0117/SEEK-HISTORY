@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'unsafe-inline'; img-src data: blob:; connect-src data: blob:; worker-src blob:; font-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>约柜 · 离线展柜</title>
+  <style>
+    *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}body{background:#161512;color:#ece6d8;font-family:'PingFang SC',system-ui,sans-serif}button{font:inherit;color:inherit;cursor:pointer}model-viewer{width:100%;height:100%;background:radial-gradient(ellipse at 52% 43%,#4a443a 0%,#292620 50%,#151410 100%);--progress-bar-color:#d9b36c}header{position:absolute;top:34px;left:38px;pointer-events:none}header small{color:#c3a56e;letter-spacing:.22em;font-size:11px}h1{font:500 clamp(28px,3.8vw,48px)/1.3 'Songti SC',serif;margin:10px 0}header p{font-size:12px;color:#b9b09e;margin:0}.controls{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);text-align:center;min-width:max-content}.controls p{font-size:11px;color:#cfc3b0;margin:0 0 13px}.controls button{padding:10px 19px;margin:0 4px;border:1px solid #8a7756;background:#211e17d9;font-size:13px}.controls button:last-child{background:#d5b47a;color:#2b2519}#status{position:absolute;right:28px;bottom:28px;color:#b7a98e;font-size:11px}dialog{border:1px solid #7e6947;background:#211e18;color:#e8dfcf;padding:26px;max-width:660px;width:calc(100% - 28px);max-height:calc(100% - 30px);overflow:auto;line-height:1.8;font-size:14px}dialog::backdrop{background:#0d0c09b9;backdrop-filter:blur(6px)}dialog h2{font:500 26px/1.3 'Songti SC',serif}dialog h3{font-size:15px;margin:24px 0 6px;color:#d6b57b}dialog p{margin:6px 0}dialog img{display:block;width:100%;max-height:350px;object-fit:contain;background:#181610;margin:12px 0}dialog a{color:#d8b47a}dialog .close{position:sticky;float:right;top:0;border:1px solid #8a7756;border-radius:50%;width:34px;height:34px;background:#211e18;font-size:21px}details{margin-top:22px;font-size:12px;color:#c7bca8}pre{white-space:pre-wrap;font:10px/1.5 monospace;word-break:break-word}#failure{position:absolute;inset:42% 15%;text-align:center;color:#eed5ad;line-height:1.8}#failure[hidden]{display:none}@media(max-width:600px){header{left:20px;top:22px}header p{font-size:11px;max-width:270px;line-height:1.8}.controls{bottom:43px}.controls button{padding:10px 16px}#status{bottom:15px;left:0;right:0;text-align:center}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <model-viewer id="ark" alt="约柜的金色箱体、环杠和相向的狮面翼兽，按本项目设计复原" camera-controls disable-pan interaction-prompt="none" environment-image="neutral" exposure="1" shadow-intensity="1" shadow-softness="0.7" camera-orbit="32deg 76deg 125%" min-camera-orbit="auto 12deg 45%" max-camera-orbit="auto 90deg 220%" field-of-view="32deg" tone-mapping="aces" loading="eager" reveal="auto"></model-viewer>
+  <header><small>会幕 · 器物展览</small><h1>约柜与施恩座</h1><p>皂荚木包金 · 出埃及记 25:10–22</p></header>
+  <div class="controls"><p>拖动旋转 · 滚轮或双指缩放</p><button id="reset" type="button">复位</button><button id="evidence" type="button">图像与依据</button></div>
+  <span id="status" role="status">正在打开约柜</span>
+  <p id="failure" hidden>模型载入失败。请使用新版 Chrome、Edge 或 Safari 打开此文件。</p>
+  <dialog id="sources">
+    <button id="close" class="close" type="button" aria-label="关闭资料">×</button>
+    <h2>形制与复原依据</h2>
+    <h3>经文明文</h3><p>《出埃及记》25:10–22 记载皂荚木柜内外包金，柜长二肘半、宽一肘半、高一肘半，并有金环、抬杠、施恩座和两个基路伯。柜体采用 5∶3∶3 的名义比例。</p>
+    <h3>狮面基路伯 · T3 设计选择</h3><p>狮面、鬃毛与层叠羽翼依用户提供的参考图制作。经文规定了两基路伯相向、面朝施恩座和翅膀遮掩的关系，容貌细节仍由本项目复原设计表达。实际营地摆放的长轴方向保留为工程暂定。</p>
+    <h3>馆藏工艺对照</h3><img src="__COMPARISON__" alt="森尼杰姆家族彩绘木制沙布提箱，纽约大都会艺术博物馆藏"><p>森尼杰姆家族彩绘木制沙布提箱 · 埃及新王国 · 约前 1290–1224 年。The Metropolitan Museum of Art，86.1 / 67.80，Public Domain / Open Access。</p><p>这组木箱用于参照古代箱体和表面工艺。其用途和图像与约柜不同，约柜的基路伯和金饰细部仍需独立依据。</p>
+    <p><a href="https://www.metmuseum.org/art/collection/search/590952" target="_blank" rel="noreferrer">联网时查看馆藏原页 ↗</a>　<a href="https://bible.usccb.org/bible/exodus/25" target="_blank" rel="noreferrer">联网时阅读本章经文 ↗</a></p>
+    <details><summary>离线资源与授权</summary><p>交互查看器采用 Google model-viewer 4.4.0（Apache-2.0）。模型复用本项目 Blender 资产，内嵌纹理经无损 WebP 转码。光照采用查看器内置的中性摄影棚环境。软件、模型和本页馆藏图片均封装在此 HTML 中，页面运行无需联网。</p><p>这是单器物展柜验证件。会幕步行体验在主项目中运行。</p><pre>__LICENSE__</pre></details>
+  </dialog>
+  <script type="module">__VIEWER_BUNDLE__</script>
+  <script type="module">
+    const viewer=document.querySelector('#ark');
+    const status=document.querySelector('#status');
+    const dialog=document.querySelector('#sources');
+    viewer.addEventListener('load',()=>{status.textContent='离线展柜 · 狮面造型为 T3 复原';document.body.dataset.loaded='true';});
+    viewer.addEventListener('error',()=>{status.textContent='载入失败';document.querySelector('#failure').hidden=false;});
+    viewer.src='data:model/gltf-binary;base64,__MODEL__';
+    document.querySelector('#reset').addEventListener('click',()=>{viewer.cameraOrbit='32deg 76deg 125%';viewer.fieldOfView='32deg';viewer.jumpCameraToGoal();});
+    document.querySelector('#evidence').addEventListener('click',()=>dialog.showModal());
+    document.querySelector('#close').addEventListener('click',()=>dialog.close());
+  </script>
+</body>
+</html>

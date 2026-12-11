@@ -27,7 +27,7 @@
     { "id": "D-ARK-DETAIL-001", "kind": "engineering-assumption", "parameter": "ARK_GEOMETRY.coverThickness,ringHeightFraction,poleLength", "claimId": "ark.joinery", "status": "provisional", "reason": "盖厚 0.037 米、环中心高为柜体高度的 0.23、杠长 2.25 米；为本版视觉与装配选值，非经文尺寸或出土测量。" }
   ],
   "designReferences": [
-    { "id": "user-ark-lion-20260911", "kind": "user-design-reference", "title": "用户指定的狮面约柜设计参考", "receivedAt": "2026-09-11", "localAsset": "assets/evidence/user-ark-lion-reference.png", "sourceCopy": "assets-source/references/ark-lion-user-reference.png", "evidenceTier": "t3", "rights": "用户提供；原作者与授权范围未核实，仅用于本项目本地设计核对，公开发行前须完成权利核验。", "boundary": "现代设计图；原图中的历史准确性标题不作为事实认证，非约柜实物或古代图像。" }
+    { "id": "user-ark-lion-20260911", "kind": "user-design-reference", "title": "用户指定的狮面约柜设计参考", "receivedAt": "2026-09-11", "localAsset": "assets/evidence/user-ark-lion-reference.png", "sourceCopy": "assets-source/references/ark-lion-user-reference.png", "evidenceTier": "t3", "rights": "用户提供，并已在本会话确认可供本项目公开展示；不据此授予第三方开放再使用许可。", "boundary": "现代设计图；原图中的历史准确性标题不作为事实认证，非约柜实物或古代图像。" }
   ],
   "sources": [
     { "id": "ex25", "title": "出埃及记 25:10–22 · KJV 经文核对", "url": "https://www.biblegateway.com/passage/?search=Exodus+25%3A10-22&version=KJV" },

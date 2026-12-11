@@ -257,8 +257,8 @@ button { color: inherit; }
 .source-card.is-visible { opacity: 1; transform: translateX(0); }
 
 .source-image-wrap { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #29241d; }
-.source-image-wrap::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 -42px 40px rgba(10, 8, 6, 0.28); pointer-events: none; }
-.source-image-wrap img { width: 100%; height: 100%; display: block; object-fit: cover; filter: saturate(0.86) contrast(1.03); }
+.source-image-wrap::after { content: none; }
+.source-image-wrap img { width: 100%; height: 100%; display: block; object-fit: contain; filter: none; }
 .source-image-wrap span,
 .source-dialog-kind {
   padding: 4px 8px;
@@ -561,4 +561,85 @@ body[data-view="exhibit"] .brand { pointer-events:auto; }
   .exhibit-caption h2 { font-size:22px; }
   .exhibit-context,.exhibit-controls { display:none; }
   .exhibit-comparison { top:auto; bottom:10px; }
+}
+
+/* Museum navigation: retain the scene underneath a keyboard-accessible directory. */
+:where(button, a):focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 4px; }
+.top-actions .visitor-action { border-color: #d8ae6459; color: var(--gold-bright); }
+body[data-view="exhibit"] .top-actions { display: flex; pointer-events: auto; }
+body[data-view="exhibit"] .top-actions > :not(.visitor-action) { display: none; }
+.directory-dialog { width: min(900px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 28px 32px; overflow: auto; border-top: 2px solid var(--gold); }
+.directory-heading { position: sticky; top: -28px; z-index: 2; display: flex; align-items: start; justify-content: space-between; gap: 16px; margin: -1px -1px 12px; padding: 12px 0; background: #17140ff5; }
+.directory-heading .eyebrow { margin: 0 0 11px; font-size: 9px; }
+.directory-heading h2 { margin: 0; font: 500 clamp(25px,3.3vw,36px)/1.35 "Songti SC",serif; letter-spacing: .04em; }
+.directory-close { width: 40px; height: 40px; flex: 0 0 40px; border: 1px solid var(--line); background: #fff7e408; color: var(--paper); font-size: 26px; cursor: pointer; }
+.directory-dialog #directory-description { margin: 0 0 20px; font-size: 12px; color: #bfb5a5; }
+.directory-progress { display: flex; flex-wrap: wrap; gap: 9px; justify-content: space-between; margin-bottom: 22px; font-size: 11px; color: var(--gold-bright); }
+#directory-current { color: var(--paper-soft); }
+.directory-progress progress { width: 100%; height: 3px; border: 0; background: #f2eadc1c; color: var(--gold); accent-color: var(--gold); }
+.directory-progress progress::-webkit-progress-bar { background: #f2eadc1c; }
+.directory-progress progress::-webkit-progress-value { background: var(--gold); }
+.directory-progress progress::-moz-progress-bar { background: var(--gold); }
+.orientation-map { padding: 16px 18px 12px; border: 1px solid #bca47840; background: linear-gradient(130deg,#a88a4e0d,#fff7e403); }
+.map-north { text-align: center; color: #bbaf97; font-size: 10px; letter-spacing: .16em; }
+.map-axis { display: flex; justify-content: space-between; margin: 9px 0; color: var(--gold-bright); font-size: 11px; }
+.map-axis span:nth-child(2) { color: #b0a490; font-size: 10px; }
+.map-zones { display: grid; grid-template-columns: 1fr 1.4fr 1.5fr .85fr; border: 1px solid #bca47870; }
+.map-zones button { min-height: 91px; display: grid; gap: 6px; align-content: center; padding: 12px 6px; border: 0; border-right: 1px solid #bca47870; background: #fff5dd04; text-align: center; cursor: pointer; }
+.map-zones button:first-child { background: #ae854a1a; }
+.map-zones button:last-child { border-right: 0; background: #a7846826; }
+.map-zones button:hover { background: #d8ae642e; }
+.map-zones small { color: #9d917e; font-size: 9px; }
+.map-zones strong { color: #f0dfbe; font: 500 19px/1.4 "Songti SC",serif; }
+.map-zones span { color: #aaa08f; font-size: 10px; }
+.orientation-map p { margin: 12px 0 0; color: #9c9385; font-size: 10px; line-height: 1.75; }
+.directory-stations { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 18px 24px; margin-top: 24px; }
+.directory-stations h3 { margin: 0 0 10px; color: #d8bd89; font-size: 11px; font-weight: 500; letter-spacing: .1em; }
+.directory-entries { display: grid; gap: 5px; }
+.directory-entries button { display: grid; grid-template-columns: 28px 1fr auto; gap: 4px 8px; width: 100%; min-height: 62px; padding: 11px 12px; border: 1px solid #f2eadc13; background: #fff7e405; color: var(--paper); text-align: left; cursor: pointer; }
+.directory-entries button:hover { border-color: #d8ae6470; background: #d8ae6410; }
+.directory-entries button[aria-current] { border-color: var(--gold); background: #d8ae6419; }
+.directory-entries .station-number { grid-row: span 2; align-self: center; color: #a18b64; font: 11px/1.5 monospace; }
+.directory-entries strong { font-size: 13px; font-weight: 500; }
+.directory-entries small { grid-column: 2; color: #8c8376; font-size: 10px; }
+.directory-entries .station-state { grid-column: 3; grid-row: 1 / span 2; align-self: center; color: #998d78; font-size: 10px; }
+.directory-entries button[data-visited="true"] .station-state { color: #a8bc96; }
+.directory-entries button[aria-current] .station-state { color: var(--gold-bright); }
+.directory-dialog .directory-evidence { padding-top: 18px; margin: 20px 0 0; border-top: 1px solid var(--line); color: #9e9484; font-size: 10px; line-height: 1.8; }
+.restore-ui { position: absolute; z-index: 30; top: max(20px,env(safe-area-inset-top)); right: max(20px,env(safe-area-inset-right)); min-height: 42px; padding: 10px 14px; border: 1px solid #dec19070; background: #17140fbf; color: #e5d7bf; backdrop-filter: blur(12px); cursor: pointer; pointer-events: auto; font-size: 12px; }
+.restore-ui kbd { margin-left: 8px; color: #a89a84; font-size: 9px; }
+.restore-ui[hidden] { display: none; }
+body[data-focus="true"] :is(.topbar,#hero-copy,#tour-panel,#source-card,#station-rail,.scene-hud,#walk-guide,#walk-help,#exhibit-hud,.toast) { display: none !important; }
+body[data-focus="true"] #app-shell::after { opacity: 0; }
+.exhibit-bottom { width: min(580px,calc(100vw - 32px)); min-width: 0; }
+.exhibit-details { display: flex; justify-content: center; flex-wrap: wrap; gap: 5px; margin-bottom: 9px; }
+.exhibit-bottom .exhibit-details button { min-height: 34px; margin: 0; padding: 6px 10px; border-color: #bba47b55; color: #d7c7ad; background: #1d1813bd; font-size: 11px; }
+.exhibit-bottom .exhibit-details button[aria-pressed="true"] { color: #211a11; background: #dcc08d; border-color: #dcc08d; }
+.exhibit-detail-caption { min-height: 2.8em; max-width: 510px; margin: 0 auto 9px; color: #cfb88f; font-size: 11px; line-height: 1.5; text-wrap: balance; text-shadow: 0 2px 5px #120d08; }
+@media (max-width:760px) {
+  .top-actions .visitor-action { padding: 0 8px; }
+  .top-actions .visitor-action span { display: inline; font-size: 11px; }
+  .topbar { padding: 0 12px; }
+  .brand { gap: 8px; }
+  .brand-mark { width: 27px; height: 27px; }
+  .directory-dialog { width: calc(100vw - 20px); max-height: calc(100dvh - 20px); padding: 15px; }
+  .directory-heading { top: -15px; padding: 10px 0; gap: 6px; }
+  .directory-heading .eyebrow { font-size: 7px; letter-spacing: .16em; }
+  .directory-heading h2 { font-size: 26px; }
+  .directory-stations { grid-template-columns: 1fr; gap: 18px; margin-top: 20px; }
+  .orientation-map { padding: 12px 10px; }
+  .map-zones { grid-template-columns: 1fr 1.15fr 1.1fr .8fr; }
+  .map-zones button { min-height: 83px; padding: 8px 3px; }
+  .map-zones strong { font-size: 16px; }
+  .map-zones span { font-size: 9px; line-height: 1.5; }
+  .map-axis span:nth-child(2) { font-size: 9px; }
+  .exhibit-bottom .exhibit-details button { padding: 6px 8px; font-size: 10px; }
+  .exhibit-detail-caption { font-size: 10px; margin-bottom: 7px; }
+  .exhibit-context { font-size: 10px; }
+  .restore-ui { top: max(14px,env(safe-area-inset-top)); right: 14px; }
+}
+@media (max-width:360px) { .brand-mark { display: none; } }
+@media (max-height:530px) {
+  .exhibit-detail-caption { min-height: 0; max-width: 420px; margin-bottom: 6px; font-size: 10px; }
+  .exhibit-details { margin-bottom: 5px; }
 }

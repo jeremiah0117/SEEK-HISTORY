@@ -36,7 +36,7 @@ import { CUBIT, STATIONS } from "./content";
 import { createMaterials, type MishkanMaterials } from "./materials";
 import { ARK_GEOMETRY, headingFromScene, RECONSTRUCTION, SANCTUARY } from "./domain/geometry-contract";
 import { createWalk } from "./walk";
-import { createArkDisplay } from "./ark-display";
+import { createArkDisplay, type ArkView } from "./ark-display";
 import { createHanging } from "./drapery";
 import { makeDistantLandscape } from "./landscape";
 
@@ -46,6 +46,7 @@ export interface WorldController {
   camera: ArcRotateCamera;
   startWalk: (resume?: boolean) => void;
   inspectArk: () => boolean;
+  setArkView: (view: ArkView) => void;
   setWalkPaused: (paused: boolean) => void;
   setWalkInput: (strafe: number, forward: number) => void;
   goToStation: (index: number) => void;
@@ -1086,9 +1087,18 @@ export async function createWorld(canvas: HTMLCanvasElement, initialProfile: Ren
   const materials = createMaterials(scene);
   report(48, "按经文比例搭建会幕与营寨…");
   const build = buildWorld(scene, materials, initialProfile);
-  await loadAuthoredTabernacleShell(scene, materials, build, report);
-  await loadCc0EnvironmentRocks(scene, initialProfile, build, report);
-  const authoredArkReady = await loadAuthoredArk(scene, build, report);
+  // Independent GLB assets share the scene, but do not depend on one another.
+  // Keep the progress monotonic while each loader retains its own fallback.
+  let assetProgress = 48;
+  const assetReport: ProgressReporter = (progress, status) => {
+    assetProgress = Math.max(assetProgress, progress);
+    report(assetProgress, status);
+  };
+  const [, , authoredArkReady] = await Promise.all([
+    loadAuthoredTabernacleShell(scene, materials, build, assetReport),
+    loadCc0EnvironmentRocks(scene, initialProfile, build, assetReport),
+    loadAuthoredArk(scene, build, assetReport),
+  ]);
   canvas.dataset.arkAsset = authoredArkReady ? "authored-ready" : "procedural-fallback";
   const walk = createWalk(scene, canvas);
   const arkDisplay = createArkDisplay(scene, camera);
@@ -1313,7 +1323,14 @@ export async function createWorld(canvas: HTMLCanvasElement, initialProfile: Ren
     camera.attachControl(canvas, true);
     build.incenseSmoke.stop();
     build.incenseSmoke.reset();
+    canvas.dataset.exhibitReady = "false";
     arkDisplay.enter();
+    // Entering the studio swaps reflection textures and shadow shader variants.
+    // Expose actual readiness so visual capture does not record a partial frame.
+    void scene.whenReadyAsync().then(() => {
+      if (mode === "exhibit" && !scene.isDisposed) canvas.dataset.exhibitReady = "true";
+    });
+    canvas.dataset.arkView = "overall";
     proximityStation = arkIndex;
     proximityListener(arkIndex);
     return true;
@@ -1407,6 +1424,11 @@ export async function createWorld(canvas: HTMLCanvasElement, initialProfile: Ren
     camera,
     startWalk,
     inspectArk,
+    setArkView: (view) => {
+      if (mode !== "exhibit") return;
+      arkDisplay.focus(view);
+      canvas.dataset.arkView = view;
+    },
     setWalkPaused: walk.pause,
     setWalkInput: walk.input,
     goToStation,

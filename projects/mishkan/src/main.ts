@@ -23,6 +23,18 @@ const toast = required<HTMLElement>("#toast");
 const infoDialog = required<HTMLDialogElement>("#info-dialog");
 const sourceCard = required<HTMLElement>("#source-card");
 const sourceDialog = required<HTMLDialogElement>("#source-dialog");
+const directoryDialog = required<HTMLDialogElement>("#directory-dialog");
+const visitStorageKey = "mishkan.visited-stations.v1";
+const visitedStations = new Set<string>();
+try {
+  const saved: unknown = JSON.parse(sessionStorage.getItem(visitStorageKey) ?? "[]");
+  if (Array.isArray(saved)) for (const key of saved) {
+    if (typeof key === "string" && STATIONS.some(station => station.key === key)) visitedStations.add(key);
+  }
+} catch { /* Storage may be unavailable in private or embedded browsers. */ }
+let focusedView = false;
+let focusOrigin: HTMLElement | null = null;
+const focusChrome = Array.from(document.querySelectorAll<HTMLElement>(".topbar, #hero-copy, #tour-panel, #source-card, #station-rail, .scene-hud, #walk-guide, #walk-help, #exhibit-hud"));
 
 let world: WorldController;
 let selectedStation = -1;
@@ -44,6 +56,104 @@ function setView(next: typeof view) {
   required<HTMLButtonElement>("#btn-veil-exhibit").hidden = next !== "walk" || nearbyStation !== veilIndex;
   required<HTMLButtonElement>("#btn-cutaway").disabled = next !== "orbit";
   updateViewUrl(next);
+  updateDirectory();
+}
+
+function updateDirectory(): void {
+  required<HTMLElement>("#visit-progress").textContent = `本次已看 ${visitedStations.size} / ${STATIONS.length}`;
+  required<HTMLProgressElement>("#visit-meter").value = visitedStations.size;
+  const current = view === "exhibit" ? arkIndex : view === "walk" ? nearbyStation : selectedStation;
+  required<HTMLElement>("#directory-current").textContent = current !== null && current >= 0
+    ? `当前 · ${STATIONS[current].name}` : view === "walk" ? "步行参观中" : "全景观察";
+  for (const button of document.querySelectorAll<HTMLButtonElement>("[data-directory-station]")) {
+    const key = button.dataset.directoryStation!;
+    const visited = visitedStations.has(key);
+    const isCurrent = current !== null && current >= 0 && STATIONS[current].key === key;
+    button.dataset.visited = String(visited);
+    if (isCurrent) button.setAttribute("aria-current", "location");
+    else button.removeAttribute("aria-current");
+    button.querySelector<HTMLElement>(".station-state")!.textContent = isCurrent ? "当前" : visited ? "已看" : "探索 →";
+  }
+}
+
+function markVisited(index: number): void {
+  visitedStations.add(STATIONS[index].key);
+  try { sessionStorage.setItem(visitStorageKey, JSON.stringify([...visitedStations])); } catch { /* In-memory progress still works. */ }
+  updateDirectory();
+}
+
+function setFocusedView(next: boolean): void {
+  if (next && (infoDialog.open || sourceDialog.open || directoryDialog.open)) return;
+  if (next) focusOrigin = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  focusedView = next;
+  document.body.dataset.focus = String(next);
+  for (const element of focusChrome) element.inert = next;
+  required<HTMLButtonElement>("#btn-focus").ariaPressed = String(next);
+  required<HTMLButtonElement>("#btn-restore-ui").hidden = !next;
+  if (next) canvas.focus({ preventScroll: true });
+  else if (focusOrigin?.isConnected && focusOrigin.getClientRects().length) focusOrigin.focus({ preventScroll: true });
+  else canvas.focus({ preventScroll: true });
+}
+
+function openDirectory(): void {
+  if (focusedView || infoDialog.open || sourceDialog.open) return;
+  updateDirectory();
+  if (view === "walk") world.setWalkPaused(true);
+  directoryDialog.showModal();
+}
+
+function buildDirectory(): void {
+  const groups = [
+    { title: "01 · 东面与外院", keys: ["courtyard", "gate", "altar", "laver"] },
+    { title: "02 · 帐幕与圣所", keys: ["tent-door", "menorah", "table", "incense", "veil"] },
+    { title: "03 · 至圣所", keys: ["ark"] },
+    { title: "04 · 织物与服饰", keys: ["coverings", "priest"] },
+  ];
+  const container = required<HTMLElement>("#directory-stations");
+  for (const group of groups) {
+    const section = document.createElement("section");
+    const heading = document.createElement("h3");
+    heading.textContent = group.title;
+    section.append(heading);
+    const entries = document.createElement("div");
+    entries.className = "directory-entries";
+    for (const key of group.keys) {
+      const index = STATIONS.findIndex(station => station.key === key);
+      if (index < 0) continue;
+      const station = STATIONS[index];
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.directoryStation = key;
+      const number = document.createElement("span");
+      number.className = "station-number";
+      number.textContent = String(index + 1).padStart(2, "0");
+      const title = document.createElement("strong");
+      title.textContent = station.name;
+      const reference = document.createElement("small");
+      reference.textContent = station.verse.ref;
+      const state = document.createElement("span");
+      state.className = "station-state";
+      button.append(number, title, reference, state);
+      button.addEventListener("click", () => {
+        directoryDialog.close();
+        openStation(index);
+        required<HTMLButtonElement>("#btn-close-tour").focus({ preventScroll: true });
+      });
+      entries.append(button);
+    }
+    section.append(entries);
+    container.append(section);
+  }
+  for (const button of document.querySelectorAll<HTMLButtonElement>("[data-map-station]")) {
+    button.addEventListener("click", () => {
+      const index = STATIONS.findIndex(station => station.key === button.dataset.mapStation);
+      if (index < 0) return;
+      directoryDialog.close();
+      openStation(index);
+      required<HTMLButtonElement>("#btn-close-tour").focus({ preventScroll: true });
+    });
+  }
+  updateDirectory();
 }
 
 function updateViewUrl(next: typeof view) {
@@ -77,9 +187,10 @@ function inspectArk() {
   hero.classList.add("is-hidden");
   setView("exhibit");
   showHistoricalReference(arkIndex);
+  selectArkDetail("overall");
   required<HTMLElement>("#exhibit-context").textContent = canvas.dataset.arkAsset === "procedural-fallback"
     ? "当前显示简化模型。重新载入可再试狮面精模。"
-    : "狮面基路伯依本项目设计图复原";
+    : "狮面基路伯 · 用户设计 T3（经文未指定狮面）";
   const comparison = STATIONS[arkIndex].historical.related;
   required<HTMLButtonElement>("#btn-exhibit-comparison").hidden = !comparison;
   if (comparison) {
@@ -110,8 +221,21 @@ const showToast = (message: string) => {
   toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 2200);
 };
 
+function showLicense(selector: string, text: string, url?: string): void {
+  const element = required<HTMLElement>(selector);
+  element.replaceChildren(document.createTextNode(text));
+  if (!url) return;
+  const link = document.createElement("a");
+  link.href = url;
+  link.target = "_blank";
+  link.rel = "noreferrer";
+  link.textContent = " 许可条款 ↗";
+  element.append(link);
+}
+
 function showHistoricalReference(index: number | null): void {
   nearbyStation = index;
+  if (index !== null && (view === "walk" || view === "exhibit")) markVisited(index);
   required<HTMLButtonElement>("#btn-veil-exhibit").hidden = view !== "walk" || index !== veilIndex;
   if (index === null) {
     sourceCard.hidden = true;
@@ -137,12 +261,12 @@ function showHistoricalReference(index: number | null): void {
   required<HTMLElement>("#source-date").textContent = `${source.date} · ${source.repository}`;
   required<HTMLElement>("#source-relation").textContent = source.relation;
   required<HTMLElement>("#source-caution").textContent = source.caution;
-  required<HTMLElement>("#source-license").textContent = source.license;
+  showLicense("#source-license", source.license, source.licenseUrl);
   const sourceLink = required<HTMLAnchorElement>("#source-link");
   sourceLink.href = source.sourceUrl;
   sourceLink.textContent = source.kind === "design-reference" ? "查看设计原图 ↗" : "查看资料原页 ↗";
-  // The supplied concept sheet is portrait: keep every annotation visible.
-  image.style.objectFit = source.kind === "design-reference" ? "contain" : "cover";
+  // Preserve the complete reference image, including inscriptions and labels.
+  image.style.objectFit = "contain";
   sourceCard.dataset.kind = source.kind;
   sourceCard.hidden = false;
   sourceCard.ariaHidden = "false";
@@ -165,7 +289,7 @@ function showHistoricalReference(index: number | null): void {
   }
   required<HTMLElement>("#source-dialog-relation").textContent = source.relation;
   required<HTMLElement>("#source-dialog-caution").textContent = source.caution;
-  required<HTMLElement>("#source-dialog-license").textContent = source.license;
+  showLicense("#source-dialog-license", source.license, source.licenseUrl);
   const dialogLink = required<HTMLAnchorElement>("#source-dialog-link");
   dialogLink.href = source.sourceUrl;
   dialogLink.textContent = source.kind === "design-reference" ? "打开用户设计原图 ↗" : "打开博物馆 / 资料机构原页 ↗";
@@ -181,7 +305,7 @@ function showHistoricalReference(index: number | null): void {
     required<HTMLElement>("#source-related-relation").textContent = related.relation;
     required<HTMLElement>("#source-related-caution").textContent = related.caution;
     required<HTMLAnchorElement>("#source-related-link").href = related.sourceUrl;
-    required<HTMLElement>("#source-related-license").textContent = related.license;
+    showLicense("#source-related-license", related.license, related.licenseUrl);
     relatedSection.hidden = false;
   } else {
     relatedSection.hidden = true;
@@ -222,6 +346,7 @@ function openStation(index: number): void {
   if (!station || !world) return;
   setView("orbit");
   selectedStation = index;
+  markVisited(index);
   hero.classList.add("is-hidden");
   panel.classList.add("is-open");
   panel.ariaHidden = "false";
@@ -290,6 +415,22 @@ function closeTour(showHero = false): void {
   const url = new URL(location.href);
   url.searchParams.delete("station");
   history.replaceState(null, "", url);
+  updateDirectory();
+}
+
+type ArkDetail = "overall" | "mercy" | "rings" | "lion";
+const arkDetails: Record<ArkDetail, string> = {
+  overall: "柜体长宽高为 5:3:3（出 25:10）；肘的米制换算为工程暂定。",
+  mercy: "双翼向上遮掩施恩座（出 25:20）；羽片细节为艺术演绎。",
+  rings: "四环与杠见出 25:12–15；环的准确高度有解释差异。",
+  lion: "狮面来自用户设计图，属 T3 艺术设计；经文未指定基路伯为狮面。",
+};
+function selectArkDetail(detail: ArkDetail): void {
+  world.setArkView(detail);
+  required<HTMLElement>("#exhibit-detail-caption").textContent = arkDetails[detail];
+  for (const button of document.querySelectorAll<HTMLButtonElement>("[data-ark-detail]")) {
+    button.ariaPressed = String(button.dataset.arkDetail === detail);
+  }
 }
 
 function stepStation(direction: number): void {
@@ -308,12 +449,21 @@ function cycleQuality(): void {
 }
 
 function bindUi(): void {
+  buildDirectory();
+  required<HTMLButtonElement>("#btn-directory").addEventListener("click", openDirectory);
+  required<HTMLButtonElement>("#btn-close-directory").addEventListener("click", () => directoryDialog.close());
+  directoryDialog.addEventListener("click", event => { if (event.target === directoryDialog) directoryDialog.close(); });
+  required<HTMLButtonElement>("#btn-focus").addEventListener("click", () => setFocusedView(!focusedView));
+  required<HTMLButtonElement>("#btn-restore-ui").addEventListener("click", () => setFocusedView(false));
+  for (const button of document.querySelectorAll<HTMLButtonElement>("[data-ark-detail]")) {
+    button.addEventListener("click", () => selectArkDetail(button.dataset.arkDetail as ArkDetail));
+  }
   required<HTMLButtonElement>("#btn-walk").addEventListener("click", () => startWalk());
   required<HTMLButtonElement>("#btn-leave-walk").addEventListener("click", returnHome);
   for (const id of ["#btn-open-exhibit", "#btn-tour-exhibit", "#btn-veil-exhibit"])
     required<HTMLButtonElement>(id).addEventListener("click", inspectArk);
   required<HTMLButtonElement>("#btn-exhibit-return").addEventListener("click", leaveExhibit);
-  required<HTMLButtonElement>("#btn-exhibit-reset").addEventListener("click", () => world.inspectArk());
+  required<HTMLButtonElement>("#btn-exhibit-reset").addEventListener("click", () => selectArkDetail("overall"));
   required<HTMLButtonElement>("#btn-exhibit-evidence").addEventListener("click", () => {
     sourceDialog.showModal();
     sourceDialog.scrollTop = 0;
@@ -364,8 +514,8 @@ function bindUi(): void {
       sourceDialog.scrollTop = 0;
     }
   });
-  for (const dialog of [infoDialog, sourceDialog]) dialog.addEventListener("close", () => {
-    if (view === "walk" && !sourceDialog.open && !infoDialog.open) {
+  for (const dialog of [infoDialog, sourceDialog, directoryDialog]) dialog.addEventListener("close", () => {
+    if (view === "walk" && !sourceDialog.open && !infoDialog.open && !directoryDialog.open) {
       world.setWalkPaused(false);
       canvas.focus({ preventScroll: true });
     }
@@ -378,8 +528,18 @@ function bindUi(): void {
     if (event.target === sourceDialog) sourceDialog.close();
   });
   addEventListener("keydown", (event) => {
-    if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement) return;
-    if (infoDialog.open || sourceDialog.open) return;
+    if (event.altKey || event.ctrlKey || event.metaKey || event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement || (event.target instanceof HTMLElement && event.target.isContentEditable)) return;
+    if (infoDialog.open || sourceDialog.open || directoryDialog.open) return;
+    if (event.code === "KeyH" && !event.repeat) {
+      event.preventDefault();
+      setFocusedView(!focusedView);
+      return;
+    }
+    if (focusedView) {
+      if (event.key === "Escape") { event.preventDefault(); setFocusedView(false); }
+      return;
+    }
+    if (event.code === "KeyM" && !event.repeat) { event.preventDefault(); openDirectory(); return; }
     if (view !== "orbit" && event.key === "Escape") {
       if (view === "walk") returnHome(); else leaveExhibit();
       return;
