@@ -1,0 +1,30 @@
+{
+  "name": "mishkan-realistic-3d",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "assets:build": "bash tools/build-assets.sh",
+    "assets:ark": "bash tools/build-ark.sh",
+    "assets:fetch-cc0": "bash tools/fetch-cc0-assets.sh",
+    "assets:fetch-evidence": "node tools/fetch-evidence-images.mjs",
+    "test:smoke": "playwright test",
+    "test:contracts": "playwright test --config playwright.contracts.config.ts",
+    "verify": "npm run build && npm run test:smoke"
+  },
+  "dependencies": {
+    "@babylonjs/core": "9.23.0",
+    "@babylonjs/loaders": "9.23.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "4.5.0",
+    "@playwright/test": "1.62.1",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "sharp": "^0.35.4",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  }
+}

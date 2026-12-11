@@ -1,0 +1,466 @@
+import "./style.css";
+import { detectQuality, QUALITY_PROFILES, type QualityLevel } from "./config";
+import { STATIONS, TIER_LABEL } from "./content";
+import { createWorld, type WorldController } from "./scene";
+import { claimsForStation, RECONSTRUCTION } from "./domain/geometry-contract";
+
+function required<T extends Element>(selector: string): T {
+  const element = document.querySelector<T>(selector);
+  if (!element) throw new Error(`Missing UI element: ${selector}`);
+  return element;
+}
+
+const canvas = required<HTMLCanvasElement>("#render-canvas");
+const loading = required<HTMLElement>("#loading-screen");
+const loadingProgress = required<HTMLElement>("#loading-progress");
+const loadingStatus = required<HTMLElement>("#loading-status");
+const hero = required<HTMLElement>("#hero-copy");
+const panel = required<HTMLElement>("#tour-panel");
+const stationRail = required<HTMLElement>("#station-rail");
+const runtimeLabel = required<HTMLElement>("#runtime-label");
+const qualityLabel = required<HTMLElement>("#quality-label");
+const toast = required<HTMLElement>("#toast");
+const infoDialog = required<HTMLDialogElement>("#info-dialog");
+const sourceCard = required<HTMLElement>("#source-card");
+const sourceDialog = required<HTMLDialogElement>("#source-dialog");
+
+let world: WorldController;
+let selectedStation = -1;
+let toastTimer = 0;
+let nearbyStation: number | null = null;
+let compassVisible = true;
+let view: "orbit" | "walk" | "exhibit" = "orbit";
+let exhibitOrigin: "walk" | "station" | "home" = "home";
+const arkIndex = STATIONS.findIndex(station => station.key === "ark");
+const veilIndex = STATIONS.findIndex(station => station.key === "veil");
+
+function setView(next: typeof view) {
+  view = next;
+  document.body.dataset.view = next;
+  required<HTMLElement>("#walk-guide").hidden = next !== "walk";
+  required<HTMLElement>("#walk-help").hidden = next !== "walk";
+  required<HTMLElement>("#walk-stick").hidden = next !== "walk";
+  required<HTMLElement>("#exhibit-hud").hidden = next !== "exhibit";
+  required<HTMLButtonElement>("#btn-veil-exhibit").hidden = next !== "walk" || nearbyStation !== veilIndex;
+  required<HTMLButtonElement>("#btn-cutaway").disabled = next !== "orbit";
+  updateViewUrl(next);
+}
+
+function updateViewUrl(next: typeof view) {
+  const url = new URL(location.href);
+  if (next === "orbit") url.searchParams.delete("view");
+  else { url.searchParams.set("view", next); url.searchParams.delete("station"); }
+  history.replaceState(null, "", url);
+}
+
+function startWalk(resume = false) {
+  closeTour();
+  hero.classList.add("is-hidden");
+  showHistoricalReference(null);
+  setView("walk");
+  if (resume) {
+    required<HTMLElement>("#walk-place").textContent = STATIONS[veilIndex].name;
+    required<HTMLElement>("#walk-route").textContent = "在此查看内幔织物或进入约柜数字展柜。";
+  } else {
+    required<HTMLElement>("#walk-place").textContent = "东面院门";
+    required<HTMLElement>("#walk-route").textContent = "向西穿过门帘，沿院内通道前行。";
+  }
+  world.startWalk(resume);
+  syncCutawayButton();
+  canvas.focus({ preventScroll: true });
+}
+
+function inspectArk() {
+  if (!world.inspectArk()) return;
+  exhibitOrigin = view === "walk" ? "walk" : selectedStation === arkIndex ? "station" : "home";
+  closeTour();
+  hero.classList.add("is-hidden");
+  setView("exhibit");
+  showHistoricalReference(arkIndex);
+  required<HTMLElement>("#exhibit-context").textContent = canvas.dataset.arkAsset === "procedural-fallback"
+    ? "当前显示简化模型。重新载入可再试狮面精模。"
+    : "狮面基路伯依本项目设计图复原";
+  const comparison = STATIONS[arkIndex].historical.related;
+  required<HTMLButtonElement>("#btn-exhibit-comparison").hidden = !comparison;
+  if (comparison) {
+    required<HTMLImageElement>("#exhibit-comparison-img").src = comparison.image;
+    required<HTMLElement>("#exhibit-comparison-title").textContent = comparison.title;
+  }
+  required<HTMLButtonElement>("#btn-exhibit-return").textContent = exhibitOrigin === "walk" ? "返回幔前" : exhibitOrigin === "station" ? "返回导览" : "返回全景";
+}
+
+function leaveExhibit() {
+  if (exhibitOrigin === "walk") startWalk(true);
+  else if (exhibitOrigin === "station") openStation(arkIndex);
+  else returnHome();
+}
+
+function returnHome() {
+  setView("orbit");
+  closeTour(true);
+  showHistoricalReference(null);
+  world.overview();
+  syncCutawayButton();
+}
+
+const showToast = (message: string) => {
+  window.clearTimeout(toastTimer);
+  toast.textContent = message;
+  toast.classList.add("is-visible");
+  toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 2200);
+};
+
+function showHistoricalReference(index: number | null): void {
+  nearbyStation = index;
+  required<HTMLButtonElement>("#btn-veil-exhibit").hidden = view !== "walk" || index !== veilIndex;
+  if (index === null) {
+    sourceCard.hidden = true;
+    sourceCard.ariaHidden = "true";
+    sourceCard.classList.remove("is-visible");
+    if (sourceDialog.open) sourceDialog.close();
+    return;
+  }
+
+  const { historical: source, verse } = STATIONS[index];
+  if (view === "walk") {
+    const station = STATIONS[index];
+    required<HTMLElement>("#walk-place").textContent = station.name;
+    required<HTMLElement>("#walk-route").textContent = station.key === "veil" ? "在此查看内幔织物或进入约柜数字展柜。"
+      : station.interior ? "沿圣所走向西侧内幔。" : station.key === "gate" ? "向西穿过门帘，沿院内通道前行。"
+      : "绕过器物，走向西侧帐幕门帘。";
+  }
+  const image = required<HTMLImageElement>("#source-image");
+  image.src = source.image;
+  image.alt = `${source.title}，${source.repository}`;
+  required<HTMLElement>("#source-kind").textContent = source.kindLabel;
+  required<HTMLElement>("#source-title").textContent = source.title;
+  required<HTMLElement>("#source-date").textContent = `${source.date} · ${source.repository}`;
+  required<HTMLElement>("#source-relation").textContent = source.relation;
+  required<HTMLElement>("#source-caution").textContent = source.caution;
+  required<HTMLElement>("#source-license").textContent = source.license;
+  const sourceLink = required<HTMLAnchorElement>("#source-link");
+  sourceLink.href = source.sourceUrl;
+  sourceLink.textContent = source.kind === "design-reference" ? "查看设计原图 ↗" : "查看资料原页 ↗";
+  // The supplied concept sheet is portrait: keep every annotation visible.
+  image.style.objectFit = source.kind === "design-reference" ? "contain" : "cover";
+  sourceCard.dataset.kind = source.kind;
+  sourceCard.hidden = false;
+  sourceCard.ariaHidden = "false";
+  requestAnimationFrame(() => sourceCard.classList.add("is-visible"));
+
+  const dialogImage = required<HTMLImageElement>("#source-dialog-image");
+  dialogImage.src = source.image;
+  dialogImage.alt = image.alt;
+  required<HTMLElement>("#source-dialog-kind").textContent = source.kindLabel;
+  required<HTMLElement>("#source-dialog-title").textContent = source.title;
+  required<HTMLElement>("#source-dialog-date").textContent = `${source.date} · ${source.repository}`;
+  required<HTMLElement>("#source-dialog-scripture").textContent = `经文节意 · ${verse.ref}`;
+  required<HTMLElement>("#source-dialog-excerpt").textContent = verse.text;
+  const chapter = /^(出埃及记|利未记) (\d+):/.exec(verse.ref);
+  const scriptureLink = required<HTMLAnchorElement>("#source-scripture-link");
+  scriptureLink.hidden = !chapter;
+  if (chapter) {
+    const book = chapter[1] === "利未记" ? "leviticus" : "exodus";
+    scriptureLink.href = `https://bible.usccb.org/bible/${book}/${chapter[2]}`;
+  }
+  required<HTMLElement>("#source-dialog-relation").textContent = source.relation;
+  required<HTMLElement>("#source-dialog-caution").textContent = source.caution;
+  required<HTMLElement>("#source-dialog-license").textContent = source.license;
+  const dialogLink = required<HTMLAnchorElement>("#source-dialog-link");
+  dialogLink.href = source.sourceUrl;
+  dialogLink.textContent = source.kind === "design-reference" ? "打开用户设计原图 ↗" : "打开博物馆 / 资料机构原页 ↗";
+
+  const relatedSection = required<HTMLElement>("#source-dialog-related");
+  if (source.related) {
+    const related = source.related;
+    const relatedImage = required<HTMLImageElement>("#source-related-image");
+    relatedImage.src = related.image;
+    relatedImage.alt = `${related.title}，${related.repository}`;
+    required<HTMLElement>("#source-related-title").textContent = related.title;
+    required<HTMLElement>("#source-related-date").textContent = `${related.date} · ${related.repository}`;
+    required<HTMLElement>("#source-related-relation").textContent = related.relation;
+    required<HTMLElement>("#source-related-caution").textContent = related.caution;
+    required<HTMLAnchorElement>("#source-related-link").href = related.sourceUrl;
+    required<HTMLElement>("#source-related-license").textContent = related.license;
+    relatedSection.hidden = false;
+  } else {
+    relatedSection.hidden = true;
+  }
+}
+
+const railButtons = STATIONS.map((station, index) => {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.ariaLabel = `${index + 1}. ${station.name}`;
+  button.title = `${index + 1}. ${station.name}`;
+  button.addEventListener("click", () => openStation(index));
+  stationRail.append(button);
+  return button;
+});
+
+function syncCutawayButton(): void {
+  const button = required<HTMLButtonElement>("#btn-cutaway");
+  button.ariaPressed = String(world.getCutaway());
+}
+
+function updateCompass(degrees: number, label: string): void {
+  required<HTMLElement>("#compass-ring").style.transform = `rotate(${-degrees}deg)`;
+  required<HTMLElement>("#compass-heading").textContent = `朝向${label} · ${String(Math.round(degrees)).padStart(3, "0")}°`;
+}
+
+function toggleCompass(): void {
+  compassVisible = !compassVisible;
+  const widget = required<HTMLElement>("#compass-widget");
+  const button = required<HTMLButtonElement>("#btn-compass");
+  widget.hidden = !compassVisible;
+  button.ariaPressed = String(compassVisible);
+  showToast(compassVisible ? "指南针已显示：院门朝东" : "指南针已隐藏");
+}
+
+function openStation(index: number): void {
+  const station = STATIONS[index];
+  if (!station || !world) return;
+  setView("orbit");
+  selectedStation = index;
+  hero.classList.add("is-hidden");
+  panel.classList.add("is-open");
+  panel.ariaHidden = "false";
+  required<HTMLElement>("#tour-index").textContent = `${String(index + 1).padStart(2, "0")} / ${String(STATIONS.length).padStart(2, "0")}`;
+  required<HTMLElement>("#tour-title").textContent = station.name;
+  required<HTMLElement>("#tour-desc").textContent = station.description;
+  required<HTMLElement>("#tour-verse").innerHTML = `${station.verse.text}<cite>${station.verse.ref}</cite>`;
+  const tier = required<HTMLElement>("#tour-tier");
+  const claims = claimsForStation(station.key);
+  tier.textContent = claims.length ? "经文 T1 · 模型含推断/待修" : TIER_LABEL[station.verse.tier];
+  tier.className = `evidence ${station.verse.tier}`;
+  const note = required<HTMLElement>("#tour-note");
+  note.textContent = station.note;
+  if (claims.length) {
+    const heading = document.createElement("h3");
+    heading.textContent = `分项依据 · 工程草案 ${RECONSTRUCTION.version}`;
+    const list = document.createElement("ul");
+    list.className = "claim-list";
+    const labels: Record<string, string> = { t1: "T1 明文", t2: "T2 复原", t3: "T3 演绎" };
+    const statuses: Record<string, string> = { applied: "已用于原型", partial: "部分实现", "open-defect": "已知待修" };
+    for (const claim of claims) {
+      const item = document.createElement("li");
+      item.dataset.claimId = claim.id;
+      item.dataset.implementation = claim.implementation;
+      const title = document.createElement("strong");
+      const basisLabel = claim.basis === "engineering-assumption" ? "工程暂定" : claim.basis === "translation-question" ? "译法待核" : labels[claim.tier];
+      title.textContent = `${basisLabel} · ${claim.label}`;
+      const text = document.createElement("p");
+      text.textContent = claim.statement;
+      const status = document.createElement("small");
+      status.textContent = `${statuses[claim.implementation]} · ${claim.locator}`;
+      item.append(title, text, status);
+      for (const sourceId of claim.sources) {
+        const source = RECONSTRUCTION.sources.find((entry) => entry.id === sourceId);
+        if (!source) continue;
+        const link = document.createElement("a");
+        link.href = source.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = `相关出处：${source.title} ↗`;
+        item.append(link);
+      }
+      list.append(item);
+    }
+    note.append(heading, list);
+  }
+  note.hidden = true;
+  const noteButton = required<HTMLButtonElement>("#btn-note");
+  required<HTMLButtonElement>("#btn-tour-exhibit").hidden = index !== arkIndex;
+  noteButton.textContent = "复原说明";
+  noteButton.ariaExpanded = "false";
+  railButtons.forEach((button, buttonIndex) => button.classList.toggle("is-active", buttonIndex === index));
+  world.goToStation(index);
+  syncCutawayButton();
+  const url = new URL(location.href);
+  url.searchParams.set("station", station.key);
+  history.replaceState(null, "", url);
+}
+
+function closeTour(showHero = false): void {
+  selectedStation = -1;
+  panel.classList.remove("is-open");
+  panel.ariaHidden = "true";
+  railButtons.forEach((button) => button.classList.remove("is-active"));
+  if (showHero) hero.classList.remove("is-hidden");
+  const url = new URL(location.href);
+  url.searchParams.delete("station");
+  history.replaceState(null, "", url);
+}
+
+function stepStation(direction: number): void {
+  const base = selectedStation < 0 ? (direction > 0 ? -1 : 0) : selectedStation;
+  const next = (base + direction + STATIONS.length) % STATIONS.length;
+  openStation(next);
+}
+
+const qualityOrder: QualityLevel[] = ["high", "balanced", "mobile"];
+function cycleQuality(): void {
+  const current = qualityOrder.indexOf(world.getQuality());
+  const next = qualityOrder[(current + 1) % qualityOrder.length];
+  world.setQuality(next);
+  qualityLabel.textContent = QUALITY_PROFILES[next].label;
+  showToast(`画质已切换为「${QUALITY_PROFILES[next].label}」`);
+}
+
+function bindUi(): void {
+  required<HTMLButtonElement>("#btn-walk").addEventListener("click", () => startWalk());
+  required<HTMLButtonElement>("#btn-leave-walk").addEventListener("click", returnHome);
+  for (const id of ["#btn-open-exhibit", "#btn-tour-exhibit", "#btn-veil-exhibit"])
+    required<HTMLButtonElement>(id).addEventListener("click", inspectArk);
+  required<HTMLButtonElement>("#btn-exhibit-return").addEventListener("click", leaveExhibit);
+  required<HTMLButtonElement>("#btn-exhibit-reset").addEventListener("click", () => world.inspectArk());
+  required<HTMLButtonElement>("#btn-exhibit-evidence").addEventListener("click", () => {
+    sourceDialog.showModal();
+    sourceDialog.scrollTop = 0;
+  });
+  required<HTMLButtonElement>("#btn-exhibit-comparison").addEventListener("click", () => {
+    sourceDialog.showModal();
+    required<HTMLElement>("#source-dialog-related").scrollIntoView({block:"start"});
+  });
+  bindWalkStick();
+  required<HTMLButtonElement>("#btn-start").addEventListener("click", () => openStation(0));
+  required<HTMLButtonElement>("#btn-free").addEventListener("click", () => {
+    hero.classList.add("is-hidden");
+    closeTour(false);
+    world.overview();
+    showToast("自由观察：拖动旋转 · 滚轮或双指缩放");
+  });
+  required<HTMLButtonElement>("#btn-overview").addEventListener("click", returnHome);
+  required<HTMLButtonElement>("#btn-close-tour").addEventListener("click", () => closeTour(false));
+  required<HTMLButtonElement>("#btn-prev").addEventListener("click", () => stepStation(-1));
+  required<HTMLButtonElement>("#btn-next").addEventListener("click", () => stepStation(1));
+  required<HTMLButtonElement>("#btn-note").addEventListener("click", (event) => {
+    const note = required<HTMLElement>("#tour-note");
+    note.hidden = !note.hidden;
+    (event.currentTarget as HTMLButtonElement).textContent = note.hidden ? "复原说明" : "收起说明";
+    (event.currentTarget as HTMLButtonElement).ariaExpanded = String(!note.hidden);
+  });
+  required<HTMLButtonElement>("#btn-cutaway").addEventListener("click", (event) => {
+    world.setCutaway(!world.getCutaway());
+    (event.currentTarget as HTMLButtonElement).ariaPressed = String(world.getCutaway());
+    showToast(world.getCutaway() ? "帐幕南侧已剖开" : "帐幕外层已复原");
+  });
+  required<HTMLButtonElement>("#btn-time").addEventListener("click", (event) => {
+    world.setNight(!world.getNight());
+    (event.currentTarget as HTMLButtonElement).ariaPressed = String(world.getNight());
+    required<HTMLElement>("#btn-time span").textContent = world.getNight() ? "日出" : "黄昏";
+  });
+  required<HTMLButtonElement>("#btn-compass").addEventListener("click", toggleCompass);
+  required<HTMLButtonElement>("#btn-quality").addEventListener("click", cycleQuality);
+  required<HTMLButtonElement>("#btn-info").addEventListener("click", () => {
+    if (view === "walk") world.setWalkPaused(true);
+    infoDialog.showModal();
+  });
+  required<HTMLButtonElement>("#btn-close-info").addEventListener("click", () => infoDialog.close());
+  required<HTMLButtonElement>("#btn-source-detail").addEventListener("click", () => {
+    if (nearbyStation !== null) {
+      if (view === "walk") world.setWalkPaused(true);
+      sourceDialog.showModal();
+      sourceDialog.scrollTop = 0;
+    }
+  });
+  for (const dialog of [infoDialog, sourceDialog]) dialog.addEventListener("close", () => {
+    if (view === "walk" && !sourceDialog.open && !infoDialog.open) {
+      world.setWalkPaused(false);
+      canvas.focus({ preventScroll: true });
+    }
+  });
+  required<HTMLButtonElement>("#btn-close-source").addEventListener("click", () => sourceDialog.close());
+  infoDialog.addEventListener("click", (event) => {
+    if (event.target === infoDialog) infoDialog.close();
+  });
+  sourceDialog.addEventListener("click", (event) => {
+    if (event.target === sourceDialog) sourceDialog.close();
+  });
+  addEventListener("keydown", (event) => {
+    if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement) return;
+    if (infoDialog.open || sourceDialog.open) return;
+    if (view !== "orbit" && event.key === "Escape") {
+      if (view === "walk") returnHome(); else leaveExhibit();
+      return;
+    }
+    if (view === "walk" && event.code === "KeyE" && !event.repeat) {
+      if (nearbyStation === veilIndex) inspectArk();
+      else if (nearbyStation !== null) required<HTMLButtonElement>("#btn-source-detail").click();
+    }
+    if (view === "exhibit" || (view === "walk" && !["g", "t"].includes(event.key.toLowerCase()))) return;
+    if (event.key === "n" || event.key === "N") stepStation(1);
+    if (event.key === "p" || event.key === "P") stepStation(-1);
+    if (event.key === "c" || event.key === "C") required<HTMLButtonElement>("#btn-cutaway").click();
+    if (event.key === "t" || event.key === "T") required<HTMLButtonElement>("#btn-time").click();
+    if (event.key === "g" || event.key === "G") required<HTMLButtonElement>("#btn-compass").click();
+    if (event.key === "Escape") {
+      if (infoDialog.open) infoDialog.close();
+      else if (sourceDialog.open) sourceDialog.close();
+      else closeTour(false);
+    }
+  });
+}
+
+function bindWalkStick() {
+  const pad = required<HTMLElement>("#walk-stick");
+  const thumb = required<HTMLElement>("#walk-stick i");
+  let active: number | null = null;
+  const move = (e: PointerEvent) => {
+    if (active !== e.pointerId) return;
+    const box = pad.getBoundingClientRect();
+    const x = (e.clientX - box.left - box.width / 2) / (box.width * .37);
+    const y = (e.clientY - box.top - box.height / 2) / (box.height * .37);
+    const scale = Math.max(1, Math.hypot(x, y));
+    world.setWalkInput(x / scale, -y / scale);
+    thumb.style.transform = `translate(${x / scale * 23}px,${y / scale * 23}px)`;
+  };
+  pad.addEventListener("pointerdown", e => {
+    if (active !== null) return;
+    active = e.pointerId; pad.setPointerCapture(active); move(e);
+  });
+  pad.addEventListener("pointermove", move);
+  const release = () => {
+    active = null;
+    thumb.style.transform = "";
+    world.setWalkInput(0, 0);
+  };
+  pad.addEventListener("lostpointercapture", release);
+  window.addEventListener("blur", release);
+}
+
+async function boot(): Promise<void> {
+  const profile = QUALITY_PROFILES[detectQuality()];
+  qualityLabel.textContent = profile.label;
+  try {
+    world = await createWorld(canvas, profile, (progress, status) => {
+      loadingProgress.style.width = `${progress}%`;
+      loadingStatus.textContent = status;
+    });
+    world.onStationPicked(openStation);
+    world.onProximityChanged(showHistoricalReference);
+    world.onHeadingChanged(updateCompass);
+    bindUi();
+    const params = new URL(location.href).searchParams;
+    const requested = params.get("station");
+    const index = STATIONS.findIndex((station) => station.key === requested);
+    if (index >= 0) openStation(index);
+    else if (params.get("view") === "walk") startWalk();
+    else if (params.get("view") === "exhibit") inspectArk();
+
+    loading.classList.add("is-done");
+    window.setTimeout(() => loading.remove(), 800);
+    window.setInterval(() => {
+      const fps = Math.round(world.engine.getFps());
+      const assetNotice = canvas.dataset.arkAsset === "procedural-fallback" ? " · 约柜模型未加载（旧模型）" : "";
+      runtimeLabel.textContent = `实时渲染${assetNotice} · ${fps} FPS · ${QUALITY_PROFILES[world.getQuality()].label}画质`;
+    }, 700);
+  } catch (error) {
+    console.error(error);
+    loadingProgress.style.width = "100%";
+    loadingStatus.textContent = "渲染初始化失败，请使用支持 WebGL 2 的新版 Chrome / Edge / Firefox";
+    loading.querySelector("p")!.textContent = "无法进入场景";
+  }
+}
+
+void boot();

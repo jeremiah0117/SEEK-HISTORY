@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#15120d" />
+    <meta name="description" content="会幕 Mishkan 写实 3D 互动重制版：按经文比例复原、实时 PBR 光影与十二站导览。" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <title>会幕 · Mishkan Real-Time 3D</title>
+  </head>
+  <body>
+    <canvas id="render-canvas" tabindex="0" aria-label="会幕写实三维场景"></canvas>
+    <div id="app-shell">
+      <header class="topbar">
+        <button class="brand" id="btn-overview" type="button" aria-label="回到全景">
+          <span class="brand-mark">מ</span>
+          <span><b>会幕</b><small>MISHKAN</small></span>
+        </button>
+        <div class="top-actions">
+          <button id="btn-cutaway" type="button" aria-pressed="false"><span>剖面</span><kbd>C</kbd></button>
+          <button id="btn-time" type="button" aria-pressed="false"><span>黄昏</span><kbd>T</kbd></button>
+          <button id="btn-compass" type="button" aria-pressed="true" aria-controls="compass-widget"><i aria-hidden="true">N</i><span>指南针</span><kbd>G</kbd></button>
+          <button id="btn-quality" type="button"><span>画质</span><b id="quality-label">自动</b></button>
+          <button id="btn-info" class="icon-button" type="button" aria-label="打开说明">i</button>
+        </div>
+      </header>
+
+      <section class="hero-copy" id="hero-copy">
+        <p class="eyebrow"><span></span> EXODUS 25–40</p>
+        <h1>在旷野中，<br /><em>走进会幕。</em></h1>
+        <p>从朝东的院门出发，沿祭坛走向幔子。走近器物，查看经文与馆藏图像。</p>
+        <div class="hero-actions">
+          <button class="primary" id="btn-walk" type="button">从东门步行 <span>→</span></button>
+          <button class="secondary" id="btn-start" type="button">十二站导览</button>
+        </div>
+        <div class="hero-links"><button id="btn-open-exhibit" type="button">细看约柜 ↗</button><button id="btn-free" type="button">俯瞰全景</button></div>
+      </section>
+
+      <section class="walk-guide" id="walk-guide" hidden aria-label="步行参观">
+        <small>步行参观</small><strong id="walk-place">东面院门</strong>
+        <p id="walk-route">向西穿过门帘，沿院内通道前行。</p>
+        <button id="btn-leave-walk" type="button">退出步行</button>
+      </section>
+      <div id="walk-help" class="walk-help" hidden><span class="desktop-control">W A S D 移动　·　拖动转向</span><span class="touch-control">左侧移动　·　拖动画面转向</span></div>
+      <div class="walk-stick" id="walk-stick" aria-label="拖动摇杆移动" hidden><i></i></div>
+
+      <section id="exhibit-hud" class="exhibit-hud" aria-label="约柜数字展柜" hidden>
+        <div class="exhibit-caption">
+          <p class="eyebrow"><span></span> 数字展柜</p>
+          <h2>约柜与施恩座</h2>
+          <p>皂荚木包金 · 出埃及记 25:10–22</p>
+        </div>
+        <button id="btn-exhibit-comparison" class="exhibit-comparison" type="button">
+          <img id="exhibit-comparison-img" alt="" />
+          <span><small>馆藏工艺对照</small><strong id="exhibit-comparison-title"></strong><em>查看原图 ↗</em></span>
+        </button>
+        <div class="exhibit-bottom">
+          <p class="exhibit-context" id="exhibit-context">狮面基路伯依本项目设计图复原</p>
+          <p class="exhibit-controls">拖动旋转 · 滚轮或双指缩放</p>
+          <div><button id="btn-exhibit-reset" type="button">复位</button><button id="btn-exhibit-evidence" type="button">图像与依据</button><button id="btn-exhibit-return" type="button">返回参观</button></div>
+        </div>
+      </section>
+
+      <aside class="tour-panel" id="tour-panel" aria-live="polite" aria-hidden="true">
+        <button class="panel-close" id="btn-close-tour" type="button" aria-label="关闭导览">×</button>
+        <div class="tour-index" id="tour-index">01 / 12</div>
+        <p class="eyebrow"><span></span> 圣化动线</p>
+        <h2 id="tour-title">外院与帷子</h2>
+        <p class="tour-desc" id="tour-desc"></p>
+        <blockquote id="tour-verse"></blockquote>
+        <div class="evidence-row">
+          <span class="evidence t1" id="tour-tier">T1 经文明文</span>
+          <button id="btn-note" type="button" aria-controls="tour-note" aria-expanded="false">复原说明</button>
+          <button id="btn-tour-exhibit" type="button" hidden>360° 细看约柜</button>
+        </div>
+        <div class="tour-note" id="tour-note" hidden></div>
+        <div class="tour-nav">
+          <button id="btn-prev" type="button">← 上一站</button>
+          <button id="btn-next" type="button">下一站 →</button>
+        </div>
+      </aside>
+
+      <aside class="source-card" id="source-card" aria-live="polite" aria-hidden="true" hidden>
+        <div class="source-image-wrap">
+          <img id="source-image" alt="" decoding="async" />
+          <span id="source-kind">史料参照</span>
+        </div>
+        <div class="source-body">
+          <p class="source-kicker">靠近器物 · 图像与依据</p>
+          <h3 id="source-title"></h3>
+          <p class="source-date" id="source-date"></p>
+          <p class="source-relation" id="source-relation"></p>
+          <p class="source-caution" id="source-caution"></p>
+          <div class="source-actions">
+            <button id="btn-source-detail" type="button">依据与说明</button>
+            <button id="btn-veil-exhibit" type="button" hidden>进入约柜数字展柜 →</button>
+            <a id="source-link" href="#" target="_blank" rel="noreferrer">查看馆藏原页 ↗</a>
+          </div>
+          <small id="source-license"></small>
+        </div>
+      </aside>
+
+      <nav class="station-rail" id="station-rail" aria-label="十二站导览"></nav>
+
+      <div class="scene-hud">
+        <div class="compass-widget" id="compass-widget" aria-label="场景方向指南针；东为院门">
+          <div class="compass-dial" aria-hidden="true">
+            <i class="compass-pointer"></i>
+            <div class="compass-ring" id="compass-ring">
+              <b class="north">北</b><b class="east">东</b><b class="south">南</b><b class="west">西</b>
+              <span></span>
+            </div>
+          </div>
+          <div class="compass-copy"><strong id="compass-heading">朝向北 · 000°</strong><small>东 · 院门 / 西 · 至圣所</small></div>
+        </div>
+        <div class="runtime"><i></i><span id="runtime-label">实时渲染 · 初始化中</span></div>
+      </div>
+
+      <div class="reticle" aria-hidden="true"><i></i><i></i></div>
+      <div class="toast" id="toast" role="status"></div>
+
+      <dialog id="info-dialog">
+        <button id="btn-close-info" class="dialog-close" type="button" aria-label="关闭">×</button>
+        <p class="eyebrow"><span></span> 项目说明</p>
+        <h2>写实重制版 · 技术预览</h2>
+        <p>本场景按《出埃及记》记载的比例重建。经文未说明的造型使用 T2（合理推断）或 T3（艺术演绎）明确标注，不把视觉选择伪装成确定史实。</p>
+        <dl>
+          <div><dt>步行</dt><dd>WASD 移动，拖动画面转向。触屏用左下摇杆移动。幔前可进入约柜数字展柜。</dd></div>
+          <div><dt>观察</dt><dd>拖动旋转，滚轮或双指缩放。打开资料后可查看完整原图与来源。</dd></div>
+          <div><dt>快捷键</dt><dd>N/P 切站 · C 剖面 · T 昼夜 · G 指南针 · Esc 退出</dd></div>
+          <div><dt>方位</dt><dd>+X 为东、院门向东；−X 为西、至圣所在西端</dd></div>
+          <div><dt>渲染</dt><dd>Babylon.js · PBR · HDRI · 级联阴影 · SSAO</dd></div>
+        </dl>
+        <p class="credits">环境光与材质 · Poly Haven（CC0）<br />现代西奈费兰谷地形 · Mapzen Terrain Tiles / USGS<br />实时引擎 · Babylon.js（Apache-2.0）</p>
+      </dialog>
+
+      <dialog id="source-dialog" class="source-dialog">
+        <button id="btn-close-source" class="dialog-close" type="button" aria-label="关闭">×</button>
+        <p class="eyebrow"><span></span> REFERENCE &amp; EVIDENCE</p>
+        <img id="source-dialog-image" alt="" />
+        <span class="source-dialog-kind" id="source-dialog-kind"></span>
+        <h2 id="source-dialog-title"></h2>
+        <p class="source-dialog-date" id="source-dialog-date"></p>
+        <h3 id="source-dialog-scripture"></h3>
+        <p id="source-dialog-excerpt"></p>
+        <a id="source-scripture-link" target="_blank" rel="noreferrer" hidden>阅读本章经文（英文）↗</a>
+        <h3>它如何用于本次制作</h3>
+        <p id="source-dialog-relation"></p>
+        <h3>证据边界</h3>
+        <p id="source-dialog-caution"></p>
+        <a id="source-dialog-link" href="#" target="_blank" rel="noreferrer">打开博物馆 / 资料机构原页 ↗</a>
+        <p class="credits" id="source-dialog-license"></p>
+        <section class="source-related" id="source-dialog-related" hidden>
+          <p class="eyebrow"><span></span> SECOND COMPARANDUM</p>
+          <img id="source-related-image" alt="" />
+          <h3 id="source-related-title"></h3>
+          <p class="source-dialog-date" id="source-related-date"></p>
+          <p id="source-related-relation"></p>
+          <p class="source-related-caution" id="source-related-caution"></p>
+          <a id="source-related-link" href="#" target="_blank" rel="noreferrer">打开第二项馆藏原页 ↗</a>
+          <p class="credits" id="source-related-license"></p>
+        </section>
+      </dialog>
+
+      <div class="loading" id="loading-screen">
+        <div class="loading-symbol"><span></span><span></span><span></span></div>
+        <p>正在进入旷野</p>
+        <div class="loading-track"><i id="loading-progress"></i></div>
+        <small id="loading-status">建立实时光照…</small>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
