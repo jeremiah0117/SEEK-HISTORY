@@ -16,8 +16,8 @@ export default defineConfig({
     reuseExistingServer: false,
   },
   projects: [
-    { name: "geometry-contract", testMatch: ["geometry-contract.spec.ts", "authored-ark.spec.ts"] },
-    { name: "desktop-chromium", testIgnore: ["geometry-contract.spec.ts", "authored-ark.spec.ts"], use: { ...devices["Desktop Chrome"], viewport: { width: 1440, height: 900 } } },
-    { name: "mobile-chromium", testIgnore: ["geometry-contract.spec.ts", "authored-ark.spec.ts"], use: { ...devices["Pixel 7"] } },
+    { name: "geometry-contract", testMatch: ["geometry-contract.spec.ts", "authored-ark.spec.ts", "adaptive-quality.spec.ts", "npc-motion.spec.ts"] },
+    { name: "desktop-chromium", testIgnore: ["geometry-contract.spec.ts", "authored-ark.spec.ts", "adaptive-quality.spec.ts", "npc-motion.spec.ts"], use: { ...devices["Desktop Chrome"], viewport: { width: 1440, height: 900 } } },
+    { name: "mobile-chromium", testIgnore: ["geometry-contract.spec.ts", "authored-ark.spec.ts", "adaptive-quality.spec.ts", "npc-motion.spec.ts"], use: { ...devices["Pixel 7"] } },
   ],
 });

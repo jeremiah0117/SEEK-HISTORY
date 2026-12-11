@@ -2,6 +2,8 @@
 
 本应用是非商业教育技术预览，沿用经文／历史类比／艺术复原分层；发布不代表全部模型已通过学术审定。完整世界须由 HTTP(S) 服务运行；单文件离线约柜是另一个独立产物。
 
+公开入口：[seek-history-mishkan.vercel.app](https://seek-history-mishkan.vercel.app/)。JeremiahStudio 项目 `seek-history-mishkan` 的 Production 环境已明确跟踪 `mishkan-web-preview`；推送该分支会触发生产构建。
+
 ## Vercel 配置
 
 - GitHub：`jeremiah0117/SEEK-HISTORY`
@@ -19,6 +21,7 @@
 - `/`：首页与参观目录。
 - `/?view=walk`：从东门步行。
 - `/?view=exhibit`：约柜数字展柜。
+- `/?view=camp`：院外营地与活动暂停/恢复。
 - `/?station=ark`：约柜导览与分项依据。
 
 ## 构建与验证

@@ -6,7 +6,7 @@ async function capture(page: Page, info: TestInfo, name: string) {
   if (name.startsWith("ark-")) await expect(page.locator("canvas")).toHaveAttribute("data-exhibit-ready", "true");
   // Capture after the selected camera has reached a rendered frame.
   await page.evaluate(() => new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve()))));
-  const directory = path.resolve("output/session-2026-12-11");
+  const directory = path.resolve("output/session-2026-12-11", process.env.MISHKAN_TEST_URL ? "online" : ".");
   await mkdir(directory, { recursive: true });
   const file = path.join(directory, `${info.project.name}-${name}.png`);
   await page.screenshot({ path: file, animations: "disabled" });
@@ -111,4 +111,21 @@ test("walk focus retains touch movement and directory dismissal resumes the visi
   await page.locator("#btn-restore-ui").click();
   await expect(page.locator("#walk-guide")).toBeVisible();
   await expect(page).toHaveURL(/view=walk/);
+});
+
+test("manual quality selection takes control from the automatic profile and survives reload", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.locator("#loading-screen")).toBeHidden({ timeout: 35_000 });
+  const canvas = page.locator("canvas");
+  await expect(canvas).toHaveAttribute("data-quality-mode", "auto");
+  const before = await canvas.getAttribute("data-quality-level");
+  const next = before === "high" ? "balanced" : before === "balanced" ? "mobile" : "high";
+  await page.locator("#btn-quality").click();
+  await expect(canvas).toHaveAttribute("data-quality-mode", "manual");
+  await expect(canvas).toHaveAttribute("data-quality-level", next);
+  await expect(page.locator("#btn-quality")).toHaveAttribute("title", /不再自动调整/);
+  await page.reload();
+  await expect(page.locator("#loading-screen")).toBeHidden({ timeout: 35_000 });
+  await expect(canvas).toHaveAttribute("data-quality-mode", "manual");
+  await expect(canvas).toHaveAttribute("data-quality-level", next);
 });

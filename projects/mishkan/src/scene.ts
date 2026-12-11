@@ -39,6 +39,7 @@ import { createWalk } from "./walk";
 import { createArkDisplay, type ArkView } from "./ark-display";
 import { createHanging } from "./drapery";
 import { makeDistantLandscape } from "./landscape";
+import { createCampLife } from "./camp-life";
 
 export interface WorldController {
   engine: Engine;
@@ -51,6 +52,10 @@ export interface WorldController {
   setWalkInput: (strafe: number, forward: number) => void;
   goToStation: (index: number) => void;
   overview: () => void;
+  viewCamp: () => void;
+  setCampMoving: (moving: boolean) => void;
+  getCampMoving: () => boolean;
+  getCampStatus: () => string;
   setCutaway: (enabled: boolean) => void;
   getCutaway: () => boolean;
   setNight: (enabled: boolean) => void;
@@ -1100,6 +1105,8 @@ export async function createWorld(canvas: HTMLCanvasElement, initialProfile: Ren
     loadAuthoredArk(scene, build, assetReport),
   ]);
   canvas.dataset.arkAsset = authoredArkReady ? "authored-ready" : "procedural-fallback";
+  report(61, "布置院外人物、牛羊与飞鸟…");
+  const campLife = await createCampLife(scene, initialProfile.level, build.shadowCasters);
   const walk = createWalk(scene, canvas);
   const arkDisplay = createArkDisplay(scene, camera);
   let mode: "orbit" | "walk" | "exhibit" = "orbit";
@@ -1267,6 +1274,7 @@ export async function createWorld(canvas: HTMLCanvasElement, initialProfile: Ren
 
   const setQuality = (level: QualityLevel) => {
     currentQuality = level;
+    campLife.setQuality(level);
     const profile = QUALITY_PROFILES[level];
     engine.setHardwareScalingLevel(profile.hardwareScale);
     pipeline.samples = profile.antialiasSamples;
@@ -1274,6 +1282,7 @@ export async function createWorld(canvas: HTMLCanvasElement, initialProfile: Ren
     pipeline.sharpenEnabled = level !== "mobile";
     glow.intensity = profile.bloom ? 0.34 : 0.14;
     shadow.numCascades = profile.cascades;
+    shadow.mapSize = profile.shadowMapSize;
     if (profile.ssao) createSsao();
     else if (ssao) {
       scene.postProcessRenderPipelineManager.detachCamerasFromRenderPipeline("grounding-ssao", [camera, walk.camera]);
@@ -1343,6 +1352,7 @@ export async function createWorld(canvas: HTMLCanvasElement, initialProfile: Ren
   const stationPositions = STATIONS.map((station) => Vector3.FromArray(station.position));
   scene.onBeforeRenderObservable.add(() => {
     const dt = Math.min(0.05, engine.getDeltaTime() / 1000);
+    campLife.update(Math.min(.25, engine.getDeltaTime() / 1000), mode !== "exhibit", mode === "walk" ? walk.camera.position : undefined);
     markerTime += dt;
     if (!reducedMotion) {
       build.markers.forEach((marker, index) => {
@@ -1433,6 +1443,17 @@ export async function createWorld(canvas: HTMLCanvasElement, initialProfile: Ren
     setWalkInput: walk.input,
     goToStation,
     overview,
+    viewCamp: () => {
+      leaveVisitorMode();
+      setCutaway(false);
+      build.markers.forEach(marker => { marker.visibility = 0; marker.isPickable = false; });
+      const portrait = matchMedia("(max-width: 760px)").matches;
+      moveCamera(portrait ? new Vector3(55, 7.5, 31) : new Vector3(45, 5.2, 18),
+        portrait ? new Vector3(31, -1.2, 0) : new Vector3(31, 1.4, 0));
+    },
+    setCampMoving: campLife.setMoving,
+    getCampMoving: campLife.getMoving,
+    getCampStatus: campLife.getStatus,
     setCutaway,
     getCutaway: () => cutawayEnabled,
     setNight,
@@ -1451,6 +1472,7 @@ export async function createWorld(canvas: HTMLCanvasElement, initialProfile: Ren
     dispose: () => {
       window.removeEventListener("resize", resize);
       walk.dispose();
+      campLife.dispose();
       scene.dispose();
       engine.dispose();
     },

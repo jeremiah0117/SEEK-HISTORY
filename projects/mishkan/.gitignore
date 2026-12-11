@@ -5,3 +5,6 @@ test-results/
 playwright-report/
 *.dmg
 *.blend1
+resources/web3d/npc/source-archives/
+resources/web3d/npc/sources/*.blend
+resources/web3d/npc/*-glb-check.png

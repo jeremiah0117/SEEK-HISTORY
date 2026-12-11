@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-11",
+  "scope": "Low polygon animated camp-life illustrations; not archaeologically certified breeds or species.",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sources": {
+    "farm": {
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "sourcePage": "https://quaternius.com/packs/farmanimal.html",
+      "authorUploadPage": "https://opengameart.org/content/lowpoly-animated-farm-animal-pack",
+      "downloadUrl": "https://opengameart.org/sites/default/files/Farm%20Animals%20by%20%40Quaternius.zip",
+      "archive": "source-archives/farm-animals.zip",
+      "licenseEvidence": "Author pack page CC0 badge plus original archive License.txt; sources/LICENSE-Quaternius-farm.txt.",
+      "archiveSha256": "9ff42b7e2445eaf259e4734c08172637db92e4b59a6145909ac56d946152c39b",
+      "archiveBytes": 6965696
+    },
+    "vol2": {
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "sourcePage": "https://opengameart.org/content/animated-animales-low-poly",
+      "downloadUrl": "https://opengameart.org/sites/default/files/Animal%20Pack%20Vol.2%20by%20%40Quaternius.zip",
+      "archive": "source-archives/animals-vol2.zip",
+      "licenseEvidence": "Author quaternius upload page explicitly lists License(s): CC0; retrieved 2026-12-11. This archive contains no separate license file.",
+      "archiveSha256": "6d8f6789d65dbdb352ebad98a4209f26b41b384e87d81bc05e9ca76139db1248",
+      "archiveBytes": 2069972
+    }
+  },
+  "assets": [
+    {
+      "id": "cow",
+      "path": "public/assets/npc/cow.glb",
+      "url": "./assets/npc/cow.glb",
+      "sourcePack": "farm",
+      "sourceBlend": "sources/cow.blend",
+      "sourceBlendSha256": "07ad993b793fd9661a73331e1875e5021fa9b36d3228f11a7e316be249e537ea",
+      "sourceModelName": "Cow",
+      "sha256": "54169a6d942f0db45682cd1f75b4ecdc3bdb1c9f75256ffaf0af9c63564f560c",
+      "bytes": 257004,
+      "triangles": 796,
+      "meshPrimitives": 3,
+      "bounds": {
+        "min": [
+          -1.1247835159301758,
+          -0.06804633140563965,
+          -3.7762372493743896
+        ],
+        "max": [
+          1.1247835159301758,
+          5.079701900482178,
+          5.396210193634033
+        ]
+      },
+      "size": [
+        2.2495670318603516,
+        5.147748231887817,
+        9.172447443008423
+      ],
+      "gltfForward": [
+        0,
+        0,
+        1
+      ],
+      "gltfUp": [
+        0,
+        1,
+        0
+      ],
+      "units": "Arbitrary source units; runtime must normalize height or span using actual imported bounds.",
+      "animations": [
+        {
+          "name": "Idle",
+          "startSeconds": 0,
+          "endSeconds": 6.25
+        },
+        {
+          "name": "Walk",
+          "startSeconds": 0,
+          "endSeconds": 3.3333332538604736
+        },
+        {
+          "name": "WalkSlow",
+          "startSeconds": 0,
+          "endSeconds": 2.0833332538604736
+        }
+      ],
+      "validation": {
+        "errors": 0,
+        "warnings": 1,
+        "messages": [
+          {
+            "code": "NODE_SKINNED_MESH_NON_ROOT",
+            "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+            "severity": 1,
+            "pointer": "/nodes/28"
+          }
+        ]
+      },
+      "evidenceTier": "t3",
+      "status": "babylon-cloning-scale-and-animation-checked"
+    },
+    {
+      "id": "sheep",
+      "path": "public/assets/npc/sheep.glb",
+      "url": "./assets/npc/sheep.glb",
+      "sourcePack": "farm",
+      "sourceBlend": "sources/sheep.blend",
+      "sourceBlendSha256": "d4f137f393e5b3e5ba28af0977efbaef6e0ba7a6682e35b35f868f5caff47c7e",
+      "sourceModelName": "Sheep",
+      "sha256": "236510e0f6b0688707c7bf7741ff35d1cbccda7c7c9da1db798b9be635a55adb",
+      "bytes": 208140,
+      "triangles": 612,
+      "meshPrimitives": 2,
+      "bounds": {
+        "min": [
+          -1.110726237297058,
+          -0.010181787423789501,
+          -2.4085772037506104
+        ],
+        "max": [
+          1.110726237297058,
+          4.349553108215332,
+          3.5106611251831055
+        ]
+      },
+      "size": [
+        2.221452474594116,
+        4.3597348956391215,
+        5.919238328933716
+      ],
+      "gltfForward": [
+        0,
+        0,
+        1
+      ],
+      "gltfUp": [
+        0,
+        1,
+        0
+      ],
+      "units": "Arbitrary source units; runtime must normalize height or span using actual imported bounds.",
+      "animations": [
+        {
+          "name": "Idle",
+          "startSeconds": 0,
+          "endSeconds": 6.25
+        },
+        {
+          "name": "Walk",
+          "startSeconds": 0,
+          "endSeconds": 2.6666667461395264
+        },
+        {
+          "name": "WalkSlow",
+          "startSeconds": 0,
+          "endSeconds": 2
+        }
+      ],
+      "validation": {
+        "errors": 0,
+        "warnings": 1,
+        "messages": [
+          {
+            "code": "NODE_SKINNED_MESH_NON_ROOT",
+            "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+            "severity": 1,
+            "pointer": "/nodes/24"
+          }
+        ]
+      },
+      "evidenceTier": "t3",
+      "status": "babylon-cloning-scale-and-animation-checked"
+    },
+    {
+      "id": "bird",
+      "path": "public/assets/npc/bird.glb",
+      "url": "./assets/npc/bird.glb",
+      "sourcePack": "vol2",
+      "sourceBlend": "sources/bird.blend",
+      "sourceBlendSha256": "ca9d09c805d51d0df063bd25ebe3f85bc67b4e2ecc2fef174aa72f29b85e9e93",
+      "sourceModelName": "Eagle",
+      "sha256": "60c15bd32a77455e5ec2ad063d5d1434fda3458493aa27de5704baf246639c27",
+      "bytes": 199032,
+      "triangles": 1532,
+      "meshPrimitives": 4,
+      "bounds": {
+        "min": [
+          -6.276603483594954,
+          -1.0573872923851013,
+          0.008152365684509277
+        ],
+        "max": [
+          6.264010644517839,
+          0.46570292115211487,
+          5.203351616859436
+        ]
+      },
+      "size": [
+        12.540614128112793,
+        1.5230902135372162,
+        5.195199251174927
+      ],
+      "gltfForward": [
+        0,
+        0,
+        -1
+      ],
+      "gltfUp": [
+        0,
+        1,
+        0
+      ],
+      "units": "Arbitrary source units; runtime must normalize height or span using actual imported bounds.",
+      "animations": [
+        {
+          "name": "Flying",
+          "startSeconds": 0.0416666679084301,
+          "endSeconds": 1.25
+        },
+        {
+          "name": "Idle",
+          "startSeconds": 0,
+          "endSeconds": 1.6666666269302368
+        }
+      ],
+      "validation": {
+        "errors": 0,
+        "warnings": 1,
+        "messages": [
+          {
+            "code": "NODE_SKINNED_MESH_NON_ROOT",
+            "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+            "severity": 1,
+            "pointer": "/nodes/24"
+          }
+        ]
+      },
+      "evidenceTier": "t3",
+      "status": "babylon-cloning-scale-and-animation-checked"
+    }
+  ],
+  "changes": [
+    "Converted original author .blend sources using Blender 4.5.13 LTS to self-contained GLB.",
+    "Kept original mesh topology and rig. Retained Idle/Walk/WalkSlow for mammals and Flying/Idle for bird.",
+    "Converted materials to rough nonmetallic PBR and changed palette to muted browns and cream. Bird white head recoloured brown; still only a generic illustrative bird.",
+    "Source files and downloaded archives kept unchanged."
+  ],
+  "runtimeValidation": {
+    "date": "2026-12-11",
+    "engine": "Babylon.js 9.23.0",
+    "checks": [
+      "Actual imported bounds normalized to metres and grounded",
+      "Cloned cow/sheep walking and bird flight groups advance",
+      "Loader root transform preserved; actual forward measured rather than assumed",
+      "Body centred over avoidance circle",
+      "Desktop Chrome and emulated Pixel 7 movement/pause and bird-load-failure checks passed"
+    ],
+    "limits": [
+      "Low polygon mid-distance assets",
+      "Not an ancient breed or species identification",
+      "Real mobile hardware and Safari not tested"
+    ]
+  }
+}

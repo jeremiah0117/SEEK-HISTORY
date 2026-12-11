@@ -36,7 +36,7 @@
           <button class="primary" id="btn-walk" type="button">从东门步行 <span>→</span></button>
           <button class="secondary" id="btn-start" type="button">十二站导览</button>
         </div>
-        <div class="hero-links"><button id="btn-open-exhibit" type="button">细看约柜 ↗</button><button id="btn-free" type="button">俯瞰全景</button></div>
+        <div class="hero-links"><button id="btn-open-exhibit" type="button">细看约柜 ↗</button><button id="btn-open-camp" type="button">看看营地 ↗</button><button id="btn-free" type="button">俯瞰全景</button></div>
       </section>
 
       <section class="walk-guide" id="walk-guide" hidden aria-label="步行参观">
@@ -46,6 +46,15 @@
       </section>
       <div id="walk-help" class="walk-help" hidden><span class="desktop-control">W A S D 移动　·　拖动转向</span><span class="touch-control">左侧移动　·　拖动画面转向</span></div>
       <div class="walk-stick" id="walk-stick" aria-label="拖动摇杆移动" hidden><i></i></div>
+
+      <section id="camp-hud" class="camp-hud" aria-label="院外营地观察" hidden>
+        <p class="eyebrow"><span></span> 院外营地 <b>T3 艺术演绎</b></p>
+        <h2>旷野中的日常</h2>
+        <p id="camp-status" role="status">人物、牛羊与飞鸟 · 环境演绎 T3</p>
+        <p>拖动环看，观察营地中的缓步、停留与飞行。</p>
+        <details><summary>复原范围与动作说明</summary><p>未具名人物、牛、羊与飞鸟用于表现营地氛围。数量、服饰、品种、活动区域和路线属于艺术设定，不是历史人口或牲畜统计，也不代表某场圣经事件。</p><p id="camp-motion-note"></p></details>
+        <div class="camp-actions"><button id="btn-camp-motion" type="button" aria-pressed="false">暂停活动</button><button id="btn-camp-return" type="button">返回全景</button></div>
+      </section>
 
       <section id="exhibit-hud" class="exhibit-hud" aria-label="约柜数字展柜" hidden>
         <div class="exhibit-caption">

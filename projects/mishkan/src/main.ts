@@ -3,6 +3,8 @@ import { detectQuality, QUALITY_PROFILES, type QualityLevel } from "./config";
 import { STATIONS, TIER_LABEL } from "./content";
 import { createWorld, type WorldController } from "./scene";
 import { claimsForStation, RECONSTRUCTION } from "./domain/geometry-contract";
+import { AdaptiveQuality } from "./adaptive-quality";
+import { NPC_MOTION_DEFAULTS } from "./npc-motion";
 
 function required<T extends Element>(selector: string): T {
   const element = document.querySelector<T>(selector);
@@ -34,7 +36,7 @@ try {
 } catch { /* Storage may be unavailable in private or embedded browsers. */ }
 let focusedView = false;
 let focusOrigin: HTMLElement | null = null;
-const focusChrome = Array.from(document.querySelectorAll<HTMLElement>(".topbar, #hero-copy, #tour-panel, #source-card, #station-rail, .scene-hud, #walk-guide, #walk-help, #exhibit-hud"));
+const focusChrome = Array.from(document.querySelectorAll<HTMLElement>(".topbar, #hero-copy, #tour-panel, #source-card, #station-rail, .scene-hud, #walk-guide, #walk-help, #exhibit-hud, #camp-hud"));
 
 let world: WorldController;
 let selectedStation = -1;
@@ -42,12 +44,16 @@ let toastTimer = 0;
 let nearbyStation: number | null = null;
 let compassVisible = true;
 let view: "orbit" | "walk" | "exhibit" = "orbit";
+let observingCamp = false;
 let exhibitOrigin: "walk" | "station" | "home" = "home";
 const arkIndex = STATIONS.findIndex(station => station.key === "ark");
 const veilIndex = STATIONS.findIndex(station => station.key === "veil");
 
 function setView(next: typeof view) {
   view = next;
+  observingCamp = false;
+  document.body.dataset.camp = "false";
+  required<HTMLElement>("#camp-hud").hidden = true;
   document.body.dataset.view = next;
   required<HTMLElement>("#walk-guide").hidden = next !== "walk";
   required<HTMLElement>("#walk-help").hidden = next !== "walk";
@@ -64,7 +70,7 @@ function updateDirectory(): void {
   required<HTMLProgressElement>("#visit-meter").value = visitedStations.size;
   const current = view === "exhibit" ? arkIndex : view === "walk" ? nearbyStation : selectedStation;
   required<HTMLElement>("#directory-current").textContent = current !== null && current >= 0
-    ? `当前 · ${STATIONS[current].name}` : view === "walk" ? "步行参观中" : "全景观察";
+    ? `当前 · ${STATIONS[current].name}` : view === "walk" ? "步行参观中" : observingCamp ? "院外营地观察" : "全景观察";
   for (const button of document.querySelectorAll<HTMLButtonElement>("[data-directory-station]")) {
     const key = button.dataset.directoryStation!;
     const visited = visitedStations.has(key);
@@ -214,6 +220,35 @@ function returnHome() {
   syncCutawayButton();
 }
 
+function syncCampHud(): void {
+  const moving = world.getCampMoving();
+  required<HTMLElement>("#camp-status").textContent = world.getCampStatus();
+  const button = required<HTMLButtonElement>("#btn-camp-motion");
+  button.textContent = moving ? "暂停活动" : "继续活动";
+  button.ariaPressed = String(!moving);
+}
+
+function observeCamp(): void {
+  setView("orbit");
+  closeTour();
+  hero.classList.add("is-hidden");
+  showHistoricalReference(null);
+  world.viewCamp();
+  observingCamp = true;
+  document.body.dataset.camp = "true";
+  required<HTMLElement>("#camp-hud").hidden = false;
+  const speed = (kind: keyof typeof NPC_MOTION_DEFAULTS) => NPC_MOTION_DEFAULTS[kind].speed.join("–");
+  required<HTMLElement>("#camp-motion-note").textContent = `巡游速度设置：人约 ${speed("human")} m/s，牛约 ${speed("cow")} m/s，羊约 ${speed("sheep")} m/s，途中会停留或转向。这些是本演示的动作参数，并非古代记录。`;
+  syncCampHud();
+  syncCutawayButton();
+  updateDirectory();
+  const url = new URL(location.href);
+  url.searchParams.set("view", "camp");
+  url.searchParams.delete("station");
+  history.replaceState(null, "", url);
+  canvas.focus({ preventScroll: true });
+}
+
 const showToast = (message: string) => {
   window.clearTimeout(toastTimer);
   toast.textContent = message;
@@ -234,6 +269,7 @@ function showLicense(selector: string, text: string, url?: string): void {
 }
 
 function showHistoricalReference(index: number | null): void {
+  if (observingCamp && index !== null) return;
   nearbyStation = index;
   if (index !== null && (view === "walk" || view === "exhibit")) markVisited(index);
   required<HTMLButtonElement>("#btn-veil-exhibit").hidden = view !== "walk" || index !== veilIndex;
@@ -440,12 +476,27 @@ function stepStation(direction: number): void {
 }
 
 const qualityOrder: QualityLevel[] = ["high", "balanced", "mobile"];
+const qualityPreferenceKey = "mishkan.manual-quality.v1";
+let manualQuality: QualityLevel | null = null;
+try {
+  const saved = sessionStorage.getItem(qualityPreferenceKey);
+  if (qualityOrder.includes(saved as QualityLevel)) manualQuality = saved as QualityLevel;
+} catch { /* Manual control still works when session storage is unavailable. */ }
+const adaptiveQuality = new AdaptiveQuality(performance.now());
+if (manualQuality) adaptiveQuality.disable(performance.now());
+
 function cycleQuality(): void {
   const current = qualityOrder.indexOf(world.getQuality());
   const next = qualityOrder[(current + 1) % qualityOrder.length];
+  manualQuality = next;
+  adaptiveQuality.disable(performance.now());
+  try { sessionStorage.setItem(qualityPreferenceKey, next); } catch { /* Keep the in-memory choice. */ }
   world.setQuality(next);
   qualityLabel.textContent = QUALITY_PROFILES[next].label;
-  showToast(`画质已切换为「${QUALITY_PROFILES[next].label}」`);
+  canvas.dataset.qualityMode = "manual";
+  canvas.dataset.qualityLevel = next;
+  required<HTMLButtonElement>("#btn-quality").title = "手动画质，本次会话不再自动调整";
+  showToast(`已选「${QUALITY_PROFILES[next].label}」画质，本次会话保持手动控制`);
 }
 
 function bindUi(): void {
@@ -459,6 +510,12 @@ function bindUi(): void {
     button.addEventListener("click", () => selectArkDetail(button.dataset.arkDetail as ArkDetail));
   }
   required<HTMLButtonElement>("#btn-walk").addEventListener("click", () => startWalk());
+  required<HTMLButtonElement>("#btn-open-camp").addEventListener("click", observeCamp);
+  required<HTMLButtonElement>("#btn-camp-return").addEventListener("click", returnHome);
+  required<HTMLButtonElement>("#btn-camp-motion").addEventListener("click", () => {
+    world.setCampMoving(!world.getCampMoving());
+    syncCampHud();
+  });
   required<HTMLButtonElement>("#btn-leave-walk").addEventListener("click", returnHome);
   for (const id of ["#btn-open-exhibit", "#btn-tour-exhibit", "#btn-veil-exhibit"])
     required<HTMLButtonElement>(id).addEventListener("click", inspectArk);
@@ -540,6 +597,7 @@ function bindUi(): void {
       return;
     }
     if (event.code === "KeyM" && !event.repeat) { event.preventDefault(); openDirectory(); return; }
+    if (observingCamp && event.key === "Escape") { event.preventDefault(); returnHome(); return; }
     if (view !== "orbit" && event.key === "Escape") {
       if (view === "walk") returnHome(); else leaveExhibit();
       return;
@@ -590,7 +648,7 @@ function bindWalkStick() {
 }
 
 async function boot(): Promise<void> {
-  const profile = QUALITY_PROFILES[detectQuality()];
+  const profile = QUALITY_PROFILES[manualQuality ?? detectQuality()];
   qualityLabel.textContent = profile.label;
   try {
     world = await createWorld(canvas, profile, (progress, status) => {
@@ -607,13 +665,29 @@ async function boot(): Promise<void> {
     if (index >= 0) openStation(index);
     else if (params.get("view") === "walk") startWalk();
     else if (params.get("view") === "exhibit") inspectArk();
+    else if (params.get("view") === "camp") observeCamp();
 
     loading.classList.add("is-done");
     window.setTimeout(() => loading.remove(), 800);
+    adaptiveQuality.reset(performance.now());
+    canvas.dataset.qualityMode = manualQuality ? "manual" : "auto";
+    canvas.dataset.qualityLevel = profile.level;
+    required<HTMLButtonElement>("#btn-quality").title = manualQuality
+      ? "手动画质，本次会话不再自动调整" : "持续低帧率时自动降低画质；点击可手动选择";
+    document.addEventListener("visibilitychange", () => adaptiveQuality.reset(performance.now()));
     window.setInterval(() => {
       const fps = Math.round(world.engine.getFps());
+      const next = adaptiveQuality.sample(performance.now(), world.engine.getFps(), document.visibilityState === "visible", world.getQuality());
+      if (next) {
+        world.setQuality(next);
+        qualityLabel.textContent = `${QUALITY_PROFILES[next].label}·自动`;
+        canvas.dataset.qualityLevel = next;
+        canvas.dataset.qualityMode = "auto-downgraded";
+        showToast(`为保持流畅，已自动切换「${QUALITY_PROFILES[next].label}」画质，可点击画质手动选择`);
+      }
       const assetNotice = canvas.dataset.arkAsset === "procedural-fallback" ? " · 约柜模型未加载（旧模型）" : "";
       runtimeLabel.textContent = `实时渲染${assetNotice} · ${fps} FPS · ${QUALITY_PROFILES[world.getQuality()].label}画质`;
+      if (observingCamp) syncCampHud();
     }, 700);
   } catch (error) {
     console.error(error);
